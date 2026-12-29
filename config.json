@@ -1,0 +1,34 @@
+{
+  "maxAgeHours": 36,
+  "keepDays": 4,
+  "maxArticlesPerCall": 120,
+  "minImportance": 2,
+  "models": ["gemini-helium", "gemini-4-hydrogen", "gemini-3.5-flash-lite"],
+  "topics": {
+    "pc": "PC: componentes (GPU, CPU, RAM, SSD, monitores, perifericos), empresas del sector (Nvidia, AMD, Intel, etc.), precios, Windows y juegos de PC",
+    "ia": "Inteligencia artificial: modelos nuevos, empresas, herramientas, regulacion, investigacion y seguridad",
+    "mundo": "Mundo: presidentes y gobiernos, elecciones, guerras, amenazas, atentados, desastres naturales, crisis diplomaticas y caidas o sacudidas importantes de mercados y monedas"
+  },
+  "sources": [
+    { "name": "Tom's Hardware", "topic": "pc", "url": "https://www.tomshardware.com/feeds/all" },
+    { "name": "HardZone", "topic": "pc", "url": "https://hardzone.es/feed/" },
+    { "name": "Profesional Review", "topic": "pc", "url": "https://www.profesionalreview.com/feed/" },
+    { "name": "PC Gamer", "topic": "pc", "url": "https://www.pcgamer.com/rss/" },
+    { "name": "3DJuegos", "topic": "pc", "url": "https://www.3djuegos.com/index.xml" },
+    { "name": "Xataka", "topic": "mixed", "url": "https://www.xataka.com/index.xml" },
+    { "name": "The Verge", "topic": "mixed", "url": "https://www.theverge.com/rss/index.xml" },
+    { "name": "Ars Technica", "topic": "mixed", "url": "https://feeds.arstechnica.com/arstechnica/index" },
+    { "name": "TechCrunch", "topic": "ia", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
+    { "name": "MIT Technology Review", "topic": "ia", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed" },
+    { "name": "OpenAI", "topic": "ia", "url": "https://openai.com/news/rss.xml" },
+    { "name": "Google", "topic": "ia", "url": "https://blog.google/technology/ai/rss/" },
+    { "name": "BBC Mundo", "topic": "mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml" },
+    { "name": "BBC News", "topic": "mundo", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "El País", "topic": "mundo", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada" },
+    { "name": "France 24", "topic": "mundo", "url": "https://www.france24.com/es/rss" },
+    { "name": "DW", "topic": "mundo", "url": "https://rss.dw.com/xml/rss-sp-all" },
+    { "name": "Al Jazeera", "topic": "mundo", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "The Guardian", "topic": "mundo", "url": "https://www.theguardian.com/world/rss" },
+    { "name": "CNBC", "topic": "mundo", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" }
+  ]
+}

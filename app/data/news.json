@@ -1,0 +1,324 @@
+{
+ "updated": 1798562629255,
+ "aiStatus": "ok",
+ "failed": [],
+ "briefing": {
+  "date": 1798562629255,
+  "topics": [
+   {
+    "topic": "mundo",
+    "points": [
+     "EE.UU. bombardeó objetivos militares en Cuba, que rompió relaciones; la ONU condenó el ataque.",
+     "Finlandia refuerza su defensa tras derribar un misil ruso; Putin lo atribuye a una falla técnica."
+    ]
+   },
+   {
+    "topic": "ia",
+    "points": [
+     "Un atacante robó código de dos modelos Gemini 4 desde un entorno de pruebas de Google.",
+     "Los directores de las grandes empresas de IA declararán ante el Congreso de EE.UU. en febrero."
+    ]
+   },
+   {
+    "topic": "pc",
+    "points": [
+     "Una filtración apunta a que Intel abandonaría las gráficas para jugar.",
+     "EE.UU. retiró al fabricante de RAM CXMT de una lista negra, pero no se espera alivio pronto en los precios."
+    ]
+   }
+  ]
+ },
+ "stories": [
+  {
+   "id": "fe13eb4177",
+   "topic": "mundo",
+   "ai": true,
+   "importance": 5,
+   "title": "EE.UU. bombardea Cuba y La Habana rompe relaciones",
+   "summary": "Estados Unidos atacó el lunes objetivos militares en Cuba; Trump dice que destruyó una instalación militar y el astillero naval del puerto de La Habana. Cuba niega tener el arsenal que alega Washington y rompió relaciones. El jefe de la ONU condenó el ataque como una violación del derecho internacional.",
+   "why": "Analistas consultados por la BBC advierten que puede derivar en un conflicto largo y sin salida clara.",
+   "date": 1798561812000,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+     "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live"
+    },
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo",
+     "title": "3 posibles respuestas de Cuba al ataque de EE.UU."
+    },
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo",
+     "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto"
+    },
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o",
+     "title": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba"
+    },
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o",
+     "title": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+     "title": "Protests erupt across US against attack on Cuba"
+    },
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
+     "title": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba"
+    }
+   ]
+  },
+  {
+   "id": "ff9f0bf2b7",
+   "topic": "mundo",
+   "ai": true,
+   "importance": 3,
+   "title": "España: el rey encarga a Feijóo formar gobierno",
+   "summary": "El líder del Partido Popular, Alberto Núñez Feijóo, afirma tener mayoría para ser investido presidente. La sesión de investidura está fijada para el 12 y 13 de enero.",
+   "why": "",
+   "date": 1798560900000,
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/espa%C3%B1a-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno"
+    }
+   ]
+  },
+  {
+   "id": "46e425891e",
+   "topic": "ia",
+   "ai": true,
+   "importance": 5,
+   "title": "Roban a Google código de dos modelos Gemini 4",
+   "summary": "Google confirmó que un atacante usó la credencial de un empleado para entrar en un entorno de pruebas y llevarse código de Gemini 4 Hydrogen y Gemini 4 Carbon. Ocurrió el 24 y 25 de diciembre. La empresa dice que ya cortó el acceso y colabora con las autoridades.",
+   "why": "Reuters lo describe como uno de los primeros robos de tecnología de IA que admite una gran compañía de Silicon Valley.",
+   "date": 1798560801000,
+   "sources": [
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+     "title": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+    }
+   ]
+  },
+  {
+   "id": "dc7033dcab",
+   "topic": "ia",
+   "ai": true,
+   "importance": 4,
+   "title": "El Congreso de EE.UU. citará a Musk, Altman, Amodei y Zuckerberg",
+   "summary": "Frank Pallone, próximo presidente del Comité de Energía y Comercio de la Cámara, anunció que los directores de las principales empresas de IA declararán ante el comité en febrero.",
+   "why": "",
+   "date": 1798560778000,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+    }
+   ]
+  },
+  {
+   "id": "9cc1a6013c",
+   "topic": "mundo",
+   "ai": true,
+   "importance": 4,
+   "title": "Finlandia refuerza su defensa tras derribar un misil ruso",
+   "summary": "Finlandia compró un radar antidrones de 85 millones de dólares después de derribar un misil ruso KH-101 en su territorio. Putin llamó al presidente finlandés, lamentó el incidente y lo atribuyó a una falla técnica. La OTAN desplegará un avión centinela en la frontera.",
+   "why": "Es la segunda entrada de misiles en territorio europeo en poco más de un mes, tras la de Polonia en noviembre.",
+   "date": 1798559612000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "title": "Finland boosts air defences after shooting down Russian missile"
+    },
+    {
+     "name": "El País",
+     "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+     "title": "Finlandia y la OTAN refuerzan la vigilancia tras la segunda entrada de misiles en suelo europeo en apenas un mes"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+     "title": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?"
+    }
+   ]
+  },
+  {
+   "id": "a5f703ec15",
+   "topic": "mundo",
+   "ai": true,
+   "importance": 3,
+   "title": "Incendio en la Isla Grande de Hawái obliga a evacuar",
+   "summary": "Un incendio fuera de control superó las 162 hectáreas durante la noche y amenaza decenas de viviendas al norte de Kailua-Kona. Las autoridades ordenaron evacuaciones obligatorias.",
+   "why": "",
+   "date": 1798558813000,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+     "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations"
+    }
+   ]
+  },
+  {
+   "id": "0f46816ae2",
+   "topic": "pc",
+   "ai": true,
+   "importance": 2,
+   "title": "LG muestra un portátil de 17 pulgadas con RTX 5060 y 1,57 kg",
+   "summary": "LG adelantó su gama gram Pro para el CES 2027 y asegura que es el portátil de 17 pulgadas con gráficos RTX más ligero del mundo. Falta conocer la potencia de la gráfica.",
+   "why": "",
+   "date": 1798557941000,
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+     "title": "LG teases the world's lightest 3.46-pound 17-inch RTX 5060 laptop"
+    },
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/portatil-gram-pro-2027-rtx-5060/",
+     "title": "Una RTX 5060 y una pantalla de 17 pulgadas en apenas 1,57 kg: así es el nuevo LG Gram Pro"
+    }
+   ]
+  },
+  {
+   "id": "fc37d8426a",
+   "topic": "ia",
+   "ai": true,
+   "importance": 3,
+   "title": "Anthropic retira una función de Claude que analizaba el PC",
+   "summary": "La app de escritorio de Claude incluía un módulo oculto capaz de generar un informe de 136 campos sobre el equipo. Anthropic dice que era una prueba para detectar granjas de cuentas y reventa de accesos, que no leyó conversaciones y que ya la desactivó.",
+   "why": "",
+   "date": 1798552830000,
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/29/la-app-de-escritoro-de-claude-revisaba-el-antivirus-la-red-y-hasta-las-pulsaciones-del-teclado-esto-es-lo-que-dice-anthropic/",
+     "title": "La app de escritoro de Claude revisaba el antivirus, la red y hasta las pulsaciones del teclado: esto es lo que dice Anthropic"
+    },
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+     "title": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+     "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"
+    }
+   ]
+  },
+  {
+   "id": "c237bc1806",
+   "topic": "ia",
+   "ai": true,
+   "importance": 3,
+   "title": "ChatGPT permite crear y probar apps de iPhone desde el móvil",
+   "summary": "OpenAI añadió a Codex Cloud una vista previa interactiva de apps para iPhone y iPad. Se puede describir la app, probarla en el navegador y pedir cambios, pero no instalarla ni publicarla en la App Store.",
+   "why": "Ya no hace falta un Mac para probar un primer prototipo, aunque sí para compilar e instalar la app.",
+   "date": 1798548416000,
+   "sources": [
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+     "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil"
+    }
+   ]
+  },
+  {
+   "id": "d258b5f7b9",
+   "topic": "pc",
+   "ai": true,
+   "importance": 4,
+   "title": "Filtración: Intel no lanzaría más gráficas para jugar",
+   "summary": "El filtrador Jaykihn afirma que Intel no sacará tarjetas Xe4 Druid para consumidores, después de los rumores sobre la cancelación de Celestial. La información procede de una filtración.",
+   "why": "De cumplirse, Nvidia y AMD quedarían sin un tercer competidor en gráficas para jugar.",
+   "date": 1798542173000,
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/tarjetas-graficas/intel-abandona-graficas-arc-druid-filtracion/",
+     "title": "NVIDIA y AMD se quedan solos: una filtración apunta a que Intel abandona las gráficas para jugar"
+    }
+   ]
+  },
+  {
+   "id": "df96552bc8",
+   "topic": "pc",
+   "ai": true,
+   "importance": 3,
+   "title": "ASRock prepara un PC con SteamOS para competir con la Steam Machine",
+   "summary": "Es un equipo de unos ocho litros con una Radeon RX 9060 XT de 16 GB, basado en el DeskMeet X600. Usa la plataforma AM5 y permite cambiar buena parte del hardware. Aún no se confirmó el procesador del modelo base.",
+   "why": "",
+   "date": 1798536354000,
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/asrock-deskmeet-x600-steamos-radeon-9060-xt-16-gb/",
+     "title": "Valve ya tiene competencia: ASRock prepara un PC gaming con SteamOS y gráfica Radeon"
+    }
+   ]
+  },
+  {
+   "id": "cf585b87d1",
+   "topic": "pc",
+   "ai": true,
+   "importance": 4,
+   "title": "EE.UU. saca a CXMT, gigante chino de la RAM, de una lista negra",
+   "summary": "El Pentágono retiró al mayor fabricante chino de DRAM de su lista de «empresas militares chinas», en cumplimiento de un fallo judicial de agosto. Otras restricciones siguen vigentes.",
+   "why": "No se espera que baje el precio de la RAM a corto plazo, porque la demanda de la IA mantiene el mercado muy tensionado.",
+   "date": 1798531620000,
+   "sources": [
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
+     "title": "EEUU levanta uno de los vetos al mayor fabricante chino de RAM. La mala noticia está en cuándo se prevé un alivio en los precios"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+     "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
+    }
+   ]
+  },
+  {
+   "id": "67839fab93",
+   "topic": "pc",
+   "ai": true,
+   "importance": 3,
+   "title": "Aparecen precios de los Intel Nova Lake con 144 MB de caché",
+   "summary": "La tienda británica LambdaTek listó los Nova Lake BFC a precios equivalentes a entre 500 y 713 dólares. Hay dudas sobre la exactitud de los precios y la disponibilidad.",
+   "why": "Su gran caché apunta a competir en juegos con los procesadores 3D V-Cache de AMD.",
+   "date": 1798467000000,
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+     "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713"
+    }
+   ]
+  }
+ ]
+}
