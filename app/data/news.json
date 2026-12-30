@@ -1,5 +1,5 @@
 {
- "updated": 1798631507197,
+ "updated": 1798645181189,
  "aiStatus": "off",
  "failed": [],
  "briefing": {
@@ -30,36 +30,92 @@
  },
  "stories": [
   {
-   "id": "a24283572b",
-   "topic": "pc",
+   "id": "341cedabf9",
+   "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "En Amazon Prime puedes ver hoy mismo una pequeña sorpresa del cine de suspense que merece 90 minutos de tu noche",
-   "summary": "Para una película de suspense, dame antes a un tipo convencido de que está a punto de salirse con la suya que a un villano de manual, sobre todo si hay dinero de por medio. No necesito ni mucho menos que sea un genio del mal, todo lo contrario, me gustan más…",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "summary": "The latest attacks have drawn condemnation from countries around the world.",
    "why": "",
-   "date": 1798631209000,
+   "date": 1798644916000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
    "sources": [
     {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/tv-series/noticias/amazon-prime-puedes-ver-hoy-pequena-sorpresa-cine-suspense-que-merece-90-minutos-tu-noche",
-     "title": "En Amazon Prime puedes ver hoy mismo una pequeña sorpresa del cine de suspense que merece 90 minutos de tu noche"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique"
     }
    ]
   },
   {
-   "id": "da9fc1a42d",
+   "id": "cdf7ddde83",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Fan violence halts football game in Mogadishu",
-   "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "why": "",
-   "date": 1798630415000,
+   "date": 1798644739000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-     "title": "Fan violence halts football game in Mogadishu"
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+    }
+   ]
+  },
+  {
+   "id": "b527f9d395",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Un bug de Oblivion en el que podías lanzar melones inspiró uno de los juegos cozy más populares de los últimos años",
+   "summary": "Hay cierta magia en algunos bugs de ciertos videojuegos, tanto como para inspirar la creación de nuevos títulos. Ese es el caso de The Elder Scrolls IV: Oblivion, donde uno de sus fallos más divertidos daría lugar a Slime Rancher; que es uno de los juegos…",
+   "why": "",
+   "date": 1798644650000,
+   "image": "https://i.blogs.es/18a20d/slime-rancher-2-2000x1270-1-/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/juegos/slime-rancher/noticias/bug-oblivion-que-podias-lanzar-melones-inspiro-uno-juegos-cozy-populares-ultimos-anos",
+     "title": "Un bug de Oblivion en el que podías lanzar melones inspiró uno de los juegos cozy más populares de los últimos años"
+    }
+   ]
+  },
+  {
+   "id": "f89fce16a5",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "La Nintendo 3DS sigue dando sorpresas: consigue ejecutar dos clásicos de Kingdom Hearts (incluso en 3D)",
+   "summary": "Si tienes una Nintendo 3DS en casa, y creías que ya no servía para nada, podrías estar equivocado, y es que habrían conseguido ejecutar dos juegos de Kingdom Hearts en ella de forma nativa, e incluso uno de ellos con la función en 3D, por lo que llega a…",
+   "why": "",
+   "date": 1798644631000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2025/09/ds.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/nintendo-3ds-ejecutar-kingdom-hearts-3d/",
+     "title": "La Nintendo 3DS sigue dando sorpresas: consigue ejecutar dos clásicos de Kingdom Hearts (incluso en 3D)"
+    }
+   ]
+  },
+  {
+   "id": "d790ec403d",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "why": "",
+   "date": 1798644420000,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "title": "How to get the AI pop-ups in your Google Docs to go away"
     }
    ]
   },
@@ -68,32 +124,1024 @@
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-   "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big…",
+   "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+   "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of…",
    "why": "",
-   "date": 1798630327000,
+   "date": 1798643892000,
+   "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399",
    "sources": [
     {
      "name": "The Guardian",
      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-     "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live"
+     "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live"
     }
    ]
   },
   {
-   "id": "248bb00196",
+   "id": "b1bd4ce7c5",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Resident investigated after eight killed in German building collapse",
-   "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+   "title": "Where investors see opportunity in commercial real estate in 2027",
+   "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
    "why": "",
-   "date": 1798630230000,
+   "date": 1798643709000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108560899-1796062487524-gettyimages-2241476217-anotherday129720131_ryzc8i7z.jpeg?v=1796062493&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+     "title": "Where investors see opportunity in commercial real estate in 2027"
+    }
+   ]
+  },
+  {
+   "id": "b619b5f366",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day…",
+   "why": "",
+   "date": 1798643708000,
+   "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live"
+    }
+   ]
+  },
+  {
+   "id": "5d4c3ad257",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+   "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día del cierre, y la dio a conocer el…",
+   "why": "",
+   "date": 1798643628000,
+   "image": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "Xataka",
+     "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+     "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona"
+    }
+   ]
+  },
+  {
+   "id": "8490b45613",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+   "summary": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life. David Parkes, 61, received a…",
+   "why": "",
+   "date": 1798643619000,
+   "image": "https://i.guim.co.uk/img/media/2c967780ffc3dfc56371690ace31663513030eef/55_821_2872_2297/master/2872.jpg?width=700&quality=85&auto=format&fit=max&s=6265bafab34e66bbcbd9cffeec2983fc",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+     "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’"
+    }
+   ]
+  },
+  {
+   "id": "92639ef865",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "why": "",
+   "date": 1798643412000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-     "title": "Resident investigated after eight killed in German building collapse"
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+    }
+   ]
+  },
+  {
+   "id": "0c06150564",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+   "summary": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.",
+   "why": "",
+   "date": 1798643333000,
+   "image": "https://cdn.mos.cms.futurecdn.net/TF4DPpDVX5bns4iujj6mtS-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+     "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings"
+    }
+   ]
+  },
+  {
+   "id": "3b925770f9",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+   "why": "",
+   "date": 1798643284000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2012-11-27T120000Z_879551303_GM1E8BQ1OFB01_RTRMADP_3_JETAIRWAYS-ETIHAD-STAKE-1798640573.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+     "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
+    }
+   ]
+  },
+  {
+   "id": "6398e1d109",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Germany questions legality of US strikes on Cuba",
+   "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
+   "why": "",
+   "date": 1798642932000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798642918.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+     "title": "Germany questions legality of US strikes on Cuba"
+    }
+   ]
+  },
+  {
+   "id": "29956b3220",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Muse de Meta en España: qué es y que debes revisar antes de conectarlo",
+   "summary": "Muse es el agente personal de IA de Meta. La principal novedad es que ya está disponible en España y cada vez más personas lo están usando. Lo que pasa es que, a diferencia de un chatbot convencional, este es un agente que puede actuar en tu nombre. Es decir,…",
+   "why": "",
+   "date": 1798642837000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Muse-Meta.jpg",
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/30/muse-de-meta-en-espana-que-es-y-que-debes-revisar-antes-de-conectarlo/",
+     "title": "Muse de Meta en España: qué es y que debes revisar antes de conectarlo"
+    }
+   ]
+  },
+  {
+   "id": "47cc0d5c6e",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+   "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just the…",
+   "why": "",
+   "date": 1798642823000,
+   "image": "https://i.guim.co.uk/img/media/619d6e52bebd42e920882bbeea1b3350564119d8/9_60_4620_3695/master/4620.jpg?width=700&quality=85&auto=format&fit=max&s=0f7afb021a35fb665b36434ed07a9c16",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
+     "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups"
+    }
+   ]
+  },
+  {
+   "id": "73c2cf2c61",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+   "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
+   "why": "",
+   "date": 1798642800000,
+   "image": "https://cdn.mos.cms.futurecdn.net/pLCynfucyUhiHmHnvgNT7a-970-80.png",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+     "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026"
+    }
+   ]
+  },
+  {
+   "id": "220a06dd19",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+   "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+   "why": "",
+   "date": 1798642800000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Witness-Thumbnail2-1798613103.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+     "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
+    }
+   ]
+  },
+  {
+   "id": "4974b245a9",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La diáspora cubana en Miami reacciona a las acciones de Trump en Cuba",
+   "summary": "Muchos de ellos llevan décadas fuera de Cuba y han recibido con cierta esperanza la noticia de la intervención estadounidense en la isla. Sin embargo, parte de la diáspora cubana en Miami lleva ese júbilo con una mezcla de preocupación por la suerte de los…",
+   "why": "",
+   "date": 1798642705000,
+   "image": "https://s.france24.com/media/display/ea4328b0-0460-11f2-818f-c96e65c7c051/w:1024/p:16x9/capture-85c145c6.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-la-di%C3%A1spora-cubana-en-miami-reacciona-a-las-acciones-de-trump-en-cuba",
+     "title": "La diáspora cubana en Miami reacciona a las acciones de Trump en Cuba"
+    }
+   ]
+  },
+  {
+   "id": "971412a8ee",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
+   "summary": "El presidente de Estados Unidos, Donald Trump, y su secretario de Estado, Marco Rubio, conversaron con mandatarios de países afiliados al Escudo de las Américas. El encuentro, celebrado apenas un día después del ataque a Cuba, puso de manifiesto el respaldo…",
+   "why": "",
+   "date": 1798642451000,
+   "image": "https://s.france24.com/media/display/676a076a-0460-11f2-9cc2-59ec80bf33d0/w:1024/p:16x9/capture-8de2dc02.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-trump-habla-con-los-mandatarios-del-escudo-de-las-am%C3%A9ricas-sobre-la-situaci%C3%B3n-en-cuba",
+     "title": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba"
+    }
+   ]
+  },
+  {
+   "id": "c4448cd5f6",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
+   "summary": "El Consejo de Seguridad de la ONU se reunió de emergencia tras los ataques de Estados Unidos contra instalaciones en La Habana. Washington acusó a Cuba de almacenar drones con apoyo de Irán, mientras el Gobierno cubano rechazó las acusaciones. Rusia y China…",
+   "why": "",
+   "date": 1798642143000,
+   "image": "https://s.france24.com/media/display/935d05e4-045f-11f2-8368-b345180e84f4/w:1024/p:16x9/capture-613d7aed.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
+     "title": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba"
+    }
+   ]
+  },
+  {
+   "id": "92de59a0f9",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
+   "summary": "El pontífice expresó su profunda preocupación por la situación en Cuba tras el bombardeo estadounidense y pidió respetar la soberanía de la isla. Los obispos cubanos también reclamaron priorizar a la población.",
+   "why": "",
+   "date": 1798641780000,
+   "image": "https://static.dw.com/image/80319861_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/le%C3%B3n-xiv-pide-di%C3%A1logo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump"
+    }
+   ]
+  },
+  {
+   "id": "a1addab6e6",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "why": "",
+   "date": 1798641776000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108578868-1798577011766-gettyimages-1085852000-montana-greatfalls8415.jpeg?v=1798577041&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+     "title": "Restaurant bankruptcies hit record high in 2026"
+    }
+   ]
+  },
+  {
+   "id": "d65128c22c",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+   "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in…",
+   "why": "",
+   "date": 1798641374000,
+   "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=06aea2590f380a6b6497127ffee9c154",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+     "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match"
+    }
+   ]
+  },
+  {
+   "id": "cbb9f8e25f",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
+   "why": "",
+   "date": 1798640927000,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI"
+    }
+   ]
+  },
+  {
+   "id": "badec3de3b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+   "why": "",
+   "date": 1798640800000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32d879540f-1798494329.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+     "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts"
+    }
+   ]
+  },
+  {
+   "id": "06519a471e",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+   "why": "",
+   "date": 1798640253000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108273013-1772567406505-gettyimages-2260892699-dsc08488-edit-4.jpeg?v=1772567435&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+     "title": "Our top 10 things to watch in the stock market Wednesday"
+    }
+   ]
+  },
+  {
+   "id": "d6d073d115",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died…",
+   "why": "",
+   "date": 1798639965000,
+   "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=d0fd0018449add5f4274ad31d335f363",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
+    }
+   ]
+  },
+  {
+   "id": "4151440029",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "After years of waiting, some rare disease patients got first treatments this year",
+   "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+   "why": "",
+   "date": 1798639651000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108576252-1797954171898-552e3c2d-0862-40b5-b01b-ecbb42d2a14e.png?v=1797954211&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+     "title": "After years of waiting, some rare disease patients got first treatments this year"
+    }
+   ]
+  },
+  {
+   "id": "10e6e16dd8",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+   "summary": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
+   "why": "",
+   "date": 1798639555000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798639541.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+     "title": "Tourist bypasses security and parachutes from Tower of Pisa"
+    }
+   ]
+  },
+  {
+   "id": "55698d87fd",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Which countries support US aggression towards Cuba, and why?",
+   "summary": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
+   "why": "",
+   "date": 1798639376000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34feb6a7a7-1798635190_6298cb-1798636552.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+     "title": "Which countries support US aggression towards Cuba, and why?"
+    }
+   ]
+  },
+  {
+   "id": "849d89816a",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "ASUS recomienda dejar de usar 239 modelos de portátiles por un grave fallo de seguridad",
+   "summary": "ASUS ha lanzado una advertencia de seguridad que afecta a 239 modelos de portátiles de generaciones anteriores. La compañía recomienda a sus propietarios que dejen de utilizar estos equipos debido a una vulnerabilidad en el controlador del touchpad que ya no…",
+   "why": "",
+   "date": 1798639352000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/portatil-asus.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/asus-advertencia-seguridad-239-portatiles-fallo-touchpad/",
+     "title": "ASUS recomienda dejar de usar 239 modelos de portátiles por un grave fallo de seguridad"
+    }
+   ]
+  },
+  {
+   "id": "682a3d25eb",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+   "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email, free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes…",
+   "why": "",
+   "date": 1798639225000,
+   "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=700&quality=85&auto=format&fit=max&s=59002eebc97440a72e984f25b68ffcbc",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+     "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing"
+    }
+   ]
+  },
+  {
+   "id": "7e3eb3d029",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
+   "summary": "Disabled Indigenous woman Alice was Tasered at school in 2020 after being interviewed alone by police about alleged sexual abuse Get our breaking news email, free app or daily news podcast Queensland police and the state’s education department have agreed to…",
+   "why": "",
+   "date": 1798639222000,
+   "image": "https://i.guim.co.uk/img/media/f8a36cffd22961208de5f3549b5585dbcba8c6b0/193_0_2391_1912/master/2391.jpg?width=700&quality=85&auto=format&fit=max&s=3b6913758e463d1e22d361750c148ec1",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
+     "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland"
+    }
+   ]
+  },
+  {
+   "id": "48036557c4",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "IA en local o suscripción: qué sale más barato según el uso que le des",
+   "summary": "Entre IA en local o suscripción, para la mayoría sale más barata la suscripción, o incluso la versión gratuita. Comprar una gráfica solo para dejar de pagar 23 euros al mes tarda más de tres años en compensar, y el modelo que ejecutas en casa es peor. La cosa…",
+   "why": "",
+   "date": 1798639207000,
+   "image": "https://www.profesionalreview.com/www.profesionalreview.com/wp-content/uploads/2026/12/pccomponentes-logo.png",
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/30/ia-local-o-suscripcion/",
+     "title": "IA en local o suscripción: qué sale más barato según el uso que le des"
+    }
+   ]
+  },
+  {
+   "id": "cefe7bf109",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+   "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming…",
+   "why": "",
+   "date": 1798639200000,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+     "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink"
+    }
+   ]
+  },
+  {
+   "id": "1e12f5b9ec",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+   "summary": "A classic reborn and better than ever.",
+   "why": "",
+   "date": 1798639200000,
+   "image": "https://cdn.mos.cms.futurecdn.net/oWZwFUNxnZ83K698A2KX4U-970-80.png",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+     "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400"
+    }
+   ]
+  },
+  {
+   "id": "1066a0a908",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+   "summary": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
+   "why": "",
+   "date": 1798639200000,
+   "image": "https://cdn.mos.cms.futurecdn.net/bEEEri25hhNU2u6VgT4a2E-970-80.png",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+     "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout"
+    }
+   ]
+  },
+  {
+   "id": "56defed701",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "El nuevo videojuego de Guardianes de la Noche con más de 100.000 jugadores a la espera nos permitirá elegir entre ser cazadores o demonios",
+   "summary": "Mientras esperamos novedades de Guardianes de la Noche: La Fortaleza Infinita 2, 2027 tiene un proyecto confirmado para la marca y ese no es otro que un nuevo videojuego que ya tiene 100.000 jugadores a la espera. Se trata de Demon Slayer Mobile: Kengeki, una…",
+   "why": "",
+   "date": 1798639200000,
+   "image": "https://i.blogs.es/c1b507/tw-45814/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/manga-anime/noticias/nuevo-videojuego-guardianes-noche-100-000-jugadores-a-espera-nos-permitira-elegir-ser-cazadores-demonios",
+     "title": "El nuevo videojuego de Guardianes de la Noche con más de 100.000 jugadores a la espera nos permitirá elegir entre ser cazadores o demonios"
+    }
+   ]
+  },
+  {
+   "id": "82c6786ba3",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+   "summary": "Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.",
+   "why": "",
+   "date": 1798639150000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1ad56a-1796920682.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
+     "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism"
+    }
+   ]
+  },
+  {
+   "id": "491d8a8231",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+   "summary": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+   "why": "",
+   "date": 1798639006000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-israel-unicef-3012-1798638944.png?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+     "title": "Israel joining UNICEF board despite killing more than 20,000 children"
+    }
+   ]
+  },
+  {
+   "id": "529084b720",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+   "why": "",
+   "date": 1798638710000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+     "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
+    }
+   ]
+  },
+  {
+   "id": "786eb59646",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "why": "",
+   "date": 1798638533000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108546873-1794259550674-Rubio_Vance.jpg?v=1794260307&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028"
+    }
+   ]
+  },
+  {
+   "id": "135a92db90",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "why": "",
+   "date": 1798638515000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+    }
+   ]
+  },
+  {
+   "id": "f95582a552",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
+   "summary": "El exjefe de gobierno israelí quiere retrasar su salida argumentando que está realizando obras para aumentar la seguridad en su residencia particular",
+   "why": "",
+   "date": 1798638132000,
+   "image": "https://imagenes.elpais.com/resizer/v2/4IHGUVRARJKR3HCVJDO3N2J7TQ.jpg?auth=8aa4376e828d8ed0ee5d753225a475c8b726ec364bb3245c8a9643ad92f6c4a2&width=828",
+   "sources": [
+    {
+     "name": "El País",
+     "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+     "title": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot"
+    }
+   ]
+  },
+  {
+   "id": "050a9632d7",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "En directo: Díaz-Canel afirma que los drones cubanos \"nunca\" representaron una amenaza para EE. UU.",
+   "summary": "El presidente cubano, Miguel Díaz-Canel, aseguró este miércoles que los drones cuyas imágenes presentó Washington para justificar los ataques del 28 de diciembre contra la isla \"en ningún momento\" representaron una amenaza para Estados Unidos, mientras que…",
+   "why": "",
+   "date": 1798637948000,
+   "image": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-en-directo-trump-destaca-di%C3%A1logo-con-cuba-mientras-d%C3%ADaz-canel-niega-la-amenaza-de-los-drones",
+     "title": "En directo: Díaz-Canel afirma que los drones cubanos \"nunca\" representaron una amenaza para EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "c70c88cdef",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
+   "summary": "Moscú lanzó más de 50 misiles y unos 350 drones contra Ucrania. Los bombardeos dejaron al menos un muerto y provocaron cortes de luz generalizados, mientras ambos países preparan una nueva tregua.",
+   "why": "",
+   "date": 1798637700000,
+   "image": "https://static.dw.com/image/80321008_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos"
+    }
+   ]
+  },
+  {
+   "id": "6caf9a25f2",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "why": "",
+   "date": 1798637611000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
+    }
+   ]
+  },
+  {
+   "id": "000dde4178",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Windows 11 se despide de varias herramientas y una de ellas puede afectar a tu PC antiguo",
+   "summary": "La próxima versión de Windows 11, previsiblemente la 27H2, no arrancará en ordenadores configurados con BIOS heredada (Legacy). Microsoft ha eliminado de la instalación los archivos que lo permitían, y es solo uno de los cambios con los que el sistema ha ido…",
+   "why": "",
+   "date": 1798637420000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Administrador-de-tareas-Windows-11.jpeg",
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/30/windows-11-funciones-obsoletas/",
+     "title": "Windows 11 se despide de varias herramientas y una de ellas puede afectar a tu PC antiguo"
+    }
+   ]
+  },
+  {
+   "id": "eb5fe4fb09",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
+   "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
+   "why": "",
+   "date": 1798637191000,
+   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/d10e/live/58dfb2a0-0440-11f2-867a-3f6d23f2a099.jpg",
+   "sources": [
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo",
+     "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño"
+    }
+   ]
+  },
+  {
+   "id": "0c1fe03dee",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "why": "",
+   "date": 1798637109000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+     "title": "Bombshell court ruling takes down one of crypto’s hottest trades"
+    }
+   ]
+  },
+  {
+   "id": "0e3bab91c1",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+   "summary": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application.",
+   "why": "",
+   "date": 1798636800000,
+   "image": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+     "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps"
+    }
+   ]
+  },
+  {
+   "id": "14b2d58091",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
+   "why": "",
+   "date": 1798635600000,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
+    }
+   ]
+  },
+  {
+   "id": "d5da642a6a",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+   "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+   "why": "",
+   "date": 1798635600000,
+   "image": "https://cdn.mos.cms.futurecdn.net/zm66r2J6cQ7AFz72kNXjwA-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+     "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks"
+    }
+   ]
+  },
+  {
+   "id": "ce69a988e4",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Broadcom's upcoming AI chip packages to consume 3,000W",
+   "summary": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+   "why": "",
+   "date": 1798634400000,
+   "image": "https://cdn.mos.cms.futurecdn.net/m9raAhaFmnWrVLQd52pQLa-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+     "title": "Broadcom's upcoming AI chip packages to consume 3,000W"
+    }
+   ]
+  },
+  {
+   "id": "c1c6e68a08",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Gijón, Soria, Móstoles: los españoles que han convertido sus ciudades en videojuegos gracias a la IA",
+   "summary": "Gracias a los últimos modelos de inteligencia artificial, cualquier usuario puede crear un videojuego de forma sencilla, con solo una idea y un poco de paciencia. Es lo que hemos visto estos días con ciudades como Gijón, Soria o Móstoles, aunque hay muchos…",
+   "why": "",
+   "date": 1798633922000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/Soria-mapa.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/juegos/gijon-soria-mostoles-ciudades-videojuegos-ia/",
+     "title": "Gijón, Soria, Móstoles: los españoles que han convertido sus ciudades en videojuegos gracias a la IA"
+    }
+   ]
+  },
+  {
+   "id": "a961dfe8ff",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool",
+   "summary": "ReBIOS is a free, open-source tool that allows legacy BIOS booting back from UEFI-only PCs by running SeaBIOS under a minimal hypervisor.",
+   "why": "",
+   "date": 1798633200000,
+   "image": "https://cdn.mos.cms.futurecdn.net/7bFRcVAJk4m7vXKrpMPRHY-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+     "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool"
+    }
+   ]
+  },
+  {
+   "id": "a3225fe69f",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Microsoft prepara un menú Inicio nativo en WinUI para Windows 11 que llegaría en 2027",
+   "summary": "Microsoft prepara un menú Inicio de Windows 11 construido por completo con WinUI, su sistema nativo para crear interfaces. Según Windows Latest, el plan es tenerlo listo en 2027, con el objetivo de eliminar el pequeño retraso que se nota al pulsar la tecla de…",
+   "why": "",
+   "date": 1798632054000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/01/Menu-de-inicio-Windows-11.jpg",
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/30/menu-inicio-winui-3-windows-11/",
+     "title": "Microsoft prepara un menú Inicio nativo en WinUI para Windows 11 que llegaría en 2027"
+    }
+   ]
+  },
+  {
+   "id": "8914a7e818",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "The year AI hacked it all",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came…",
+   "why": "",
+   "date": 1798632000000,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "title": "The year AI hacked it all"
+    }
+   ]
+  },
+  {
+   "id": "66fc8f8925",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+   "summary": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+   "why": "",
+   "date": 1798632000000,
+   "image": "https://cdn.mos.cms.futurecdn.net/QbyMF95bfKaGuqCh73ZDsg-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+     "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards"
+    }
+   ]
+  },
+  {
+   "id": "1516fa8548",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
+   "summary": "A webcam you could easily shoot a video on.",
+   "why": "",
+   "date": 1798632000000,
+   "image": "https://cdn.mos.cms.futurecdn.net/iXwLktgZhu2PkhWizXWmdG-970-80.png",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
+     "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3"
+    }
+   ]
+  },
+  {
+   "id": "a24283572b",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "En Amazon Prime puedes ver hoy mismo una pequeña sorpresa del cine de suspense que merece 90 minutos de tu día",
+   "summary": "Para una película de suspense, dame antes a un tipo convencido de que está a punto de salirse con la suya que a un villano de manual, sobre todo si hay dinero de por medio. No necesito ni mucho menos que sea un genio del mal, todo lo contrario, me gustan más…",
+   "why": "",
+   "date": 1798631100000,
+   "image": "https://i.blogs.es/94b3db/mirada-intensa-en-el-restaurante-retro/1024_2000.png",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/tv-series/noticias/amazon-prime-puedes-ver-hoy-pequena-sorpresa-cine-suspense-que-merece-90-minutos-tu-noche",
+     "title": "En Amazon Prime puedes ver hoy mismo una pequeña sorpresa del cine de suspense que merece 90 minutos de tu día"
     }
    ]
   },
@@ -102,49 +1150,16 @@
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+   "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
    "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
    "why": "",
    "date": 1798630200000,
+   "image": "https://cdn.mos.cms.futurecdn.net/ewdxL7HuXQCWr28oA6FeQS-970-80.jpg",
    "sources": [
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
-     "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines"
-    }
-   ]
-  },
-  {
-   "id": "bea7d6216f",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "why": "",
-   "date": 1798630151000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
-    }
-   ]
-  },
-  {
-   "id": "2c9df32c03",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-   "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-   "why": "",
-   "date": 1798630105000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-     "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
+     "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines"
     }
    ]
   },
@@ -157,79 +1172,12 @@
    "summary": "Los aficionados a Gears of War tienen un nuevo motivo para volver a uno de los juegos menos habituales de la saga. Gears of War: Judgment, ambientado 14 años antes de los acontecimientos del primer Gears of Wars y después de E-Day, se lanzó para la Xbox 360…",
    "why": "",
    "date": 1798629947000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/gears-of-war-judgment.jpg",
    "sources": [
     {
      "name": "HardZone",
      "url": "https://hardzone.es/noticias/juegos/gears-war-judgment-pc-path-tracing/",
      "title": "Gears of War: Judgment llega a PC con Path Tracing, generación de fotogramas y gráficos mejorados"
-    }
-   ]
-  },
-  {
-   "id": "79a77fb8b4",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
-   "summary": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.",
-   "why": "",
-   "date": 1798629838000,
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo",
-     "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026"
-    }
-   ]
-  },
-  {
-   "id": "b619b5f366",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-   "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones…",
-   "why": "",
-   "date": 1798629622000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates"
-    }
-   ]
-  },
-  {
-   "id": "070e93a1fa",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Google confirma el robo de dos modelos de inteligencia artificial",
-   "summary": "El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad.",
-   "why": "",
-   "date": 1798629360000,
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Google confirma el robo de dos modelos de inteligencia artificial"
-    }
-   ]
-  },
-  {
-   "id": "d6d073d115",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-   "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died…",
-   "why": "",
-   "date": 1798628930000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
     }
    ]
   },
@@ -242,6 +1190,7 @@
    "summary": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos…",
    "why": "",
    "date": 1798628845000,
+   "image": "https://i.blogs.es/ff1be6/wang/1024_2000.png",
    "sources": [
     {
      "name": "Xataka",
@@ -259,11 +1208,30 @@
    "summary": "Si hay algo que han demostrado los amantes de los RPG de Bethesda a lo largo de los años es que, por mucho que pasen las décadas, siempre habrá alguien dispuesto a mejorar y llevar más allá juegos que parecían haberlo dicho todo. Lo hemos visto con Skyrim,…",
    "why": "",
    "date": 1798628452000,
+   "image": "https://i.blogs.es/f55312/fallout-rtx/1024_2000.jpeg",
    "sources": [
     {
      "name": "3DJuegos",
      "url": "https://www.3djuegos.com/juegos/fallout-4/noticias/antes-habia-que-pagar-para-jugar-a-fallout-4-estos-graficazos-hoy-gratis-promete-rejuvenecer-al-rpg-como-nunca",
      "title": "Antes había que pagar para jugar a Fallout 4 con estos graficazos. Desde hoy es gratis y promete rejuvenecer al RPG como nunca"
+    }
+   ]
+  },
+  {
+   "id": "b038338197",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on…",
+   "why": "",
+   "date": 1798628448000,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch"
     }
    ]
   },
@@ -276,6 +1244,7 @@
    "summary": "Apple podría presentar el iPhone 18 el 3 de marzo de 2027. La fecha no procede de ninguna filtración directa, sino de un cálculo de AppleInsider. El punto de partida es un mensaje de @earlyappleleaks, según el cual el teléfono empezaría a entregarse el…",
    "why": "",
    "date": 1798628425000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/iPhone-18-tuit.jpg",
    "sources": [
     {
      "name": "Profesional Review",
@@ -285,274 +1254,20 @@
    ]
   },
   {
-   "id": "954ea34c54",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
-   "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died A state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the…",
-   "why": "",
-   "date": 1798628419000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
-     "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse"
-    }
-   ]
-  },
-  {
    "id": "64b79f7671",
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
    "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
    "why": "",
    "date": 1798628400000,
+   "image": "https://cdn.mos.cms.futurecdn.net/D5SCWBXrqqLEfXw83KGGS5-970-80.jpg",
    "sources": [
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
-     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'"
-    }
-   ]
-  },
-  {
-   "id": "d2ee7ba435",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
-   "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK A new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast. The Home…",
-   "why": "",
-   "date": 1798628317000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
-     "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’"
-    }
-   ]
-  },
-  {
-   "id": "3acdb7c42d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-   "summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
-   "why": "",
-   "date": 1798628005000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
-    }
-   ]
-  },
-  {
-   "id": "b625c9577e",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-   "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken her lifetime earnings beyond £3bn from the global online gambling empire she grew…",
-   "why": "",
-   "date": 1798627758000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-     "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn"
-    }
-   ]
-  },
-  {
-   "id": "9a8a373edb",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-   "summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-   "why": "",
-   "date": 1798627757000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-     "title": "Why Iran has warned South Korea over naval operations near Hormuz"
-    }
-   ]
-  },
-  {
-   "id": "5766f4c12a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "why": "",
-   "date": 1798627655000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack"
-    }
-   ]
-  },
-  {
-   "id": "f834dd0340",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
-   "summary": "El pontífice advierte del riesgo de agravar el sufrimiento de una población que ya atraviesa una profunda crisis económica y humanitaria",
-   "why": "",
-   "date": 1798627586000,
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
-     "title": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada"
-    }
-   ]
-  },
-  {
-   "id": "d8ee0e30b6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio",
-   "summary": "Esta decisión abre la puerta al fin de las sanciones de Washington contra Ankara. Diversas fuentes apuntan a que el armamento se ha enviado a Indonesia",
-   "why": "",
-   "date": 1798627395000,
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
-     "title": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio"
-    }
-   ]
-  },
-  {
-   "id": "51d45815e9",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-   "summary": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-   "why": "",
-   "date": 1798627120000,
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o",
-     "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026"
-    }
-   ]
-  },
-  {
-   "id": "e3fba8dc62",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "why": "",
-   "date": 1798626669000,
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
-    }
-   ]
-  },
-  {
-   "id": "88faa73265",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-   "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-   "why": "",
-   "date": 1798626518000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
-     "title": "Co-pilot who survived Nigeria plane crash dies in hospital"
-    }
-   ]
-  },
-  {
-   "id": "2337026d28",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Amsterdam protesters condemn US military strikes on Cuba",
-   "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-   "why": "",
-   "date": 1798625746000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-     "title": "Amsterdam protesters condemn US military strikes on Cuba"
-    }
-   ]
-  },
-  {
-   "id": "135a92db90",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-   "why": "",
-   "date": 1798625702000,
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
-    }
-   ]
-  },
-  {
-   "id": "84717588a8",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "why": "",
-   "date": 1798625620000,
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-     "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-    }
-   ]
-  },
-  {
-   "id": "e318ea30f6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-   "summary": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right • Share your memories of northern soul and Wigan Casino Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has…",
-   "why": "",
-   "date": 1798625094000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
-     "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74"
+     "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models"
     }
    ]
   },
@@ -565,62 +1280,12 @@
    "summary": "MCHOSE ha lanzado el GT 75, un teclado gaming con interruptores magnéticos de efecto Hall y una tasa de sondeo de 16.000 Hz. Eso significa que envía al PC el estado de las teclas 16.000 veces por segundo. Cuesta 199 dólares en la tienda de la marca, en…",
    "why": "",
    "date": 1798624819000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/MCHOSE-GT-75-2.jpg",
    "sources": [
     {
      "name": "Profesional Review",
      "url": "https://www.profesionalreview.com/2026/12/30/nuevo-mchose-gt-75/",
      "title": "MCHOSE lanza el GT 75, un teclado magnético de aluminio con 16.000 Hz por 199 dólares"
-    }
-   ]
-  },
-  {
-   "id": "7fe35834fc",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "why": "",
-   "date": 1798624625000,
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
-    }
-   ]
-  },
-  {
-   "id": "b169dba359",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Adoption rights campaigner Philomena Lee dies",
-   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-   "why": "",
-   "date": 1798624451000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-     "title": "Adoption rights campaigner Philomena Lee dies"
-    }
-   ]
-  },
-  {
-   "id": "edcbd8dd42",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
-   "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications through…",
-   "why": "",
-   "date": 1798623210000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
-     "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers"
     }
    ]
   },
@@ -633,6 +1298,7 @@
    "summary": "Hay ideas que parecen adelantadas a su tiempo y que, años después, siguen teniendo sentido. Una de ellas es la del Sony Xperia Play, aquel smartphone que incorporaba un mando deslizante para convertirlo en una pequeña consola retro portátil. AYANEO quiere…",
    "why": "",
    "date": 1798623152000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/ayaneo-pocket-play.jpg",
    "sources": [
     {
      "name": "HardZone",
@@ -650,28 +1316,12 @@
    "summary": "Mientras buena parte de la industria tecnológica quiere hacer ver a los detractores de la IA las capacidades de esta tecnología, uno de los máximos responsables de su desarrollo en Meta ha preferido tirar por tierra cualquier posibilidad de entendimiento y…",
    "why": "",
    "date": 1798623047000,
+   "image": "https://i.blogs.es/ff9782/alexandr_wang-_chief_a.i._office-1-/1024_2000.jpeg",
    "sources": [
     {
      "name": "3DJuegos",
      "url": "https://www.3djuegos.com/tecnologia/noticias/humanos-somos-retrasados-ia-sera-quien-controle-mercado-se-filtra-que-piensa-nosotros-fichaje-estrella-zuckerberg",
      "title": "\"Los humanos somos retrasados\" y la IA será quien controle el mercado. Se filtra lo que piensa de nosotros el fichaje estrella de Zuckerberg"
-    }
-   ]
-  },
-  {
-   "id": "69fa193318",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump necesita una victoria; el régimen cubano, sobrevivir",
-   "summary": "El ataque de Trump pretende destrabar un año de negociaciones con el régimen cubano",
-   "why": "",
-   "date": 1798623000000,
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
-     "title": "Trump necesita una victoria; el régimen cubano, sobrevivir"
     }
    ]
   },
@@ -684,147 +1334,12 @@
    "summary": "YouTube planea ofrecer el próximo año los primeros videos bajo el nuevo formato AV2, sucesor de AV1 que actualmente no cuenta con decodificadores por hardware en las actuales GPU, pero un proyecto quiere sortear esta limitación, que ya ha sido testeada en una…",
    "why": "",
    "date": 1798622646000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/RX-7900-XT-decodifica-AV2-en-4K-a-189-FPS-sin-nueva-placa.jpg",
    "sources": [
     {
      "name": "Profesional Review",
      "url": "https://www.profesionalreview.com/2026/12/30/rx-7900-xt-decodifica-av2-189-fps-hardware/",
      "title": "RX 7900 XT decodifica video AV2 a 189 fps sin hardware nuevo"
-    }
-   ]
-  },
-  {
-   "id": "6e69036360",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-   "why": "",
-   "date": 1798622215000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-     "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
-    }
-   ]
-  },
-  {
-   "id": "f223ace9aa",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-   "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-   "why": "",
-   "date": 1798621803000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-     "title": "Russian attacks on Ukraine kill at least one, trap miners underground"
-    }
-   ]
-  },
-  {
-   "id": "7e7c57f5dd",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-   "summary": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
-   "why": "",
-   "date": 1798621249000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-     "title": "Mongolia names 11-year-old boy as its highest Buddhist leader"
-    }
-   ]
-  },
-  {
-   "id": "c14c55eebb",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
-   "summary": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continues London councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away from the capital…",
-   "why": "",
-   "date": 1798621216000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
-     "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away"
-    }
-   ]
-  },
-  {
-   "id": "82a0ed217b",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
-   "summary": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT, las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían circular porque el trámite que los hace aptos no estaba…",
-   "why": "",
-   "date": 1798621212000,
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
-     "title": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA"
-    }
-   ]
-  },
-  {
-   "id": "c07193a07a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "From Saddam to Khamenei, the US has learned little about regime change",
-   "summary": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-   "why": "",
-   "date": 1798621200000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-     "title": "From Saddam to Khamenei, the US has learned little about regime change"
-    }
-   ]
-  },
-  {
-   "id": "3a42250761",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "summary": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-   "why": "",
-   "date": 1798620962000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-     "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis"
-    }
-   ]
-  },
-  {
-   "id": "2cd1112048",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
-   "summary": "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen. La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
-   "why": "",
-   "date": 1798620540000,
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos"
     }
    ]
   },
@@ -837,28 +1352,12 @@
    "summary": "Apenas ha pasado un mes desde que GTA 6 llegó al mercado y Rockstar Games ha tenido que hacer frente a varios problemas. No hablamos solo de las quejas de los jugadores con respecto a bugs o a problemas como la aparente ausencia del sistema meteorológico para…",
    "why": "",
    "date": 1798620409000,
+   "image": "https://i.blogs.es/c20a88/gta-6-2-/1024_2000.jpeg",
    "sources": [
     {
      "name": "3DJuegos",
      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/actor-gta-6-demanda-a-rockstar-contrataron-para-ser-extra-asegura-haber-visto-su-cara-donde-no-debia",
      "title": "Un actor de GTA 6 demanda a Rockstar. Lo contrataron para ser un extra, pero asegura haber visto su cara donde no debía"
-    }
-   ]
-  },
-  {
-   "id": "42470be7ce",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Two US fighter jets collide on airport runway",
-   "summary": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
-   "why": "",
-   "date": 1798620190000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-     "title": "Two US fighter jets collide on airport runway"
     }
    ]
   },
@@ -871,45 +1370,12 @@
    "summary": "Los futuros procesadores Intel Nova Lake permitirían el overclocking del NPU, según las filtraciones compartidas recientemente en redes sociales por una conocida fuente. Nova Lake permitirá overclocking en su NPU con saltos de 50 MHz La nueva generación de…",
    "why": "",
    "date": 1798619153000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/07/Intel-cambia-y-producira-sus-chips-Nova-Lake-con-nodo-18A.jpg",
    "sources": [
     {
      "name": "Profesional Review",
      "url": "https://www.profesionalreview.com/2026/12/30/intel-nova-lake-overclocking-npu-ajustes-50-mhz/",
      "title": "Intel Nova Lake permitiría realizar overclocking en la NPU con ajustes precisos de 50 MHz"
-    }
-   ]
-  },
-  {
-   "id": "31e97edcba",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "why": "",
-   "date": 1798619119000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years"
-    }
-   ]
-  },
-  {
-   "id": "befbf6e250",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-   "summary": "Top women's players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
-   "why": "",
-   "date": 1798618995000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-     "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money"
     }
    ]
   },
@@ -922,6 +1388,7 @@
    "summary": "En un punto limpio de Estados Unidos le han arreglado las Navidades a un aficionado al PC. Estaba charlando con un empleado y le contó que quería montarse un ordenador, pero que se le iba de precio. El trabajador le dio lo que tenía a mano: una placa base,…",
    "why": "",
    "date": 1798617887000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/piezas-regaladas-reddit-z87-radeon-ram.webp",
    "sources": [
     {
      "name": "Profesional Review",
@@ -939,6 +1406,7 @@
    "summary": "Samsung calienta motores para el CES 2027. La compañía ha adelantado su nueva gama de monitores gaming Odyssey, con seis modelos de entre 32 y 57 pulgadas, y el más rápido llega a los 720 Hz. Todavía no ha dicho cuánto costarán ni cuándo saldrán a la venta.…",
    "why": "",
    "date": 1798617658000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Samsung-TVs-and-Displays-CES-2027-2027-Odyssey-G.jpg",
    "sources": [
     {
      "name": "Profesional Review",
@@ -956,28 +1424,12 @@
    "summary": "Microsoft ha aprovechado los últimos días de 2026 para presentar un nuevo accesorio para sus consolas Xbox. Se trata del Xbox Mando inalámbrico Edición Especial Fire Breaker, un mando inalámbrico que llega con un diseño inspirado en el Año Nuevo Lunar y que,…",
    "why": "",
    "date": 1798617463000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/mando-xbox-brraker.jpg",
    "sources": [
     {
      "name": "HardZone",
      "url": "https://hardzone.es/noticias/perifericos/xbox-mando-fire-breaker-ano-lunar/",
      "title": "El Año Nuevo Lunar llega a Xbox con un nuevo mando de edición limitada"
-    }
-   ]
-  },
-  {
-   "id": "4b544cafe4",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Gears of War: Judgment llega oficialmente a PC gracias al trabajo de un modder",
-   "summary": "El catálogo de Xbox 360 sigue achicando su lista de pendientes que ya funcionan en PC, esta vez le tocó al port nativo de Gears of War: Judgment, que ya funciona en ordenador mediante una recompilación desarrollada por el modder OverkillLabs, una alternativa…",
-   "why": "",
-   "date": 1798615227000,
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/30/gears-of-war-judgment-llega-pc-modder/",
-     "title": "Gears of War: Judgment llega oficialmente a PC gracias al trabajo de un modder"
     }
    ]
   },
@@ -990,6 +1442,7 @@
    "summary": "Hace unos días salió a la luz que solo el 10% del tiempo de juego registrado en Steam durante 2026 pertenecía a títulos estrenados este año. Ahora que estamos a punto de comenzar 2027, Valve ha publicado su tradicional recopilatorio con los videojuegos que…",
    "why": "",
    "date": 1798615013000,
+   "image": "https://i.blogs.es/ebd6c8/original/1024_2000.jpeg",
    "sources": [
     {
      "name": "3DJuegos",
@@ -1007,130 +1460,12 @@
    "summary": "Mientras esperamos tener noticias sobre Half-Life 3, este universo creado por Valve sigue demostrando que tiene mucho que ofrecer gracias a la comunidad de usuarios que continúa ampliando las posibilidades de este clásico. Uno de sus últimos trabajos ha…",
    "why": "",
    "date": 1798613436000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/mod-half-life.jpg",
    "sources": [
     {
      "name": "HardZone",
      "url": "https://hardzone.es/noticias/juegos/mod-half-life-reprocessing-mod-2026-black/",
      "title": "Este mod de Half-Life ofrece una nueva historia de 5 horas en Black Mesa gratis y es el mejor de 2026"
-    }
-   ]
-  },
-  {
-   "id": "6313be1442",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "A Bethesda se la critica más de lo que muchas veces merece, pero cuando lo hacen bien, lo hacen bien. CD Projekt debería tomar buena nota",
-   "summary": "En mi Xbox, Fallout 4 ronda los 350 mods instalados, casi todos de mejoras gráficas y de sonido, y con Skyrim la historia se parece bastante. Estoy así de mal, ¿qué le voy a hacer? No dejo de jugar a estos títulos, pero cada poco tiempo me toca volver a…",
-   "why": "",
-   "date": 1798612247000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim-special-edition/noticias/mis-mods-skyrim-fallout-4-fallan-que-me-gustaria-asi-cd-projekt-debe-copiar-modelo-bethesda-pensarselo-dos-veces",
-     "title": "A Bethesda se la critica más de lo que muchas veces merece, pero cuando lo hacen bien, lo hacen bien. CD Projekt debería tomar buena nota"
-    }
-   ]
-  },
-  {
-   "id": "920d37318b",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "El videojuego y el arte invisible de no tratar al jugador como un idiota",
-   "summary": "Comencemos dejando las cosas claras: a nadie le gusta que le suelten una chapa antes de jugar. El videojuego es un medio interactivo en el que la diversión de quien lo practica nace de la interacción entre un individuo y un espacio de juego. Esta relación…",
-   "why": "",
-   "date": 1798609605000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/pc/noticias/videojuego-arte-invisible-no-tratar-al-jugador-como-idiota",
-     "title": "El videojuego y el arte invisible de no tratar al jugador como un idiota"
-    }
-   ]
-  },
-  {
-   "id": "ab445f4023",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Scorpion Rebar: obtienen hasta un 17% más de fps en una RTX 2070 sin modificar firmware",
-   "summary": "Las tarjetas gráficas más antiguas de Nvidia pertenecientes a las series RTX 20 y GTX 16, pueden activar Resizable BAR sin modificar el BIOS. Scorpion Rebar: Activa Resizable BAR en RTX 20 y GTX 16 Hasta ahora, aprovechar esta tecnología en gráficas de la…",
-   "why": "",
-   "date": 1798608326000,
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/30/scorpion-rebar-17-fps-rtx-2070-firmware/",
-     "title": "Scorpion Rebar: obtienen hasta un 17% más de fps en una RTX 2070 sin modificar firmware"
-    }
-   ]
-  },
-  {
-   "id": "2f86212110",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "De todas las tonterías que le pusimos a nuestra PS2 en la época del tuning, pocas tenían tanto sentido como una llave de contacto",
-   "summary": "Hubo una época en la que, tras pasarnos media hora pensando en qué color íbamos a ponerle a los neones montados bajo nuestro Peugeot 206, te dabas cuenta de hasta qué punto ni tenías ese coche ni podías permitírselo. Era entonces cuando apagabas la consola y…",
-   "why": "",
-   "date": 1798606856000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/ps2/noticias/todas-tonterias-que-le-pusimos-a-nuestra-ps2-epoca-tuning-pocas-tenian-sentido-como-llave-contacto",
-     "title": "De todas las tonterías que le pusimos a nuestra PS2 en la época del tuning, pocas tenían tanto sentido como una llave de contacto"
-    }
-   ]
-  },
-  {
-   "id": "360b681462",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Madoka Magica empezará 2027 con una nueva historia que no vimos en el anime",
-   "summary": "Tras el éxito de Puella Magi Madoka Magica La película. La noche de Walpurgis: El ascenso, Madoka Magica ya prepara su siguiente proyecto, que contará una nueva historia. Se trata de Magia Exedra, un videojuego de rol gratuito para dispositivos móviles y PC…",
-   "why": "",
-   "date": 1798604211000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/manga-anime/noticias/madoka-magica-empezara-2027-nueva-historia-que-no-vimos-anime",
-     "title": "Madoka Magica empezará 2027 con una nueva historia que no vimos en el anime"
-    }
-   ]
-  },
-  {
-   "id": "f01399fed2",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Intel Xe5 impulsará los chips Explorer Island hacia 2028",
-   "summary": "Mientras la industria sigue buscando alternativas accesibles frente a las restricciones de suministro y exportación que afectan a las aceleradoras, Intel ya planea los próximos pasos en su hoja de ruta de hardware con informaciones sobre Xe5. Intel Xe5 de…",
-   "why": "",
-   "date": 1798602736000,
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/30/intel-xe5-impulsara-los-chips-explorer-island-hacia-2028/",
-     "title": "Intel Xe5 impulsará los chips Explorer Island hacia 2028"
-    }
-   ]
-  },
-  {
-   "id": "b54709e5d6",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "RTX 40: herramienta gratuita desbloquea núcleos CUDA ocultos",
-   "summary": "Una nueva herramienta gratuita y de código abierto permite reactivar núcleos CUDA deshabilitados en las tarjetas gráficas RTX 40 sin necesidad de modificar el VBIOS. El desarrollo, denominado nv-uefi-unlocker, aprovecha una configuración temporal que puede…",
-   "why": "",
-   "date": 1798595697000,
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/30/rtx-40-herramienta-desbloquea-nucleos-cuda/",
-     "title": "RTX 40: herramienta gratuita desbloquea núcleos CUDA ocultos"
     }
    ]
   },
@@ -1143,6 +1478,7 @@
    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "why": "",
    "date": 1798588946000,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
    "sources": [
     {
      "name": "TechCrunch",
@@ -1160,28 +1496,12 @@
    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
    "why": "",
    "date": 1798586636000,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
    "sources": [
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
      "title": "We dug, we pestered, we published: our favorite scoops of 2026"
-    }
-   ]
-  },
-  {
-   "id": "979c511056",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-   "summary": "Patrick Gibson talks being Bond in videogame form.",
-   "why": "",
-   "date": 1798585634000,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-     "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson"
     }
    ]
   },
@@ -1194,62 +1514,12 @@
    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
    "why": "",
    "date": 1798584281000,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
    "sources": [
     {
      "name": "The Verge",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
-    }
-   ]
-  },
-  {
-   "id": "179df247fe",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años",
-   "summary": "Minority Report surgió en 2002 de la mano de Steven Spielberg y Tom Cruise para dar lugar a una revolucionaria idea: ¿qué pasa si en un mundo futurista la ciencia es capaz de detener a los criminales antes de que cometan el delito? Una de las escenas más…",
-   "why": "",
-   "date": 1798579849000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/puzle/noticias/escena-minority-report-tom-cruise-dio-origen-a-uno-juegos-cozy-originales-ultimos-anos",
-     "title": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años"
-    }
-   ]
-  },
-  {
-   "id": "b8f00483fe",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-   "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
-   "why": "",
-   "date": 1798577382000,
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-     "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks"
-    }
-   ]
-  },
-  {
-   "id": "3605fbe5eb",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Recibió decenas de críticas hace 12 días, pero sus autores ahora están descorchando el champán. Stranger Than Heaven tiene un logro que celebrar",
-   "summary": "RGG Studio será una de las desarrolladoras que marcará el inicio de 2027 con un nuevo juego, pero ya tiene motivos para montar una fiesta en la oficina. Stranger Than Heaven ha protagonizado varias noticias durante los últimos días por su demo, pues muchos de…",
-   "why": "",
-   "date": 1798577205000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/recibio-decenas-criticas-hace-12-dias-sus-autores-ahora-estan-descorchando-champan-stranger-than-heaven-tiene-logro-que-celebrar",
-     "title": "Recibió decenas de críticas hace 12 días, pero sus autores ahora están descorchando el champán. Stranger Than Heaven tiene un logro que celebrar"
     }
    ]
   },
@@ -1262,164 +1532,12 @@
    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
    "why": "",
    "date": 1798575300000,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
    "sources": [
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
      "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
-    }
-   ]
-  },
-  {
-   "id": "258a08005d",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Ejecutar una IA avanzada en tu propio PC es cada vez más fácil: solo necesitas 16 GB de RAM",
-   "summary": "Utilizar una IA online es muy sencillo, y todos hemos entrado a ChatGPT, Gemini, Claude, etc. Sin embargo, tener un modelo instalado en nuestro ordenador es más complicado, o al menos hasta ahora, ya que con solo 16 GB de RAM podremos tener una versión…",
-   "why": "",
-   "date": 1798574612000,
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/inteligencia-artificial/ejecutar-ia-avanzada-pc-16-gb-ram/",
-     "title": "Ejecutar una IA avanzada en tu propio PC es cada vez más fácil: solo necesitas 16 GB de RAM"
-    }
-   ]
-  },
-  {
-   "id": "cd53bc8c2b",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés",
-   "summary": "El terror japonés siempre ha destacado por tener la habilidad de transmitir las facetas más desagradables del ser humano, ya sea a través del manga, el cine o cualquier otro formato. En 1999, el primer Silent Hill consiguió plasmar lo mismo, pero no hubiera…",
-   "why": "",
-   "date": 1798574449000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
-     "title": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés"
-    }
-   ]
-  },
-  {
-   "id": "5eb273c1fd",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-   "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
-   "why": "",
-   "date": 1798574400000,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-     "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
-    }
-   ]
-  },
-  {
-   "id": "9f9b2d80ee",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
-   "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
-   "why": "",
-   "date": 1798574386000,
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-     "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI"
-    }
-   ]
-  },
-  {
-   "id": "32b2099b67",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año",
-   "summary": "Cambio de planes con Warhammer 40.000: Dark Heresy. A menos de un mes de su lanzamiento original, Owlcat Games anuncia que el RPG de ciencia ficción necesita más tiempo de pulido; decisión que obliga a la compañía a empujar el lanzamiento del título de forma…",
-   "why": "",
-   "date": 1798571810000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
-     "title": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año"
-    }
-   ]
-  },
-  {
-   "id": "3d82b0b2df",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-   "summary": "I am altering the deal, pray I don't alter it any further.",
-   "why": "",
-   "date": 1798570590000,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-     "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
-    }
-   ]
-  },
-  {
-   "id": "c69f7f0eac",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Warhammer 40,000: Dark Heresy retrasa su lanzamiento hasta febrero de 2027",
-   "summary": "Si estabas esperando por Warhammer 40,000: Dark Heresy, tenemos malas noticias, y es que pese a que su retraso no es de meses, sí que tardará más en llegar de lo que creíamos, pues su lanzamiento estaba previsto para el 28 de enero, y, sin embargo, lo habrían…",
-   "why": "",
-   "date": 1798569114000,
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/juegos/warhammer-40000-dark-heresy-retrasa-lanzamiento-febrero-2027/",
-     "title": "Warhammer 40,000: Dark Heresy retrasa su lanzamiento hasta febrero de 2027"
-    }
-   ]
-  },
-  {
-   "id": "3266e88252",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Uno de los juegos que definieron la primera PlayStation nació mientras su creador intentaba ganar una carrera de Super Mario Kart",
-   "summary": "En la década de los noventa, Sony tenía muchos retos que afrontar para competir contra Nintendo y SEGA. Uno de ellos fue el nacimiento de mascotas icónicas, como el caso de Spyro, pero el género de carreras también tuvo su propio proceso. Uno de los títulos…",
-   "why": "",
-   "date": 1798569052000,
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/retro-gaming/noticias/uno-juegos-que-definieron-primera-playstation-nacio-su-creador-intentaba-ganar-carrera-super-mario-kart",
-     "title": "Uno de los juegos que definieron la primera PlayStation nació mientras su creador intentaba ganar una carrera de Super Mario Kart"
-    }
-   ]
-  },
-  {
-   "id": "92d134a352",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "GTA 6 just made me love Crimson Desert even more",
-   "summary": "Pywel is just fantasy Florida.",
-   "why": "",
-   "date": 1798567200000,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
-     "title": "GTA 6 just made me love Crimson Desert even more"
     }
    ]
   },
@@ -1468,7 +1586,8 @@
      "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo",
      "title": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba"
     }
-   ]
+   ],
+   "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=700&quality=85&auto=format&fit=max&s=6d327d5f0e040748174aee6b0ffa9d0a"
   },
   {
    "id": "ff9f0bf2b7",
@@ -1485,7 +1604,8 @@
      "url": "https://www.dw.com/es/espa%C3%B1a-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-xml-mrss",
      "title": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno"
     }
-   ]
+   ],
+   "image": "https://static.dw.com/image/80316538_6.jpg"
   },
   {
    "id": "46e425891e",
@@ -1507,7 +1627,8 @@
      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
     }
-   ]
+   ],
+   "image": "https://i.blogs.es/731187/original/1024_2000.jpeg"
   },
   {
    "id": "dc7033dcab",
@@ -1524,7 +1645,8 @@
      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
     }
-   ]
+   ],
+   "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080"
   },
   {
    "id": "7bb4006753",
@@ -1535,6 +1657,7 @@
    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
    "why": "",
    "date": 1798560300000,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
    "sources": [
     {
      "name": "TechCrunch",
@@ -1573,7 +1696,8 @@
      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?"
     }
-   ]
+   ],
+   "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2"
   },
   {
    "id": "bb7cf6f444",
@@ -1584,6 +1708,7 @@
    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
    "why": "",
    "date": 1798559100000,
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
    "sources": [
     {
      "name": "TechCrunch",
@@ -1607,7 +1732,8 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
      "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations"
     }
-   ]
+   ],
+   "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=84d04b6899ac01e896df8125ba40392c"
   },
   {
    "id": "0f46816ae2",
@@ -1629,7 +1755,8 @@
      "url": "https://hardzone.es/noticias/equipos/portatil-gram-pro-2027-rtx-5060/",
      "title": "Una RTX 5060 y una pantalla de 17 pulgadas en apenas 1,57 kg: así es el nuevo LG Gram Pro"
     }
-   ]
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/ojBFoEW8D37bjiBSPU9VEd-970-80.png"
   },
   {
    "id": "17a126bdef",
@@ -1640,6 +1767,7 @@
    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
    "why": "",
    "date": 1798556400000,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
    "sources": [
     {
      "name": "Google",
@@ -1657,6 +1785,7 @@
    "summary": "Here are Google’s latest AI updates from December 2026",
    "why": "",
    "date": 1798556400000,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
    "sources": [
     {
      "name": "Google",
@@ -1670,15 +1799,16 @@
    "topic": "ia",
    "ai": false,
    "importance": 2,
-   "title": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+   "title": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo",
    "summary": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuarios o explotando en exceso su…",
    "why": "",
-   "date": 1798554647000,
+   "date": 1798554600000,
+   "image": "https://i.blogs.es/b07fbd/claude-facebook-portada-2/1024_2000.jpeg",
    "sources": [
     {
      "name": "Xataka",
      "url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
-     "title": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos"
+     "title": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo"
     }
    ]
   },
@@ -1707,24 +1837,8 @@
      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"
     }
-   ]
-  },
-  {
-   "id": "91e4d69ff7",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "PlayStation has been training AI on your personal data for months",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
-   "why": "",
-   "date": 1798552634000,
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "title": "PlayStation has been training AI on your personal data for months"
-    }
-   ]
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/zaAnNjhCr7dcCctiVtoKEc-970-80.jpg"
   },
   {
    "id": "145607c244",
@@ -1735,28 +1849,12 @@
    "summary": "El 26 de diciembre, justo después de Navidad, muchos usuarios de PlayStation recibieron un correo anunciando una actualización pensada para unificar sus políticas de privacidad y aclarar cómo se usan los datos. El detalle que ha levantado ampollas está en el…",
    "why": "",
    "date": 1798551053000,
+   "image": "https://i.blogs.es/f66655/playstation-privacidad/1024_2000.jpeg",
    "sources": [
     {
      "name": "Xataka",
      "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
      "title": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no"
-    }
-   ]
-  },
-  {
-   "id": "6577ca1e06",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I…",
-   "why": "",
-   "date": 1798549200000,
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "title": "Claude’s office suite is a logical step toward workplace slopification"
     }
    ]
   },
@@ -1775,7 +1873,8 @@
      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
      "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil"
     }
-   ]
+   ],
+   "image": "https://i.blogs.es/6f078c/openai/1024_2000.png"
   },
   {
    "id": "d258b5f7b9",
@@ -1792,7 +1891,8 @@
      "url": "https://hardzone.es/noticias/tarjetas-graficas/intel-abandona-graficas-arc-druid-filtracion/",
      "title": "NVIDIA y AMD se quedan solos: una filtración apunta a que Intel abandona las gráficas para jugar"
     }
-   ]
+   ],
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/graficas-dedicads-intel.jpg"
   },
   {
    "id": "df96552bc8",
@@ -1809,7 +1909,8 @@
      "url": "https://hardzone.es/noticias/equipos/asrock-deskmeet-x600-steamos-radeon-9060-xt-16-gb/",
      "title": "Valve ya tiene competencia: ASRock prepara un PC gaming con SteamOS y gráfica Radeon"
     }
-   ]
+   ],
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/steam-machine-asrock.jpg"
   },
   {
    "id": "cf585b87d1",
@@ -1831,7 +1932,8 @@
      "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
      "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
     }
-   ]
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-970-80.jpg"
   },
   {
    "id": "67839fab93",
@@ -1848,7 +1950,8 @@
      "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713"
     }
-   ]
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/fLcbyJUi95Kkdh9FnGGEEH-970-80.jpg"
   }
  ]
 }
