@@ -1,5 +1,5 @@
 // Primero la red; si no hay conexión, la última copia guardada.
-const CACHE = 'al-grano-1';
+const CACHE = 'al-grano-2';
 const SHELL = ['./', 'app.css', 'app.js', 'manifest.webmanifest', 'icons/180.png', 'icons/192.png', 'data/news.json'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));

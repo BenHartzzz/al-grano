@@ -5,13 +5,14 @@ import { mkdtemp, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parseFeed, cleanUrl } from '../scripts/feeds.mjs';
-import { run, pick, guessTopic } from '../scripts/update.mjs';
+import { run as realRun, addImages, pick, guessTopic } from '../scripts/update.mjs';
 
 const now = Date.now();
 const art = (id, topic = 'mundo', extra = {}) => ({ id, topic, url: `https://x.com/${id}`, title: `T ${id}`, source: 'X', date: now - 1000, excerpt: 'e', text: 't', ...extra });
 const config = { maxAgeHours: 36, keepDays: 4, maxArticlesPerCall: 60, minImportance: 2, models: ['uno', 'dos'],
   topics: { pc: 'p', ia: 'i', mundo: 'm' }, sources: [{ name: 'X' }, { name: 'Y' }] };
 const quiet = () => {};
+const run = (o) => realRun({ lookup: async () => null, ...o });
 
 async function server(handler) {
   const calls = [];
@@ -37,6 +38,23 @@ test('lee RSS con CDATA, entidades y rastreadores', () => {
 test('lee Atom y descarta enlaces peligrosos', () => {
   const [a] = parseFeed('<feed><entry><title>T</title><link rel="alternate" href="https://a.com/1"/><published>2026-12-01T00:00:00Z</published><summary>s</summary></entry></feed>', { name: 'A', topic: 'ia' });
   assert.equal(a.url, 'https://a.com/1'); assert.equal(cleanUrl('javascript:alert(1)'), null);
+});
+test('elige la imagen más grande y descarta videos', () => {
+  const item = (x) => parseFeed(`<rss><item><title>T</title><link>https://a.com/1</link><pubDate>Tue, 29 Dec 2026 10:57:18 GMT</pubDate>${x}</item></rss>`, { name: 'A', topic: 'pc' })[0].image;
+  assert.equal(item('<media:content width="140" url="https://i.com/a.jpg?w=1&amp;s=2"/><media:content width="700" url="https://i.com/b.jpg?w=7&amp;s=3"/>'), 'https://i.com/b.jpg?w=7&s=3');
+  assert.equal(item('<media:content type="video/mp4" url="https://i.com/v.mp4"/><media:thumbnail url="https://i.com/t.jpg"/>'), 'https://i.com/t.jpg');
+  assert.equal(item('<description><![CDATA[<p><img alt="x" src="https://i.com/c.jpg"></p>]]></description>'), 'https://i.com/c.jpg');
+  assert.equal(item('<media:thumbnail width="240" url="https://ichef.bbci.co.uk/ace/ws/240/x/y.jpg"/>'), 'https://ichef.bbci.co.uk/ace/ws/800/x/y.jpg');
+  assert.equal(item(''), null);
+});
+test('busca cada foto faltante una sola vez y respeta el tope', async () => {
+  const st = (id) => ({ id, importance: 2, date: 1, sources: [{ url: id }] });
+  const asked = []; const lookup = async (u) => { asked.push(u); return null; };
+  const first = [st('a'), st('b')];
+  await addImages(first, [], [], lookup, 1);
+  assert.deepEqual(asked, ['a']); assert.equal(first[1].image, undefined);
+  await addImages([st('a'), st('b')], [], first, lookup, 1);
+  assert.deepEqual(asked, ['a', 'b']);
 });
 test('clasifica fuentes mixtas y reparte el cupo', () => {
   assert.equal(guessTopic(art('a', 'mixed', { title: 'OpenAI lanza algo' })), 'ia');
