@@ -1,5 +1,5 @@
 {
- "updated": 1798584175886,
+ "updated": 1798601470535,
  "aiStatus": "off",
  "failed": [],
  "briefing": {
@@ -30,19 +30,614 @@
  },
  "stories": [
   {
-   "id": "b519d7000f",
+   "id": "e3fba8dc62",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
-   "summary": "El presidente ruso, Vladimir Putin, ha reconocido y lamentado por primera vez que un misil ruso hubiera violado el espacio aéreo de un país de la OTAN, en este caso Finlandia. El lunes 28 de diciembre le explicó al presidente finlandés que se trataba de un…",
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
    "why": "",
-   "date": 1798583954000,
+   "date": 1798601196000,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
+    }
+   ]
+  },
+  {
+   "id": "5766f4c12a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "why": "",
+   "date": 1798601069000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack"
+    }
+   ]
+  },
+  {
+   "id": "949201ee90",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+   "summary": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
+   "why": "",
+   "date": 1798600495000,
+   "sources": [
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro",
+     "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana"
+    }
+   ]
+  },
+  {
+   "id": "7fe35834fc",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "why": "",
+   "date": 1798600070000,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
+    }
+   ]
+  },
+  {
+   "id": "4e5d66c857",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+   "why": "",
+   "date": 1798599573000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+     "title": "Trump says Rubio holding daily talks with Cuba after US strikes"
+    }
+   ]
+  },
+  {
+   "id": "478d159f6d",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "why": "",
+   "date": 1798597836000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+     "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
+    }
+   ]
+  },
+  {
+   "id": "cc49136c7c",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "why": "",
+   "date": 1798597716000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather"
+    }
+   ]
+  },
+  {
+   "id": "4d0dfe9834",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "why": "",
+   "date": 1798597180000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+     "title": "Nigerian presidential candidate pledges to restore fuel subsidies"
+    }
+   ]
+  },
+  {
+   "id": "56af1b2f7a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump",
+   "summary": "El gobernante estadounidense advirtió a Cuba que Washington se reserva \"todas las opciones\" para defenderse.",
+   "why": "",
+   "date": 1798596540000,
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/eeuu-tiene-conversaciones-extremadamente-buenas-con-cuba-seg%C3%BAn-trump/a-80317760?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump"
+    }
+   ]
+  },
+  {
+   "id": "f2fe9601ca",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "why": "",
+   "date": 1798596427000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader"
+    }
+   ]
+  },
+  {
+   "id": "b54709e5d6",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "RTX 40: herramienta gratuita desbloquea núcleos CUDA ocultos",
+   "summary": "Una nueva herramienta gratuita y de código abierto permite reactivar núcleos CUDA deshabilitados en las tarjetas gráficas RTX 40 sin necesidad de modificar el VBIOS. El desarrollo, denominado nv-uefi-unlocker, aprovecha una configuración temporal que puede…",
+   "why": "",
+   "date": 1798595697000,
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/30/rtx-40-herramienta-desbloquea-nucleos-cuda/",
+     "title": "RTX 40: herramienta gratuita desbloquea núcleos CUDA ocultos"
+    }
+   ]
+  },
+  {
+   "id": "b8c9694ad5",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "why": "",
+   "date": 1798595172000,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027"
+    }
+   ]
+  },
+  {
+   "id": "c8df97a5bd",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
+   "summary": "Estados Unidos comenzó el 2026 con un ataque contra Venezuela y lo terminó con una agresión a Cuba, después de que la Administración Trump insistiera en la necesidad de una transición política en los históricos bastiones del socialismo regional. Casi un año…",
+   "why": "",
+   "date": 1798594882000,
    "sources": [
     {
      "name": "France 24",
-     "url": "https://www.france24.com/es/europa/20261229-por-qu%C3%A9-vladimir-putin-ha-reconocido-que-uno-de-sus-misiles-ha-cruzado-la-frontera-de-la-otan",
-     "title": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?"
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
+     "title": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?"
+    }
+   ]
+  },
+  {
+   "id": "822bafa0ed",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cuba backlash puts distance between US and European allies",
+   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "why": "",
+   "date": 1798594391000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+     "title": "Cuba backlash puts distance between US and European allies"
+    }
+   ]
+  },
+  {
+   "id": "dd52be2b03",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La Habana vive entre el miedo y la incertidumbre ante posibles nuevos ataques de EE. UU.",
+   "summary": "La Habana vive un clima de tensión e incertidumbre ante el temor de nuevos ataques de Estados Unidos durante las celebraciones de fin de año. Mientras algunos cubanos expresan miedo por la seguridad de sus familias, otros aseguran estar preparados para…",
+   "why": "",
+   "date": 1798593748000,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
+     "title": "La Habana vive entre el miedo y la incertidumbre ante posibles nuevos ataques de EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "519e518a22",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "why": "",
+   "date": 1798593688000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
+    }
+   ]
+  },
+  {
+   "id": "f9cdd7ac54",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Por qué Cuba es un punto estratégico para el comercio marítimo mundial?",
+   "summary": "Cuba ocupa una posición estratégica en las rutas marítimas del Caribe, una región fundamental para el comercio internacional. En medio de las tensiones con Estados Unidos, surge una pregunta: ¿podría esta zona convertirse en un nuevo foco de presión sobre el…",
+   "why": "",
+   "date": 1798593638000,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-por-qu%C3%A9-cuba-es-un-punto-estrat%C3%A9gico-para-el-comercio-mar%C3%ADtimo-mundial",
+     "title": "¿Por qué Cuba es un punto estratégico para el comercio marítimo mundial?"
+    }
+   ]
+  },
+  {
+   "id": "fba7125b2d",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "why": "",
+   "date": 1798593205000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+     "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro"
+    }
+   ]
+  },
+  {
+   "id": "883aee6c4e",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho",
+   "summary": "Miles de personas salieron a protestar en Chile contra Anglo American tras los derrames de residuos mineros y soluciones ácidas que afectaron fuentes de agua cercanas a Santiago. Los manifestantes exigen responsabilidades, medidas de reparación ambiental y…",
+   "why": "",
+   "date": 1798592725000,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261230-chile-miles-protestan-por-derrames-de-residuos-mineros-en-el-r%C3%ADo-mapocho",
+     "title": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho"
+    }
+   ]
+  },
+  {
+   "id": "c8eacf6a22",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "why": "",
+   "date": 1798592629000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+     "title": "The end of the world? Why some experts are worried - and others aren't"
+    }
+   ]
+  },
+  {
+   "id": "ee97f61262",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+   "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email, free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare…",
+   "why": "",
+   "date": 1798592341000,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+     "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve"
+    }
+   ]
+  },
+  {
+   "id": "4df21c0310",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
+   "summary": "Los pilotos de ambos aviones salieron ilesos del incendio, que se produjo tras la colisión en la pista de la terminal aérea de Tucson.",
+   "why": "",
+   "date": 1798592280000,
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona"
+    }
+   ]
+  },
+  {
+   "id": "fc9e43dd71",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Muslims in German town to lose prayer space after AfD resolution",
+   "summary": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+   "why": "",
+   "date": 1798592216000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+     "title": "Muslims in German town to lose prayer space after AfD resolution"
+    }
+   ]
+  },
+  {
+   "id": "b169dba359",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+   "why": "",
+   "date": 1798591622000,
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+     "title": "Adoption rights campaigner Philomena Lee dies aged 93"
+    }
+   ]
+  },
+  {
+   "id": "9fc92b02ff",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+   "why": "",
+   "date": 1798591512000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+     "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy"
+    }
+   ]
+  },
+  {
+   "id": "875b2bc2ef",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
+   "summary": "Rusia ha intensificado sus ataques contra Ucrania en los últimos días; hizo una pausa en Navidad por la primera tregua.",
+   "why": "",
+   "date": 1798589520000,
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-a%C3%B1o-nuevo/a-80317754?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo"
+    }
+   ]
+  },
+  {
+   "id": "d6d073d115",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+   "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her…",
+   "why": "",
+   "date": 1798589150000,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+     "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
+    }
+   ]
+  },
+  {
+   "id": "fe00794231",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "why": "",
+   "date": 1798588946000,
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+    }
+   ]
+  },
+  {
+   "id": "659e362149",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+   "why": "",
+   "date": 1798588868000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+     "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border"
+    }
+   ]
+  },
+  {
+   "id": "ec0d56395b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+   "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s…",
+   "why": "",
+   "date": 1798588810000,
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+     "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank"
+    }
+   ]
+  },
+  {
+   "id": "0bc867c4b2",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+   "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "why": "",
+   "date": 1798588800000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+     "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
+    }
+   ]
+  },
+  {
+   "id": "0be1200583",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "why": "",
+   "date": 1798588789000,
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
+    }
+   ]
+  },
+  {
+   "id": "3ad0e3679b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Astronauts complete spacewalk to repair ISS cooling system",
+   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+   "why": "",
+   "date": 1798588714000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+     "title": "Astronauts complete spacewalk to repair ISS cooling system"
+    }
+   ]
+  },
+  {
+   "id": "f50c250485",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Manchester City draw at Everton to stumble in Premier League title race",
+   "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+   "why": "",
+   "date": 1798588327000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+     "title": "Manchester City draw at Everton to stumble in Premier League title race"
+    }
+   ]
+  },
+  {
+   "id": "b0b69dd3e8",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+   "why": "",
+   "date": 1798587892000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+     "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?"
+    }
+   ]
+  },
+  {
+   "id": "9ee8781cc9",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "why": "",
+   "date": 1798587723000,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+     "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
     }
    ]
   },
@@ -54,7 +649,7 @@
    "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
    "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing…",
    "why": "",
-   "date": 1798583690000,
+   "date": 1798587683000,
    "sources": [
     {
      "name": "The Guardian",
@@ -64,206 +659,70 @@
    ]
   },
   {
-   "id": "a11ff9fa88",
+   "id": "bf9daa73e8",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with…",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
    "why": "",
-   "date": 1798582189000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI"
-    }
-   ]
-  },
-  {
-   "id": "cc49136c7c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "why": "",
-   "date": 1798582018000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather"
-    }
-   ]
-  },
-  {
-   "id": "3e891e2a4a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "El rey de España encarga al conservador Alberto Núñez Feijóo la formación de un nuevo Gobierno",
-   "summary": "El líder del Partido Popular fecha para el 12 y 13 de enero el debate y votación de su investidura, a falta de un acuerdo de gobernabilidad con el partido de ultraderecha Vox, que ya aseguró su respaldo al menos para la toma de posesión.",
-   "why": "",
-   "date": 1798581897000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno",
-     "title": "El rey de España encarga al conservador Alberto Núñez Feijóo la formación de un nuevo Gobierno"
-    }
-   ]
-  },
-  {
-   "id": "426470f511",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social…",
-   "why": "",
-   "date": 1798581592000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-     "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds"
-    }
-   ]
-  },
-  {
-   "id": "2740b9a038",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Ataque de EE. UU. contra Cuba reabre debate sobre los poderes de guerra de Trump",
-   "summary": "El ataque de Estados Unidos contra Cuba reabre el debate sobre los límites del poder presidencial para ordenar operaciones militares sin autorización del Congreso. La administración de Donald Trump justifica la ofensiva por una presunta amenaza del programa…",
-   "why": "",
-   "date": 1798581269000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-ataque-de-ee-uu-contra-cuba-reabre-debate-sobre-los-poderes-de-guerra-de-trump",
-     "title": "Ataque de EE. UU. contra Cuba reabre debate sobre los poderes de guerra de Trump"
-    }
-   ]
-  },
-  {
-   "id": "cb7269032c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-   "summary": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional.",
-   "why": "",
-   "date": 1798580931000,
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo",
-     "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional"
-    }
-   ]
-  },
-  {
-   "id": "7b9bc3e3f4",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-   "why": "",
-   "date": 1798580697000,
+   "date": 1798586689000,
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?"
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+     "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack"
     }
    ]
   },
   {
-   "id": "0442f877a7",
-   "topic": "mundo",
+   "id": "64ebc72ed8",
+   "topic": "ia",
    "ai": false,
    "importance": 2,
-   "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-   "summary": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
    "why": "",
-   "date": 1798580670000,
+   "date": 1798586636000,
    "sources": [
     {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo",
-     "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China"
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026"
     }
    ]
   },
   {
-   "id": "762137993d",
-   "topic": "mundo",
+   "id": "979c511056",
+   "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its…",
+   "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+   "summary": "Patrick Gibson talks being Bond in videogame form.",
    "why": "",
-   "date": 1798580669000,
+   "date": 1798585634000,
    "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "title": "US isolated as UN security council members condemn attack on Cuba"
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+     "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson"
     }
    ]
   },
   {
-   "id": "fd4159123c",
-   "topic": "mundo",
+   "id": "f8c877cc7f",
+   "topic": "ia",
    "ai": false,
    "importance": 2,
-   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-   "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
    "why": "",
-   "date": 1798580398000,
+   "date": 1798584281000,
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-     "title": "Hezbollah supporters block Beirut roads over push to disarm group"
-    }
-   ]
-  },
-  {
-   "id": "374c1d9586",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?",
-   "summary": "Cuba cuenta con importantes reservas de níquel y cobalto, minerales estratégicos para la industria tecnológica y militar. En medio de las crecientes tensiones con Estados Unidos, surge el debate sobre el papel que podrían desempeñar estos recursos en los…",
-   "why": "",
-   "date": 1798580389000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-cu%C3%A1les-son-los-verdaderos-intereses-de-estados-unidos-en-cuba",
-     "title": "¿Cuáles son los verdaderos intereses de Estados Unidos en Cuba?"
-    }
-   ]
-  },
-  {
-   "id": "701a540906",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia",
-   "summary": "Un misil ruso derribado en Finlandia encendió las alarmas sobre el riesgo de una escalada entre Moscú y la OTAN. Vladimir Putin atribuyó el incidente a un fallo técnico y pidió disculpas al Gobierno finlandés. El episodio ocurre en un contexto de crecientes…",
-   "why": "",
-   "date": 1798580316000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-putin-reconoce-un-fallo-t%C3%A9cnico-tras-el-derribo-de-un-misil-ruso-en-finlandia",
-     "title": "Putin reconoce un \"fallo técnico\" tras el derribo de un misil ruso en Finlandia"
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
     }
    ]
   },
@@ -285,57 +744,6 @@
    ]
   },
   {
-   "id": "339b674ab7",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
-   "summary": "El rechazo de Francia y Reino Unido a la operación llevada a cabo por la Administración Trump contra el arsenal de drones de la isla se ha sumado como una brecha más en la distancia que los separa del otro miembro de la alianza atlántica con poder de veto en…",
-   "why": "",
-   "date": 1798580260000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-a-cuba-una-nueva-fractura-entre-ee-uu-y-sus-aliados-de-la-otan-en-el-consejo-de-seguridad",
-     "title": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad"
-    }
-   ]
-  },
-  {
-   "id": "43df3a50d2",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "why": "",
-   "date": 1798580072000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes"
-    }
-   ]
-  },
-  {
-   "id": "58d000de0c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "why": "",
-   "date": 1798579907000,
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans"
-    }
-   ]
-  },
-  {
    "id": "179df247fe",
    "topic": "pc",
    "ai": false,
@@ -349,91 +757,6 @@
      "name": "3DJuegos",
      "url": "https://www.3djuegos.com/puzle/noticias/escena-minority-report-tom-cruise-dio-origen-a-uno-juegos-cozy-originales-ultimos-anos",
      "title": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años"
-    }
-   ]
-  },
-  {
-   "id": "9622145512",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Informe desde Miami: Trump convoca al 'Escudo de las Américas' tras el ataque estadounidense a Cuba",
-   "summary": "El presidente de Estados Unidos, Donald Trump, convocó a representantes de 14 países de América Latina y el Caribe a una reunión en Mar-a-Lago, Florida, en el marco del Escudo de las Américas, una iniciativa creada en marzo de 2026 para coordinar acciones…",
-   "why": "",
-   "date": 1798579104000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-informe-desde-miami-trump-convoca-al-escudo-de-las-am%C3%A9ricas-tras-el-ataque-estadounidense-a-cuba",
-     "title": "Informe desde Miami: Trump convoca al 'Escudo de las Américas' tras el ataque estadounidense a Cuba"
-    }
-   ]
-  },
-  {
-   "id": "602a3e8fe1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Driver rescued alive after four days buried under snow in Kashmir",
-   "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-   "why": "",
-   "date": 1798579075000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-     "title": "Driver rescued alive after four days buried under snow in Kashmir"
-    }
-   ]
-  },
-  {
-   "id": "ecbcb05fb2",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-   "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings…",
-   "why": "",
-   "date": 1798579007000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim"
-    }
-   ]
-  },
-  {
-   "id": "aaf9484016",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-   "why": "",
-   "date": 1798578391000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-     "title": "Over 5,700 people died trying to reach Spain this year, aid group says"
-    }
-   ]
-  },
-  {
-   "id": "40fb218e5f",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to…",
-   "why": "",
-   "date": 1798578214000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system"
     }
    ]
   },
@@ -472,80 +795,12 @@
    ]
   },
   {
-   "id": "e61d61dab6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Why a white man is fighting to keep a Caribbean island Black",
-   "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-   "why": "",
-   "date": 1798577122000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-     "title": "Why a white man is fighting to keep a Caribbean island Black"
-    }
-   ]
-  },
-  {
-   "id": "9097b8cb49",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Why has Trump attacked Cuba now?",
-   "summary": "Western allies say the US strike violates international law.",
-   "why": "",
-   "date": 1798576966000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-     "title": "Why has Trump attacked Cuba now?"
-    }
-   ]
-  },
-  {
-   "id": "519e518a22",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "why": "",
-   "date": 1798576858000,
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
-    }
-   ]
-  },
-  {
-   "id": "f0d232b94c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-   "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of…",
-   "why": "",
-   "date": 1798575381000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-     "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes"
-    }
-   ]
-  },
-  {
    "id": "9228559bb9",
    "topic": "ia",
    "ai": false,
    "importance": 2,
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "summary": "XPeng founder and CEO Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
    "why": "",
    "date": 1798575300000,
    "sources": [
@@ -553,57 +808,6 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
      "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
-    }
-   ]
-  },
-  {
-   "id": "07891adcca",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-   "why": "",
-   "date": 1798575037000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-     "title": "Argentina raises price of ‘golden passport’ offering investors citizenship"
-    }
-   ]
-  },
-  {
-   "id": "8c7cbadab6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-   "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the…",
-   "why": "",
-   "date": 1798574857000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-     "title": "Heavy snow and ice across Scotland forecast to cause travel disruption"
-    }
-   ]
-  },
-  {
-   "id": "7bffcbb2ce",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
-   "summary": "Solo Colombia y Argentina expresaron su apoyo a Washington en una bronca reunión del Consejo de Seguridad de Naciones Unidas que rechazó el ataque estadounidense y pidió levantar el embargo.",
-   "why": "",
-   "date": 1798574820000,
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/fuertes-cr%C3%ADticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba"
     }
    ]
   },
@@ -621,40 +825,6 @@
      "name": "HardZone",
      "url": "https://hardzone.es/noticias/inteligencia-artificial/ejecutar-ia-avanzada-pc-16-gb-ram/",
      "title": "Ejecutar una IA avanzada en tu propio PC es cada vez más fácil: solo necesitas 16 GB de RAM"
-    }
-   ]
-  },
-  {
-   "id": "861c9b9053",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-   "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-   "why": "",
-   "date": 1798574496000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-     "title": "‘Hands off Cuba’: Protests continue over US air strikes"
-    }
-   ]
-  },
-  {
-   "id": "f76e93c3eb",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "MSF suspends South Sudan clinics after staff attacks",
-   "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-   "why": "",
-   "date": 1798574483000,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-     "title": "MSF suspends South Sudan clinics after staff attacks"
     }
    ]
   },
@@ -706,108 +876,6 @@
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI"
-    }
-   ]
-  },
-  {
-   "id": "108d7df85b",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?",
-   "summary": "Luiz Inácio Lula da Silva escribió una nueva página en la historia de Brasil con una remontada electoral sin precedentes que desafió a las encuestas, al bolsonarismo y a la tendencia política regional. A sus 81 años, el líder del Partido de los Trabajadores…",
-   "why": "",
-   "date": 1798573790000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-el-lulismo-vuelve-a-triunfar-en-brasil-c%C3%B3mo-se-explica-la-remontada",
-     "title": "El \"lulismo\" vuelve a triunfar en Brasil: ¿cómo se explica la remontada?"
-    }
-   ]
-  },
-  {
-   "id": "207b6ffd5f",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Juan Belikow: \"A EE. UU. parece no importarle la reacción internacional\"",
-   "summary": "Pocas horas después del ataque de Estados Unidos contra Cuba, decenas de mandatarios, entre ellos los representantes de Rusia, China y Francia, alzaron la voz para repudiar la acción militar en la isla. Incluso la ONU convocó de emergencia a su Consejo de…",
-   "why": "",
-   "date": 1798573661000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-juan-belikow-a-ee-uu-parece-no-importarle-la-recci%C3%B3n-internacional",
-     "title": "Juan Belikow: \"A EE. UU. parece no importarle la reacción internacional\""
-    }
-   ]
-  },
-  {
-   "id": "0abbfabb9d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "El interés histórico de Estados Unidos sobre Cuba",
-   "summary": "Una isla con una ubicación privilegiada en el corazón del Caribe, rica en cobalto y níquel, minerales clave para las baterías y la industria militar. Esa es Cuba, y estas características forman parte de las razones de su interés histórico para Estados Unidos.…",
-   "why": "",
-   "date": 1798573630000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261229-el-inter%C3%A9s-hist%C3%B3rico-de-estados-unidos-sobre-cuba",
-     "title": "El interés histórico de Estados Unidos sobre Cuba"
-    }
-   ]
-  },
-  {
-   "id": "2cee9b20dd",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Emmanuel Macron: una década en el poder y un legado difícil de definir",
-   "summary": "En 2017, Emmanuel Macron llegó al Elíseo como el presidente más joven de la Quinta República, con la promesa de superar las divisiones tradicionales y modernizar Francia. Diez años y dos mandatos después, su balance está marcado por reformas económicas,…",
-   "why": "",
-   "date": 1798573329000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261229-emmanuel-macron-una-d%C3%A9cada-en-el-poder-y-un-legado-dif%C3%ADcil-de-definir",
-     "title": "Emmanuel Macron: una década en el poder y un legado difícil de definir"
-    }
-   ]
-  },
-  {
-   "id": "64ee885432",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
-   "summary": "Cuba cuenta con importantes reservas de minerales críticos, que son codiciados en el sector tecnológico, la fabricación de acero inoxidable y la industria aeroespacial, entre otros sectores. Si bien se trata de recursos poco explotados por la falta de…",
-   "why": "",
-   "date": 1798572859000,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-     "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?"
-    }
-   ]
-  },
-  {
-   "id": "4ad6079cdc",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-   "summary": "Autopsy reveals the officer fired a single deadly shot that hit Olivia Kim Quinn, 50, in the shoulder and chest San Francisco officials have released the autopsy of Olivia Kim Quinn, the educator killed by an off-duty federal officer earlier this month,…",
-   "why": "",
-   "date": 1798572821000,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-     "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer"
     }
    ]
   },
@@ -1272,23 +1340,6 @@
    ]
   },
   {
-   "id": "ea6eb96de9",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Qué modelo de IA usar con 8, 12, 16 o 24 GB de VRAM",
-   "summary": "Qué modelo de IA usar depende de lo que quepa entero en tu gráfica. Con 8 GB de VRAM empieza por Qwen3.5 4B; con 12 GB, por Gemma 4 12B; con 16 GB, por gpt-oss 20B; y con 24 GB, por Qwen3.8 27B. Copia el comando y Ollama lo descarga y lo abre. VRAM Modelo ……",
-   "why": "",
-   "date": 1798560032000,
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/29/modelos-ia-segun-vram/",
-     "title": "Qué modelo de IA usar con 8, 12, 16 o 24 GB de VRAM"
-    }
-   ]
-  },
-  {
    "id": "ad4981f7a9",
    "topic": "pc",
    "ai": false,
@@ -1513,23 +1564,6 @@
    ]
   },
   {
-   "id": "38df8fcb1a",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
-   "summary": "A tool-assisted speedrun uncovered a new arbitrary code execution method in 'Super Mario Bros.,' letting players inject 6502 instructions with controller inputs alone. Hobbyists are now using the exploit to run neural networks, miniature language models,…",
-   "why": "",
-   "date": 1798555582000,
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
-     "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game"
-    }
-   ]
-  },
-  {
    "id": "20922f16f9",
    "topic": "ia",
    "ai": false,
@@ -1638,23 +1672,6 @@
      "name": "Xataka",
      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
      "title": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil"
-    }
-   ]
-  },
-  {
-   "id": "711573dcb6",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
-   "why": "",
-   "date": 1798542689000,
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "title": "Anthropic removes Claude feature that silently scanned your devices"
     }
    ]
   },
@@ -1830,23 +1847,6 @@
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713"
-    }
-   ]
-  },
-  {
-   "id": "535832d711",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "2026 was the year that AI changed security forever",
-   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "why": "",
-   "date": 1798462838000,
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-     "title": "2026 was the year that AI changed security forever"
     }
    ]
   }
