@@ -1,5 +1,5 @@
 {
- "updated": 1798734255687,
+ "updated": 1798756796775,
  "aiStatus": "off",
  "failed": [],
  "briefing": {
@@ -30,38 +30,1082 @@
  },
  "stories": [
   {
-   "id": "5d6b0b3319",
+   "id": "035cfc77ea",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-   "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
+   "title": "Informe desde Ciudad del Vaticano: León XIV hace un llamado a la paz de cara al 2027",
+   "summary": "El papa León XIV cerró el año con un mensaje desde la basílica de San Pedro, en el que cuestionó las lógicas de poder que dominan el mundo y pidió a la Iglesia priorizar a los más vulnerables. Su discurso estuvo marcado por un llamado a la solidaridad y la…",
    "why": "",
-   "date": 1798733893000,
-   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/0451/live/ce7efdc0-f7e0-11f1-a177-cdd300155b36.jpg",
+   "date": 1798755514000,
+   "image": "https://s.france24.com/media/display/fd9d6b02-0567-11f2-8b90-c96e65c7c051/w:1024/p:16x9/ES-20261231-161132-161311-CS.jpg",
    "sources": [
     {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo",
-     "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India"
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-informe-desde-ciudad-del-vaticano-le%C3%B3n-xiv-hace-un-llamado-a-la-paz-de-cara-al-2027",
+     "title": "Informe desde Ciudad del Vaticano: León XIV hace un llamado a la paz de cara al 2027"
     }
    ]
   },
   {
-   "id": "a38167beb7",
+   "id": "0481d45d23",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Oceanía y el Sudeste Asiático celebran ya la llegada del año 2027",
-   "summary": "Espectáculos de luces, pirotecnia y rezos para despedir el año en el Pacífico y el Índico.",
+   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+   "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell was 11 when she was found guilty in…",
    "why": "",
-   "date": 1798733760000,
-   "image": "https://static.dw.com/image/80327218_6.jpg",
+   "date": 1798755266000,
+   "image": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=700&quality=85&auto=format&fit=max&s=47cd10b4107cc156ca0cf102f8e3f898",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+     "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies"
+    }
+   ]
+  },
+  {
+   "id": "f4c8e1b271",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "why": "",
+   "date": 1798754762000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "title": "Trump hikes Canada auto tariffs to 35%"
+    }
+   ]
+  },
+  {
+   "id": "53d3df6cb5",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Alemania espera la llegada del Año Nuevo 2027",
+   "summary": "Berlín acoge de nuevo un gran evento en la Puerta de Brandeburgo que será retransmitido por televisión.",
+   "why": "",
+   "date": 1798754700000,
+   "image": "https://static.dw.com/image/80328419_6.jpg",
    "sources": [
     {
      "name": "DW",
-     "url": "https://www.dw.com/es/ocean%C3%ADa-y-el-sudeste-asi%C3%A1tico-celebran-ya-la-llegada-del-a%C3%B1o-2027/a-80327306?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Oceanía y el Sudeste Asiático celebran ya la llegada del año 2027"
+     "url": "https://www.dw.com/es/alemania-espera-la-llegada-del-a%C3%B1o-nuevo-2027/a-80328337?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Alemania espera la llegada del Año Nuevo 2027"
+    }
+   ]
+  },
+  {
+   "id": "1232e95a7b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+   "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+   "why": "",
+   "date": 1798754494000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+     "title": "Fireworks, drones and bell tolling at new year celebrations across the world"
+    }
+   ]
+  },
+  {
+   "id": "8485062d53",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+   "summary": "Thick as Thieves will live on through the community.",
+   "why": "",
+   "date": 1798754400000,
+   "image": "https://cdn.mos.cms.futurecdn.net/8BdvTPxYvGd7YKphB5fPDB-970-80.jpg",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+     "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
+    }
+   ]
+  },
+  {
+   "id": "51e7d94542",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "why": "",
+   "date": 1798753587000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+     "title": "Trump says US working to get stranded Americans out of Cuba"
+    }
+   ]
+  },
+  {
+   "id": "a4bd45c131",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+   "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+   "why": "",
+   "date": 1798752451000,
+   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+   "sources": [
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro",
+     "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042"
+    }
+   ]
+  },
+  {
+   "id": "87350b3382",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "why": "",
+   "date": 1798751893000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
+    }
+   ]
+  },
+  {
+   "id": "09a05b91fa",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+   "why": "",
+   "date": 1798751876000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan"
+    }
+   ]
+  },
+  {
+   "id": "c6437b9e2d",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "why": "",
+   "date": 1798751548000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+    }
+   ]
+  },
+  {
+   "id": "59a9f3ade6",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
+   "summary": "La política de máxima presión de Donald Trump contra Cuba ha elevado las tensiones entre Washington y La Habana. En medio de sanciones económicas, acciones militares y versiones contradictorias sobre posibles negociaciones, Hugo Llorens, exdiplomático…",
+   "why": "",
+   "date": 1798751414000,
+   "image": "https://s.france24.com/media/display/0d5b66fc-055e-11f2-ab02-c96e65c7c051/w:1024/p:16x9/ES-20261231-151019-151514-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+     "title": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?"
+    }
+   ]
+  },
+  {
+   "id": "52b8417eab",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "why": "",
+   "date": 1798751342000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+     "title": "'The toughest year for Cubans' - BBC reports from Havana"
+    }
+   ]
+  },
+  {
+   "id": "3fd3776b05",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión",
+   "summary": "António Guterres concluye sus diez años al frente de la ONU tras dos mandatos marcados por guerras, crisis internacionales y cuestionamientos al multilateralismo. Aunque su gestión deja avances en materia humanitaria y de igualdad de género, también enfrenta…",
+   "why": "",
+   "date": 1798751328000,
+   "image": "https://s.france24.com/media/display/0ffc9694-055c-11f2-b539-59ec80bf33d0/w:1024/p:16x9/ES-20261231-150611-150826-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
+     "title": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión"
+    }
+   ]
+  },
+  {
+   "id": "9d68c017c0",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
+   "summary": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar la tregua con nuevos ataques. En Járkov, la población recibe…",
+   "why": "",
+   "date": 1798751189000,
+   "image": "https://s.france24.com/media/display/9f54af9a-055a-11f2-b683-c96e65c7c051/w:1024/p:16x9/ES-20261231-150144-150325-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
+     "title": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo"
+    }
+   ]
+  },
+  {
+   "id": "1906333cda",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Lula excludes former environment minister from new cabinet",
+   "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+   "why": "",
+   "date": 1798750560000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+     "title": "Lula excludes former environment minister from new cabinet"
+    }
+   ]
+  },
+  {
+   "id": "b84b780514",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+   "summary": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago",
+   "why": "",
+   "date": 1798750241000,
+   "image": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e&width=828",
+   "sources": [
+    {
+     "name": "El País",
+     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+     "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos"
+    }
+   ]
+  },
+  {
+   "id": "10912b6190",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "why": "",
+   "date": 1798749976000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
+    }
+   ]
+  },
+  {
+   "id": "202d62c6ed",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
+   "summary": "Emmanuel Macron pronunció el jueves por la noche su último discurso de Año Nuevo antes de que finalice su mandato, en el que hizo un repaso de los principales desafíos que enfrentó durante 10 años en el Palacio del Elíseo y anticipó los que aún le esperan…",
+   "why": "",
+   "date": 1798749844000,
+   "image": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1024/p:16x9/Macron-new-1.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+     "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron"
+    }
+   ]
+  },
+  {
+   "id": "f084cbbf0e",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+   "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+   "why": "",
+   "date": 1798749817000,
+   "image": "https://cdn.mos.cms.futurecdn.net/jmCS9j6pR7FX2n63Ys63QF-970-80.jpg",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+     "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
+    }
+   ]
+  },
+  {
+   "id": "b87586cefc",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+   "why": "",
+   "date": 1798749256000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/afp_6a9c632cd826-1788633900.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+     "title": "Colombian president warns of ‘intensified offensive’ after new drone attack"
+    }
+   ]
+  },
+  {
+   "id": "f58aa5c8e5",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Gurez avalanche in Kashmir region reported days after it struck",
+   "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+   "why": "",
+   "date": 1798748933000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798748554.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+     "title": "Gurez avalanche in Kashmir region reported days after it struck"
+    }
+   ]
+  },
+  {
+   "id": "8dd571177b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island…",
+   "why": "",
+   "date": 1798748820000,
+   "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=700&quality=85&auto=format&fit=max&s=bc1f1dd6f6b6f913503dcdc6b572618e",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+     "title": "Trump says US working to get stranded Americans out of Cuba"
+    }
+   ]
+  },
+  {
+   "id": "997f8f5eea",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
+   "summary": "El jefe del Estado pronuncia su último discurso de fin de año con referencias a la “unidad”, al apoyo a Ucrania y a sus mandatos: “La historia juzgará”",
+   "why": "",
+   "date": 1798748475000,
+   "image": "https://imagenes.elpais.com/resizer/v2/3H6EDTSTORHQ5GXJD7FINCKX5M.JPG?auth=8a90bbe35932db5e9fd513333ad43372f7acf8ab1b4dee4ac44020d24d937266&width=828",
+   "sources": [
+    {
+     "name": "El País",
+     "url": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
+     "title": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia"
+    }
+   ]
+  },
+  {
+   "id": "3d7a537499",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "why": "",
+   "date": 1798748131000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
+    }
+   ]
+  },
+  {
+   "id": "57d80cd7b7",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cities across the world are welcoming 2027",
+   "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+   "why": "",
+   "date": 1798748071000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+     "title": "Cities across the world are welcoming 2027"
+    }
+   ]
+  },
+  {
+   "id": "3bb5155a86",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "why": "",
+   "date": 1798747676000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+    }
+   ]
+  },
+  {
+   "id": "445744ef74",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
+   "summary": "Con motivo de los recientes The Game Awards, desde 3DJuegos tuvimos la oportunidad de entrevistar a Yasumi Matsuno, una de los grandes nombres de los RPG, con motivo de su próximo proyecto, Lost Order. Este nos ofreció su visión actual sobre el género y los…",
+   "why": "",
+   "date": 1798747248000,
+   "image": "https://i.blogs.es/c4c7a6/copia-de-plantilla-raquel-vga24-1-/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
+     "title": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos"
+    }
+   ]
+  },
+  {
+   "id": "0182f53980",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Potentially catastrophic New Year’s storm threatens southern California",
+   "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with new year celebrations postponed…",
+   "why": "",
+   "date": 1798746976000,
+   "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+     "title": "Potentially catastrophic New Year’s storm threatens southern California"
+    }
+   ]
+  },
+  {
+   "id": "e9d80ca789",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Steam añade casi 400 juegos en poco más de dos días y más del 65% de ellos habría utilizado IA",
+   "summary": "En los últimos 2 días se han añadido a Steam 400 juegos, sin embargo, a diferencia de otros años, la mayoría de ellos no son creados por humanos, sino por un IA, lo que hace que el mercado tenga mucho más donde elegir, pero sin la esencia de una persona…",
+   "why": "",
+   "date": 1798746937000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/10/Juego-steam.jpeg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/juegos/steam-400-juegos-ia-2026/",
+     "title": "Steam añade casi 400 juegos en poco más de dos días y más del 65% de ellos habría utilizado IA"
+    }
+   ]
+  },
+  {
+   "id": "32b7b6336c",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+   "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+   "why": "",
+   "date": 1798746818000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798746787.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+     "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027"
+    }
+   ]
+  },
+  {
+   "id": "d3a9620f6e",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at…",
+   "why": "",
+   "date": 1798746724000,
+   "image": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+     "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027"
+    }
+   ]
+  },
+  {
+   "id": "03d054c849",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+   "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+   "why": "",
+   "date": 1798746162000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36824e302d-1798734414.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+     "title": "Cuba opposition leader released after 57-hour detention, NGO says"
+    }
+   ]
+  },
+  {
+   "id": "e211b21a77",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "why": "",
+   "date": 1798745347000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+    }
+   ]
+  },
+  {
+   "id": "a1e8725328",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "AI is coming up with math that even experts find strange",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "why": "",
+   "date": 1798745278000,
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "title": "AI is coming up with math that even experts find strange"
+    }
+   ]
+  },
+  {
+   "id": "91393f87ac",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+   "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+   "why": "",
+   "date": 1798745101000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+     "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
+    }
+   ]
+  },
+  {
+   "id": "49be52e8c4",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Could the war in Sudan spread beyond its borders?",
+   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+   "why": "",
+   "date": 1798745090000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+     "title": "Could the war in Sudan spread beyond its borders?"
+    }
+   ]
+  },
+  {
+   "id": "5985c73ae7",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "why": "",
+   "date": 1798744891000,
+   "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+    }
+   ]
+  },
+  {
+   "id": "34c030b3d1",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+   "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+   "why": "",
+   "date": 1798744702000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36970008119-1798739712.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+     "title": "In rare move, Trump administration continues TPS legal status for Ukraine"
+    }
+   ]
+  },
+  {
+   "id": "4faca134bc",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
+   "summary": "Sin duda, Shigeru Miyamoto es uno de los creativos más importantes e influyentes de toda la industria de los videojuegos. Las franquicias que ideó, así como la filosofía que transmitió a los desarrolladores de Nintendo, han dejado una huella tan grande en el…",
+   "why": "",
+   "date": 1798744606000,
+   "image": "https://i.blogs.es/8946b9/shawn-layden-shigeru-miyamoto/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+     "title": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\""
+    }
+   ]
+  },
+  {
+   "id": "c77e9a0620",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+   "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+   "why": "",
+   "date": 1798744032000,
+   "image": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+     "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio"
+    }
+   ]
+  },
+  {
+   "id": "80a2e92fbd",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "FCC approves second US data centre project in space",
+   "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+   "why": "",
+   "date": 1798743920000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+     "title": "FCC approves second US data centre project in space"
+    }
+   ]
+  },
+  {
+   "id": "7a930ec922",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Huge crowds defied grim weather to gather around…",
+   "why": "",
+   "date": 1798743891000,
+   "image": "https://i.guim.co.uk/img/media/905c3020abab44c9725a7de1542b59fa62b33805/62_0_3667_2935/master/3667.jpg?width=700&quality=85&auto=format&fit=max&s=dde10dd66a7e47752b641f7d93704823",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+     "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework"
+    }
+   ]
+  },
+  {
+   "id": "3135d8fe8a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "why": "",
+   "date": 1798743567000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm"
+    }
+   ]
+  },
+  {
+   "id": "8858146415",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
+   "summary": "El presidente francés, Emmanuel Macron, pronunciará este jueves por la noche su último discurso de Año Nuevo antes de que concluya su segundo y último mandato. Según una fuente cercana al mandatario, se espera que aborde los \"grandes desafíos\" de los próximos…",
+   "why": "",
+   "date": 1798743551000,
+   "image": "https://s.france24.com/media/display/abb3933e-053f-11f2-bb0c-dda51d11c6f2/w:1024/p:16x9/ES-20261231-120607-120744-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-emmanuel-macron-pronunciar%C3%A1-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo",
+     "title": "Emmanuel Macron pronunciará su último discurso de Año Nuevo"
+    }
+   ]
+  },
+  {
+   "id": "a24b688720",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
+   "summary": "El ministro de Relaciones Exteriores iraní, Abbas Araqchi, advirtió que sus fuerzas armadas están \"preparadas y listas para hacer frente a cualquier nueva agresión\" de Estados Unidos. Esa fue su respuesta a los reportes de medios estadounidenses sobre una…",
+   "why": "",
+   "date": 1798742531000,
+   "image": "https://s.france24.com/media/display/c8a545a2-0542-11f2-887f-59ec80bf33d0/w:1024/p:16x9/FOTO-PORTADA-IRAN-ARAQCHI-MINAB-AMENAZA.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
+     "title": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques"
+    }
+   ]
+  },
+  {
+   "id": "bccc236ef0",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "La PS4 Slim todavía tiene mucho que decir y consigue mover Red Dead Redemption 2 a 110 FPS",
+   "summary": "Si tienes una PS4 Slim por casa, y no creías que fuese a dar mucha más guerra, cuidado, ya que gracias a la IA, los ports, y usuarios con mucho tiempo libre, podría volver a tener algo que decir, y es que habrían logrado que en ella se ejecutase Red Dead…",
+   "why": "",
+   "date": 1798742011000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/PS4-Slim.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/ps4-slim-red-dead-redemption-2-110-fps/",
+     "title": "La PS4 Slim todavía tiene mucho que decir y consigue mover Red Dead Redemption 2 a 110 FPS"
+    }
+   ]
+  },
+  {
+   "id": "7afd3ddbd8",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Este anime a lo DanDaDan celebra su regreso en Nochevieja rescatando un videojuego de 8 bits que tiene una década de historia",
+   "summary": "El universo de Monogatari quiere celebrar Nochevieja por todo lo alto y lo hace con un nuevo episodio anime cuya historia nació hace 10 años en un particular videojuego. El el universo creado por el escritor japonés Nisio Isin ha dado lugar a una extensa…",
+   "why": "",
+   "date": 1798741851000,
+   "image": "https://i.blogs.es/cdcb61/246815/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/manga-anime/noticias/este-anime-a-dandadan-celebra-su-regreso-nochevieja-rescatando-videojuego-8-bits-que-tiene-decada-historia",
+     "title": "Este anime a lo DanDaDan celebra su regreso en Nochevieja rescatando un videojuego de 8 bits que tiene una década de historia"
+    }
+   ]
+  },
+  {
+   "id": "787488f77b",
+   "topic": "ia",
+   "ai": false,
+   "importance": 2,
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "why": "",
+   "date": 1798741800000,
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+    }
+   ]
+  },
+  {
+   "id": "3d5772e56a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
+   "summary": "Guerras, tensiones geopolíticas y crisis financiera y de prestigio en la organización: el secretario general deja su cargo en momentos difíciles para las Naciones Unidas con su sucesión definitiva aún sin decidir.",
+   "why": "",
+   "date": 1798741620000,
+   "image": "https://static.dw.com/image/80309448_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bguterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\""
+    }
+   ]
+  },
+  {
+   "id": "62572db98b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+   "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on…",
+   "why": "",
+   "date": 1798741478000,
+   "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=700&quality=85&auto=format&fit=max&s=17bde7d021d2592d2d09db97dfe7dc51",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+     "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
+    }
+   ]
+  },
+  {
+   "id": "4050bef793",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+   "why": "",
+   "date": 1798740658000,
+   "image": "https://cdn.mos.cms.futurecdn.net/GRTANiH2epSoZHxhLoPaC5-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+     "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect"
+    }
+   ]
+  },
+  {
+   "id": "ffb344b787",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users'…",
+   "why": "",
+   "date": 1798738343000,
+   "image": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+     "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27"
+    }
+   ]
+  },
+  {
+   "id": "691ddf216c",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Hay un GTA 'perdido' del que no sabíamos nada. Es la prueba de que Rockstar quería llevar la saga a Miami mucho antes de Vice City",
+   "summary": "Rockstar estuvo trabajando para llevar la ciudad de Miami a Grand Theft Auto mucho antes de que los jugadores controlaran a Tommy Vercetti en Vice City. La filial de Take-Two se ha convertido en una de las desarrolladoras más especiales de toda la industria…",
+   "why": "",
+   "date": 1798736454000,
+   "image": "https://i.blogs.es/cbc370/gta-6/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/juegos/grand-theft-auto-2/noticias/hay-gta-perdido-que-no-sabiamos-nada-prueba-que-rockstar-queria-llevar-saga-a-miami-mucho-antes-vice-city",
+     "title": "Hay un GTA 'perdido' del que no sabíamos nada. Es la prueba de que Rockstar quería llevar la saga a Miami mucho antes de Vice City"
+    }
+   ]
+  },
+  {
+   "id": "1159f51fa2",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Ryzen 5 5500X3D vs 5600 vs 5700X: cuál comprar para tu placa AM4",
+   "summary": "Entre el Ryzen 5 5500X3D, el 5600 y el Ryzen 7 5700X, la mayoría debería comprar el Ryzen 5 5600. Cuesta unos 160 euros, incluye disipador y no frena a una gráfica de gama media. El 5700X compensa si además trabajas con el PC. El 5500X3D es el más interesante…",
+   "why": "",
+   "date": 1798736420000,
+   "image": "https://www.profesionalreview.com/www.profesionalreview.com/wp-content/uploads/2026/12/pccomponentes-logo.png",
+   "sources": [
+    {
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2026/12/31/ryzen-5-5500x3d-vs-5600-vs-5700x/",
+     "title": "Ryzen 5 5500X3D vs 5600 vs 5700X: cuál comprar para tu placa AM4"
+    }
+   ]
+  },
+  {
+   "id": "2fbf9bad80",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+   "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+   "why": "",
+   "date": 1798736400000,
+   "image": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+     "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies"
+    }
+   ]
+  },
+  {
+   "id": "a343bc1233",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+   "summary": "We haven't seen the mass migration to Linux that many expected.",
+   "why": "",
+   "date": 1798736400000,
+   "image": "https://cdn.mos.cms.futurecdn.net/SZsaZrupAFLJZRSMu8Ado6-970-80.jpg",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+     "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back"
+    }
+   ]
+  },
+  {
+   "id": "045c6dd1f1",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Un usuario lleva inFAMOUS a PC y consigue hasta 278 FPS con una RTX 2070 SUPER",
+   "summary": "Durante las últimas semanas, ver ports para P C no oficiales es algo a lo que nos estamos acostumbrando. Sin embargo, que consigan un rendimiento y FPS como el de hoy, no tanto, pues este usuario habría llevado al juego inFAMOUS hasta los 278 FPS. Lo habría…",
+   "why": "",
+   "date": 1798736123000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/port-inFAMOUS.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/juegos/infamous-pc-278-fps-rtx-2070-super/",
+     "title": "Un usuario lleva inFAMOUS a PC y consigue hasta 278 FPS con una RTX 2070 SUPER"
+    }
+   ]
+  },
+  {
+   "id": "6140690fdf",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+   "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking,…",
+   "why": "",
+   "date": 1798735647000,
+   "image": "https://cdn.mos.cms.futurecdn.net/aQEJAyVdTaJvDAD6pQKVo3-970-80.jpg",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+     "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware"
+    }
+   ]
+  },
+  {
+   "id": "2c86218459",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Si juegas en PC, ya puedes descargar gratis y quedarte para siempre el nuevo regalo de Epic Games. Sólo tienes unas horas para hacerte con Payday 3",
+   "summary": "Ya está aquí el último juego gratis de 2026. Epic Games, que ha estado repartiendo títulos a los usuarios de PC con su popular iniciativa navideña, ha actualizado su tienda digital para ofrecer un nuevo regalo: Payday 3. Por lo tanto, los jugadores ahora…",
+   "why": "",
+   "date": 1798734650000,
+   "image": "https://i.blogs.es/33aa31/payday-3/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/juegos/payday-3/noticias/juegas-pc-puedes-descargar-gratis-quedarte-para-siempre-nuevo-regalo-epic-games-solo-tienes-unas-horas-para-hacerte-payday-3",
+     "title": "Si juegas en PC, ya puedes descargar gratis y quedarte para siempre el nuevo regalo de Epic Games. Sólo tienes unas horas para hacerte con Payday 3"
     }
    ]
   },
@@ -70,7 +1114,7 @@
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
    "summary": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
    "why": "",
    "date": 1798733556000,
@@ -79,43 +1123,7 @@
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
-     "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’"
-    }
-   ]
-  },
-  {
-   "id": "fd6efd7998",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-   "why": "",
-   "date": 1798733131000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T145752Z_696298954_RC29IPAR0OQF_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-POWS-1798729534.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners"
-    }
-   ]
-  },
-  {
-   "id": "2c1593c822",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-   "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-   "why": "",
-   "date": 1798733004000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798732996.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-     "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026"
+     "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme"
     }
    ]
   },
@@ -174,168 +1182,6 @@
    ]
   },
   {
-   "id": "8253e7c0a9",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks…",
-   "why": "",
-   "date": 1798732550000,
-   "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=700&quality=85&auto=format&fit=max&s=e75215c5fe2a49e0d8c990ffa3f2376f",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends"
-    }
-   ]
-  },
-  {
-   "id": "0785d8557a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
-   "summary": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in…",
-   "why": "",
-   "date": 1798732265000,
-   "image": "https://i.guim.co.uk/img/media/8cc2c7a251e7a979bc5f3b6af0863757c0b5c8fc/132_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=8195e3bf999feb052c918c8bb1d46b30",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-     "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers"
-    }
-   ]
-  },
-  {
-   "id": "c3def43dd9",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-   "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-   "why": "",
-   "date": 1798732148000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261107__D6QM2T9__v1__HighRes__PalestinianIsraelConflictGaza-1794117635.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-     "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’"
-    }
-   ]
-  },
-  {
-   "id": "7439989906",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-   "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year Business live – latest updates How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some…",
-   "why": "",
-   "date": 1798731973000,
-   "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=700&quality=85&auto=format&fit=max&s=c6251213b38a30bbb9c21e44082eab60",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-     "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills"
-    }
-   ]
-  },
-  {
-   "id": "dd041fd1ce",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and…",
-   "why": "",
-   "date": 1798731921000,
-   "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=700&quality=85&auto=format&fit=max&s=963681e68793c0a107343b6a4a3ef37f",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-     "title": "FTSE 100 ends the year 10% up despite war and rising interest rates"
-    }
-   ]
-  },
-  {
-   "id": "cad80d5fd3",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Rusia y Ucrania concretan un nuevo canje de 700 prisioneros en medio de la breve tregua de Año Nuevo",
-   "summary": "En la última fase del intercambio acordado durante los diálogos mediados por Estados Unidos en Abu Dabi, Rusia y Ucrania entregaron 350 prisioneros de guerra cada uno, alcanzando así el total de 3.404 soldados liberados en cuatro etapas en diciembre. La…",
-   "why": "",
-   "date": 1798731882000,
-   "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/europa/20261231-rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-a%C3%B1o-nuevo",
-     "title": "Rusia y Ucrania concretan un nuevo canje de 700 prisioneros en medio de la breve tregua de Año Nuevo"
-    }
-   ]
-  },
-  {
-   "id": "badc2bed23",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Palestinian-American detained by Israel on hunger strike, says family",
-   "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
-   "why": "",
-   "date": 1798731870000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/9D9E81B4-1435-484B-B2A4-F49D5EFA1B89-1798725387.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-     "title": "Palestinian-American detained by Israel on hunger strike, says family"
-    }
-   ]
-  },
-  {
-   "id": "e6dfd82bb1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight,…",
-   "why": "",
-   "date": 1798731486000,
-   "image": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=45d8d690dae65868f8a3bd1ce8f4e87f",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-     "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low"
-    }
-   ]
-  },
-  {
-   "id": "754d3ce542",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "US unemployment claims rise slightly as states recover from system breaches",
-   "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-   "why": "",
-   "date": 1798731417000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3669b9-1798728121.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-     "title": "US unemployment claims rise slightly as states recover from system breaches"
-    }
-   ]
-  },
-  {
    "id": "51648621c1",
    "topic": "pc",
    "ai": false,
@@ -350,168 +1196,6 @@
      "name": "HardZone",
      "url": "https://hardzone.es/noticias/equipos/rog-xbox-ally-x-mejorar-fps/",
      "title": "La consola ROG Xbox Ally X esconde una forma de pasar de 42 a 75 FPS y un usuario acaba de descubrirla"
-    }
-   ]
-  },
-  {
-   "id": "08041edcd6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-   "why": "",
-   "date": 1798730844000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108317066-1780605174833-gettyimages-2279864315-dji_20260604142551_0391_d_jnno5jik.jpeg?v=1780605378&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
-    }
-   ]
-  },
-  {
-   "id": "0182f53980",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Potentially catastrophic New Year’s storm threatens southern California",
-   "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with New Year celebrations postponed…",
-   "why": "",
-   "date": 1798730662000,
-   "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-     "title": "Potentially catastrophic New Year’s storm threatens southern California"
-    }
-   ]
-  },
-  {
-   "id": "f2324c6b3a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-   "why": "",
-   "date": 1798730637000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108559190-1795611223208-gettyimages-1663298209-grd01896.jpeg?v=1795611282&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-     "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know"
-    }
-   ]
-  },
-  {
-   "id": "0528983f1b",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "¿Qué desafíos enfrenta la ONU tras la salida de Guterres?",
-   "summary": "António Guterres concluye su mandato al frente de las Naciones Unidas en medio de numerosas crisis internacionales que han marcado su gestión. Sin un sucesor claro, el organismo afronta una etapa de incertidumbre. El dirigente portugués ha defendido el…",
-   "why": "",
-   "date": 1798730398000,
-   "image": "https://s.france24.com/media/display/49bec9fe-fac3-11f1-b6ae-93f4f5b28d02/w:1024/p:16x9/AP26348600163155.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-desaf%C3%ADos-enfrenta-la-onu-tras-la-salida-de-guterres",
-     "title": "¿Qué desafíos enfrenta la ONU tras la salida de Guterres?"
-    }
-   ]
-  },
-  {
-   "id": "3196b543a2",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
-   "summary": "Con la tregua de dos días en marcha, Rusia denuncia más de 400 violaciones del alto el fuego acordado con motivo del cambio de año. Se trata del segundo de tres acuerdos de cese del fuego auspiciados por Estados Unidos. La pausa de 48 horas estuvo precedida…",
-   "why": "",
-   "date": 1798730270000,
-   "image": "https://s.france24.com/media/display/03a7c8b2-0522-11f2-af68-dda51d11c6f2/w:1024/p:16x9/ES-20261231-080141-080304-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
-     "title": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo"
-    }
-   ]
-  },
-  {
-   "id": "4fdcf4788e",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Why has the US banned Chinese cars?",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "why": "",
-   "date": 1798730196000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-     "title": "Why has the US banned Chinese cars?"
-    }
-   ]
-  },
-  {
-   "id": "3bb5155a86",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "why": "",
-   "date": 1798729959000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
-    }
-   ]
-  },
-  {
-   "id": "4652e4af80",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "La FINUL pone fin a casi 50 años de presencia en el Líbano",
-   "summary": "El mandato de la Fuerza Provisional de las Naciones Unidas (FINUL)) expira el jueves 31 de diciembre, cuando se verá obligada a suspender inmediatamente casi todas sus operaciones y comenzar su retirada tras casi cinco décadas en Líbano. A pesar del final de…",
-   "why": "",
-   "date": 1798729949000,
-   "image": "https://s.france24.com/media/display/54e9784c-052c-11f2-a5ff-595a5dbdf734/w:1024/p:16x9/capture-693d6672.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano",
-     "title": "La FINUL pone fin a casi 50 años de presencia en el Líbano"
-    }
-   ]
-  },
-  {
-   "id": "d3f19b8789",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-   "summary": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid…",
-   "why": "",
-   "date": 1798729357000,
-   "image": "https://i.guim.co.uk/img/media/1514c56ca8f4851525f6f18e73228fd0250a9162/0_227_952_761/master/952.jpg?width=700&quality=85&auto=format&fit=max&s=a54a03810af4a45f395f54ee62c437b7",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-     "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family"
     }
    ]
   },
@@ -534,24 +1218,6 @@
    ]
   },
   {
-   "id": "3d7a537499",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-   "why": "",
-   "date": 1798728956000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
-    }
-   ]
-  },
-  {
    "id": "a38ea3bd27",
    "topic": "pc",
    "ai": false,
@@ -570,60 +1236,6 @@
    ]
   },
   {
-   "id": "770f3a0348",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the…",
-   "why": "",
-   "date": 1798728548000,
-   "image": "https://i.guim.co.uk/img/media/4e823dd0dd6682496a2c4b2b243f3d9d1754304f/357_0_2560_2047/master/2560.jpg?width=700&quality=85&auto=format&fit=max&s=39c0d0f2e6462760b06a1f3ae348d2d1",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-     "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops"
-    }
-   ]
-  },
-  {
-   "id": "3135d8fe8a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-   "why": "",
-   "date": 1798728498000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm"
-    }
-   ]
-  },
-  {
-   "id": "58cb47aa7a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-   "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the…",
-   "why": "",
-   "date": 1798728388000,
-   "image": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=700&quality=85&auto=format&fit=max&s=b651452d4e36d6c78f58005cf6363794",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-     "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village"
-    }
-   ]
-  },
-  {
    "id": "d731662a1a",
    "topic": "pc",
    "ai": false,
@@ -638,150 +1250,6 @@
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
      "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279"
-    }
-   ]
-  },
-  {
-   "id": "b4221301da",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many…",
-   "why": "",
-   "date": 1798728180000,
-   "image": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=700&quality=85&auto=format&fit=max&s=6dee98e0a963ed55be1519ae204ed0d7",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-     "title": "Conservationists optimistic Florida flamingos can flourish after long absence"
-    }
-   ]
-  },
-  {
-   "id": "1dd87d29f0",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "why": "",
-   "date": 1798727939000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108579424-1798686387804-gettyimages-2308257933-vcg111686904856.jpeg?v=1798686411&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
-    }
-   ]
-  },
-  {
-   "id": "ede45f4d8d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
-   "summary": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado.",
-   "why": "",
-   "date": 1798727908000,
-   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg",
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo",
-     "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026"
-    }
-   ]
-  },
-  {
-   "id": "173bb274e8",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Teenage driver dies after car collides with bus in Dudley",
-   "summary": "Several people injured after Renault Clio driven by 17-year-old boy collides with bus on Sedgley Road A 17-year-old boy has died and eight people are being treated in hospital after the car he was driving collided with a bus and caught fire. The teenager, who…",
-   "why": "",
-   "date": 1798727816000,
-   "image": "https://i.guim.co.uk/img/media/7bc12d291b540ee6381abbec4653550c272653ee/266_0_2658_2126/master/2658.jpg?width=700&quality=85&auto=format&fit=max&s=218236b75d83089bf19859f8e6b68f20",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
-     "title": "Teenage driver dies after car collides with bus in Dudley"
-    }
-   ]
-  },
-  {
-   "id": "7a930ec922",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "One million brave the rain for Sydney’s New Year celebrations",
-   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Around one million people have gathered around…",
-   "why": "",
-   "date": 1798727808000,
-   "image": "https://i.guim.co.uk/img/media/905c3020abab44c9725a7de1542b59fa62b33805/62_0_3667_2935/master/3667.jpg?width=700&quality=85&auto=format&fit=max&s=dde10dd66a7e47752b641f7d93704823",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-     "title": "One million brave the rain for Sydney’s New Year celebrations"
-    }
-   ]
-  },
-  {
-   "id": "9503517da3",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global",
-   "summary": "En su discurso de fin de año, el mandatario chino destacó la cumbre trilateral de noviembre en Shenzhen. La cita despertó temores por la intención de las potencias de un reparto mundial en \"esferas de influencia\".",
-   "why": "",
-   "date": 1798727520000,
-   "image": "https://static.dw.com/image/79989649_6.jpg",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/xi-destaca-que-cumbre-con-trump-y-putin-aport%C3%B3-a-la-estabilidad-global/a-80326684?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global"
-    }
-   ]
-  },
-  {
-   "id": "2456a2c657",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "China accused of crackdown on unofficial Christian groups in 2026",
-   "summary": "Guardian review of data from church and rights groups reveals raids and arrests across nine provinces China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services…",
-   "why": "",
-   "date": 1798726710000,
-   "image": "https://i.guim.co.uk/img/media/3867c409617d7a1e5705bf08add2f91a7cf2d863/322_0_1704_1364/master/1704.jpg?width=700&quality=85&auto=format&fit=max&s=c36a5861808370ce29cd7e5ec64847c6",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-     "title": "China accused of crackdown on unofficial Christian groups in 2026"
-    }
-   ]
-  },
-  {
-   "id": "64eeb955b1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Our top 10 things to watch in the stock market Thursday",
-   "summary": "Stocks are pointing to a lower open, while oil and copper prices are spiking.",
-   "why": "",
-   "date": 1798726056000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-     "title": "Our top 10 things to watch in the stock market Thursday"
     }
    ]
   },
@@ -836,114 +1304,6 @@
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain"
-    }
-   ]
-  },
-  {
-   "id": "bdc355a196",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "De un continente a otro: las celebraciones que dan la bienvenida al año 2027",
-   "summary": "Desde las islas del Pacífico hasta las costas de América, millones de personas despiden 2026 y dan la bienvenida a 2027 entre fuegos artificiales, música y celebraciones. Así se vive la llegada del Año Nuevo en distintos rincones del mundo, en imágenes.",
-   "why": "",
-   "date": 1798725431000,
-   "image": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/cultura/20261231-de-un-continente-a-otro-las-celebraciones-que-dan-la-bienvenida-al-a%C3%B1o-2027",
-     "title": "De un continente a otro: las celebraciones que dan la bienvenida al año 2027"
-    }
-   ]
-  },
-  {
-   "id": "9355f5b98a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-   "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
-   "why": "",
-   "date": 1798725328000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26048716314224-1798722094_8c7430-1798722587.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-     "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways"
-    }
-   ]
-  },
-  {
-   "id": "0fe143c718",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-   "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-   "why": "",
-   "date": 1798724933000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798724887.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-     "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996"
-    }
-   ]
-  },
-  {
-   "id": "a478c9e361",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía",
-   "summary": "El vehículo, que formaba parte de un convoy que viajaba a Georgia para pasar la Nochevieja, se ha despeñado en una zona montañosa y muy nevada",
-   "why": "",
-   "date": 1798724714000,
-   "image": "https://imagenes.elpais.com/resizer/v2/J2RSUG2VLJG65NIFAQUDDE534E.JPG?auth=afd67e33e6b35557788f4badbf5d88b2f5e29541bda96a2e07a61d5751db0331&width=828",
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html",
-     "title": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía"
-    }
-   ]
-  },
-  {
-   "id": "a794d30b13",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-   "summary": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-   "why": "",
-   "date": 1798724540000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b361a1b35ac-1798707739_009997-1798720085.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-     "title": "Why was JD Vance missing when Trump announced the Cuba strikes?"
-    }
-   ]
-  },
-  {
-   "id": "6ad1c26528",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she…",
-   "why": "",
-   "date": 1798724501000,
-   "image": "https://i.guim.co.uk/img/media/fbeab89870f2d0211560e019b70df4bf46f16737/1155_34_5717_4573/master/5717.jpg?width=700&quality=85&auto=format&fit=max&s=7ad4ce94d3e09ce6e30120dd2d50b566",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-     "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed"
     }
    ]
   },
@@ -1182,150 +1542,6 @@
    ]
   },
   {
-   "id": "ce5036468a",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge",
-   "summary": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs.",
-   "why": "",
-   "date": 1798716600000,
-   "image": "https://cdn.mos.cms.futurecdn.net/BUQPWpBnxQgbSP3DMhmYg5-970-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
-     "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge"
-    }
-   ]
-  },
-  {
-   "id": "43b11a2f41",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Cabe en el bolsillo y ejecuta IA local: este mini PC tiene 80 GB de RAM y una NPU de 190 TOPS",
-   "summary": "Conforme la IA se ha convertido en uno de los grandes motores de la industria tecnológica, muchos son los dispositivos / equipos que llegan al mercado que permiten ejecutar una IA de forma local, sin depender de servidores externos ni plataformas en la nube.…",
-   "why": "",
-   "date": 1798715005000,
-   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/tiny-pocket-pc.jpg",
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/equipos/tiiny-ai-pocket-lab-mini-pc-local/",
-     "title": "Cabe en el bolsillo y ejecuta IA local: este mini PC tiene 80 GB de RAM y una NPU de 190 TOPS"
-    }
-   ]
-  },
-  {
-   "id": "010b2751c3",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Monta tu propio servidor de IA en casa y úsalo desde el móvil",
-   "summary": "Un servidor de IA en casa es un equipo que ejecuta los modelos y los comparte con tu móvil, tu portátil y tu familia. Se monta con dos programas gratuitos: Ollama, que mueve el modelo, y Open WebUI, que te da una página parecida a ChatGPT. Lo más barato es…",
-   "why": "",
-   "date": 1798714815000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/bosgame-m5-128-gb.webp",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/31/servidor-ia-en-casa/",
-     "title": "Monta tu propio servidor de IA en casa y úsalo desde el móvil"
-    }
-   ]
-  },
-  {
-   "id": "c34c64f690",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
-   "summary": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
-   "why": "",
-   "date": 1798714800000,
-   "image": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-970-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
-     "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon"
-    }
-   ]
-  },
-  {
-   "id": "8b3ed3fbc7",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
-   "summary": "En abril de 1992, Microsoft lanzaba Windows 3.1, un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT ) pero que en su momento fue clave por novedades como las…",
-   "why": "",
-   "date": 1798711252000,
-   "image": "https://i.blogs.es/441023/living_computer_museum_img_0029_-9636214849-/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
-     "title": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM"
-    }
-   ]
-  },
-  {
-   "id": "ebbc57ab6f",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Los fans rusos de Metro deberán ir contra su gobierno de Putin si quieren jugar a 2039. Para el Kremlin, los creadores son unos 'indeseables'",
-   "summary": "Queda apenas un mes para que los jugadores regresen a las profundidades de Moscú con Metro 2039, uno de los próximos y más grandes lanzamientos de 2027. La nueva entrega de la saga de shooters postapocalípticos de 4A Games será también la más política debido…",
-   "why": "",
-   "date": 1798709450000,
-   "image": "https://i.blogs.es/b2b20c/proyecto-nuevo-34-1-/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/metro-2039/noticias/metro-politico-toda-saga-esta-a-poco-estrenarse-rusia-repite-que-hizo-stalker-2",
-     "title": "Los fans rusos de Metro deberán ir contra su gobierno de Putin si quieren jugar a 2039. Para el Kremlin, los creadores son unos 'indeseables'"
-    }
-   ]
-  },
-  {
-   "id": "9761a10bab",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Evangelion llega a las consolas portátiles, pero prepara la cartera: cuesta casi 2.000 euros",
-   "summary": "One-Netbook acaba de lanzar al mercado su nueva consola portátil: ONEXPLAYER 3 Evangelion Edition, una consola con Windows que apuesta por un diseño inspirado en la Unidad 01 de Neon Genesis Evangelion, al igual que la línea de periféricos de Razer y que no…",
-   "why": "",
-   "date": 1798709261000,
-   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/onexplayer-evangelion-edition.jpg",
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/equipos/onexplayer-evangelion-edition-precio-especificaciones/",
-     "title": "Evangelion llega a las consolas portátiles, pero prepara la cartera: cuesta casi 2.000 euros"
-    }
-   ]
-  },
-  {
-   "id": "2fcbee62cb",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "MTT S180: la nueva tarjeta gráfica con 96 GB de VRAM presentada en China",
-   "summary": "La conferencia de desarrolladores MUSA, llevada a cabo el pasado 29 de diciembre, sirvió de escenario para que el fabricante Moore Threads mostrase su nueva GPU gaming, la MTT S180. MTT S180: La impresionante GPU china con 96 GB de VRAM Entre los anuncios…",
-   "why": "",
-   "date": 1798707004000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/MTT-S180_-La-impresionante-GPU-china-con-96-GB-de-VRAM-004.jpg",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/31/mtt-s180-96-gb-de-vram-china/",
-     "title": "MTT S180: la nueva tarjeta gráfica con 96 GB de VRAM presentada en China"
-    }
-   ]
-  },
-  {
    "id": "7eab6ab623",
    "topic": "ia",
    "ai": false,
@@ -1340,186 +1556,6 @@
      "name": "Xataka",
      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
      "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\""
-    }
-   ]
-  },
-  {
-   "id": "7842b460af",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Final Fantasy Tactics Advance tendrá una segunda vida con gráficos 3D y estética HD-2D",
-   "summary": "Un desarrollador independiente está trabajando en una reconstrucción de Final Fantasy Tactics Advance, el conocido juego de la consola de Nintendo Game Boy Advance, para renovar completamente el apartado gráfico. El proyecto utiliza Unity 6 y apuesta por una…",
-   "why": "",
-   "date": 1798704333000,
-   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/final-fantasy-tactics-advance.jpg",
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/juegos/final-fantasy-tactics-advance-remake-unity/",
-     "title": "Final Fantasy Tactics Advance tendrá una segunda vida con gráficos 3D y estética HD-2D"
-    }
-   ]
-  },
-  {
-   "id": "44b1d29147",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Calendario de rebajas de Steam en 2027. Todos los eventos del año y cuándo son las próximas ofertas en juegos de PC",
-   "summary": "Para muchos jugadores de PC, hay tres palabras que animan hasta el día más gris: ' Rebajas de Steam '. La tienda de Valve se ha consolidado como una plataforma altamente atractiva por su gigantesco catálogo, las funciones sociales de las que dispone y, sobre…",
-   "why": "",
-   "date": 1798704048000,
-   "image": "https://i.blogs.es/ed7732/steam-2-/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/pc/noticias/calendario-rebajas-steam-2027-todos-eventos-ano-cuando-proximas-ofertas-juegos-pc",
-     "title": "Calendario de rebajas de Steam en 2027. Todos los eventos del año y cuándo son las próximas ofertas en juegos de PC"
-    }
-   ]
-  },
-  {
-   "id": "141131f1ca",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Crimson Desert lidera las ventas en Steam con 330 millones de dólares recaudados",
-   "summary": "El año 2026 estuvo marcado por grandes lanzamientos en la industria de los videojuegos, pero los datos de la plataforma GameSensor revelan que Crimson Desert fue el juego nuevo de mayor recaudación en Steam durante este año que finaliza. Crimson Desert lidera…",
-   "why": "",
-   "date": 1798702303000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Crimson-Desert-lidera-las-ventas-de-Steam-en-2026-002.jpg",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/31/crimson-desert-lidera-ventas-steam-330-millones/",
-     "title": "Crimson Desert lidera las ventas en Steam con 330 millones de dólares recaudados"
-    }
-   ]
-  },
-  {
-   "id": "4fb092c11e",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "La resurrección de Silent Hill no acaba con el remake del primer juego. Konami tiene muchos más planes para su saga de terror",
-   "summary": "Hace no tantos años, los fans de Silent Hill no sabían si volverían a disfrutar de un nuevo videojuego de la franquicia. Sin embargo, Konami consiguió revitalizar una de las sagas de terror más importantes de la industria con tres lanzamientos en tres años…",
-   "why": "",
-   "date": 1798701406000,
-   "image": "https://i.blogs.es/6de28e/proyecto-nuevo-35-1-/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/silent-hill-2-remake/noticias/resurreccion-silent-hill-no-acaba-remake-primer-juego-konami-tiene-muchos-planes-para-su-saga-terror",
-     "title": "La resurrección de Silent Hill no acaba con el remake del primer juego. Konami tiene muchos más planes para su saga de terror"
-    }
-   ]
-  },
-  {
-   "id": "0f8a926840",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Se filtran 17 variantes de las próximas gráficas AMD RDNA 5: así prepara la compañía su nueva generación",
-   "summary": "El desarrollo de las próximas tarjetas gráficas de AMD empieza a mostrar nuevos detalles. Según una información detectada en sus controladores, la compañía está probando diversas configuraciones de la GPU AlphaTrion2, basada en la arquitectura RDNA 5. Entre…",
-   "why": "",
-   "date": 1798700134000,
-   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/gpu-amd-radeon.jpg",
-   "sources": [
-    {
-     "name": "HardZone",
-     "url": "https://hardzone.es/noticias/tarjetas-graficas/amd-rdna-filtracion-variantes-gpu-alphatrion2/",
-     "title": "Se filtran 17 variantes de las próximas gráficas AMD RDNA 5: así prepara la compañía su nueva generación"
-    }
-   ]
-  },
-  {
-   "id": "88b3667781",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Nintendo quería que The Legend of Zelda empezase con un emblema español. Hace 40 años, una crisis inesperada lo impidió",
-   "summary": "Hay un universo alternativo en el que, tras colocar el cartucho de The Legend of Zelda en tu NES y quedarte embobado con la cascada de la pantalla de inicio, tu abuela empezó a tararear la canción que salía por los altavoces de la tele. Un universo…",
-   "why": "",
-   "date": 1798699006000,
-   "image": "https://i.blogs.es/65d4ed/nintendo-queria-que-the-legend-of-zelda-empezase-con-un-emblema-espanol.-hace-40-anos-una-crisis-inesperada-lo-impidio/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/juegos/the-legend-of-zelda/noticias/nintendo-queria-que-the-legend-of-zelda-empezase-emblema-espanol-hace-40-anos-crisis-inesperada-impidio",
-     "title": "Nintendo quería que The Legend of Zelda empezase con un emblema español. Hace 40 años, una crisis inesperada lo impidió"
-    }
-   ]
-  },
-  {
-   "id": "b329d6eaa8",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Resistance: Fall of Man recibe un port nativo para PC con soporte para 240 fps y DLSS",
-   "summary": "El clásico shooter lanzado en 2006 por Insomniac Games, Resistance: Fall of Man, ya cuenta con un port nativo para PC desarrollado por el modder Simon3Sarkis y publicado en GitHub mediante una recompilación estática que permite a los fanáticos disfrutar de la…",
-   "why": "",
-   "date": 1798698980000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Resistance_-Fall-of-Man-llega-a-PC-con-port-nativo.jpg",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/31/resistance-fall-of-man-port-nativo-pc/",
-     "title": "Resistance: Fall of Man recibe un port nativo para PC con soporte para 240 fps y DLSS"
-    }
-   ]
-  },
-  {
-   "id": "21ea85a127",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Disney tuvo una isla con discotecas y bares para adultos en la que cada noche era Nochevieja. Terminó fatal",
-   "summary": "A finales de los 80 el equipo detrás de los parques de atracciones Disney se topó con un problema que hoy en día podría resumirse en un exceso de ambición. Tenían controlado el éxito de sus atracciones, tiendas y restaurantes, pero al caer la noche la gente…",
-   "why": "",
-   "date": 1798696012000,
-   "image": "https://i.blogs.es/bcdf21/disney-tuvo-una-isla-con-discotecas-y-bares-para-adultos-en-la-que-cada-noche-era-nochevieja.-termino-fatal/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/tv-series/noticias/disney-tuvo-isla-discotecas-bares-para-adultos-que-cada-noche-era-nochevieja-termino-fatal",
-     "title": "Disney tuvo una isla con discotecas y bares para adultos en la que cada noche era Nochevieja. Terminó fatal"
-    }
-   ]
-  },
-  {
-   "id": "0804444f75",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Zen 6: Mechrevo anticipa la llegada de los procesadores Medusa Point para portatiles en el CES 2027",
-   "summary": "La marca china Mechrevo encendió las expectativas de cara a la próxima feria CES 2027, que se va a celebrar en los primeros días de enero y que tienen que ver con Zen 6 y los chips Medusa Point. Zen 6: la APU Medusa Point de AMD llegaría en Mechrevo Un afiche…",
-   "why": "",
-   "date": 1798694991000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/Zen-6_-la-APU-Medusa-Point-de-AMD-llegaria-en-Mechrevo-003.jpg",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2026/12/31/zen-6-mechrevo-procesadores-medusa-point-portatiles/",
-     "title": "Zen 6: Mechrevo anticipa la llegada de los procesadores Medusa Point para portatiles en el CES 2027"
-    }
-   ]
-  },
-  {
-   "id": "f9f97fc1df",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Mi lista de lo mejor de 2026 es un aviso de lo que significará esto en el futuro",
-   "summary": "Este es uno de los artículos publicados en nuestro Substack, Botón de Pausa, en el que cada domingo abordamos la actualidad del videojuego desde un prisma más reflexivo, profundizando y opinando acerca de una gran variedad de temas sobre la industria y…",
-   "why": "",
-   "date": 1798693610000,
-   "image": "https://i.blogs.es/051f84/redactoresblood-3dj-pasc/1024_2000.png",
-   "sources": [
-    {
-     "name": "3DJuegos",
-     "url": "https://www.3djuegos.com/ranking-tops/noticias/mi-lista-mejor-2026-aviso-que-significara-esto-futuro",
-     "title": "Mi lista de lo mejor de 2026 es un aviso de lo que significará esto en el futuro"
     }
    ]
   },
@@ -1610,42 +1646,6 @@
      "name": "The Verge",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
-    }
-   ]
-  },
-  {
-   "id": "8914a7e818",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "The year AI hacked it all",
-   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came…",
-   "why": "",
-   "date": 1798632000000,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-     "title": "The year AI hacked it all"
-    }
-   ]
-  },
-  {
-   "id": "f32f50b091",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
-   "summary": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos…",
-   "why": "",
-   "date": 1798628845000,
-   "image": "https://i.blogs.es/ff1be6/wang/1024_2000.png",
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
-     "title": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\""
     }
    ]
   },
