@@ -1,5 +1,5 @@
 {
- "updated": 1798756796775,
+ "updated": 1798775269494,
  "aiStatus": "off",
  "failed": [],
  "briefing": {
@@ -30,6 +30,762 @@
  },
  "stories": [
   {
+   "id": "34ac66b180",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+   "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly…",
+   "why": "",
+   "date": 1798773395000,
+   "image": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=700&quality=85&auto=format&fit=max&s=b8bf72d4a013928de3074e111628ed30",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+     "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver"
+    }
+   ]
+  },
+  {
+   "id": "616f10f199",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "why": "",
+   "date": 1798771931000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+     "title": "Tornado hits LA as powerful storm upends California New Year celebrations"
+    }
+   ]
+  },
+  {
+   "id": "a58465a3f0",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+   "summary": "Se deja atrás un 2026 marcado por los conflictos armados, los desastres naturales y el repunte de la Inteligencia Artificial.",
+   "why": "",
+   "date": 1798771740000,
+   "image": "https://static.dw.com/image/80328855_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "El mundo recibe el 2027 entre la esperanza y la incertidumbre"
+    }
+   ]
+  },
+  {
+   "id": "8dfcec0aec",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+   "why": "",
+   "date": 1798771631000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+     "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes"
+    }
+   ]
+  },
+  {
+   "id": "d5653ea495",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Gaza families live in dire conditions as world ushers in New Year",
+   "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+   "why": "",
+   "date": 1798771544000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798771535.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+     "title": "Gaza families live in dire conditions as world ushers in New Year"
+    }
+   ]
+  },
+  {
+   "id": "3135d8fe8a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "why": "",
+   "date": 1798771388000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+     "title": "California's Rose Parade postponed for first time ever over relentless storm"
+    }
+   ]
+  },
+  {
+   "id": "51592bf72d",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+   "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL…",
+   "why": "",
+   "date": 1798770391000,
+   "image": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=700&quality=85&auto=format&fit=max&s=258adefa9ff05c4d2e86d386ad232d2c",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+     "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit"
+    }
+   ]
+  },
+  {
+   "id": "7719453b97",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+   "why": "",
+   "date": 1798769905000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b36f88d19e0f-1798764685.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+    }
+   ]
+  },
+  {
+   "id": "104e8d8014",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+   "summary": "Adam Forde swore repeatedly at referee Ruben Woolcock Taipans go down 104-83 to New Zealand Breakers Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a…",
+   "why": "",
+   "date": 1798769474000,
+   "image": "https://i.guim.co.uk/img/media/9bcb24b49ace2ea1c952a2267cf604a418f7a571/536_561_4763_3812/master/4763.jpg?width=700&quality=85&auto=format&fit=max&s=d49164309c61bf351dcad6b6208f825a",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+     "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official"
+    }
+   ]
+  },
+  {
+   "id": "a774959378",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "why": "",
+   "date": 1798767798000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+     "title": "At least 60 dead after avalanche buries Kashmir village"
+    }
+   ]
+  },
+  {
+   "id": "189cef34bf",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump announces 15 percent tariff on copper imports to US",
+   "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+   "why": "",
+   "date": 1798767686000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26349842324456-1798766216.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "title": "Trump announces 15 percent tariff on copper imports to US"
+    }
+   ]
+  },
+  {
+   "id": "f3b31d0d0f",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+   "why": "",
+   "date": 1798767258000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b36f7c4-1798764484.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+     "title": "Nigeria recalls UN ambassador over Cuba remarks"
+    }
+   ]
+  },
+  {
+   "id": "beaf199e77",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+   "summary": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
+   "why": "",
+   "date": 1798766520000,
+   "image": "https://static.dw.com/image/80326562_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba"
+    }
+   ]
+  },
+  {
+   "id": "0182f53980",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Potentially catastrophic new year storm bears down on California",
+   "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening”…",
+   "why": "",
+   "date": 1798765805000,
+   "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+     "title": "Potentially catastrophic new year storm bears down on California"
+    }
+   ]
+  },
+  {
+   "id": "504fad2067",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+   "why": "",
+   "date": 1798765735000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
+    }
+   ]
+  },
+  {
+   "id": "63975b2fbf",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+   "why": "",
+   "date": 1798765539000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aea00ec-1793720556.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+     "title": "European leaders address war, economic challenges in New Year messages"
+    }
+   ]
+  },
+  {
+   "id": "75bea70008",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be…",
+   "why": "",
+   "date": 1798765347000,
+   "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+    }
+   ]
+  },
+  {
+   "id": "32b2aa975a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Betting on the Cuba strike: What we know",
+   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+   "why": "",
+   "date": 1798765086000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+     "title": "Betting on the Cuba strike: What we know"
+    }
+   ]
+  },
+  {
+   "id": "ae70b97cb6",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "South Africans turn to drones to help tackle sky-high crime rate",
+   "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+   "why": "",
+   "date": 1798763924000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+     "title": "South Africans turn to drones to help tackle sky-high crime rate"
+    }
+   ]
+  },
+  {
+   "id": "4670c85277",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Kenya aid cuts deepen refugee hunger",
+   "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+   "why": "",
+   "date": 1798763557000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WF11045830-0D6A6504-1798357156.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+     "title": "Kenya aid cuts deepen refugee hunger"
+    }
+   ]
+  },
+  {
+   "id": "d6c575f0f5",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+   "why": "",
+   "date": 1798762635000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent"
+    }
+   ]
+  },
+  {
+   "id": "3ba7fa6b4c",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "why": "",
+   "date": 1798762577000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b371a6c-1798773356.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’"
+    }
+   ]
+  },
+  {
+   "id": "94155a41a0",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Danes brave icy North Sea for New Year’s Eve swim",
+   "summary": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+   "why": "",
+   "date": 1798762017000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798761942.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+     "title": "Danes brave icy North Sea for New Year’s Eve swim"
+    }
+   ]
+  },
+  {
+   "id": "633d09bfcc",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "New Traitors contestants include professional poker player and wrestler",
+   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show…",
+   "why": "",
+   "date": 1798761664000,
+   "image": "https://i.guim.co.uk/img/media/205439783c293852da92c0e1654c1c214be40756/637_0_3010_2410/master/3010.jpg?width=700&quality=85&auto=format&fit=max&s=04331ea9f014237b5ed8a1fdf01117c5",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+     "title": "New Traitors contestants include professional poker player and wrestler"
+    }
+   ]
+  },
+  {
+   "id": "cc9654d368",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+   "summary": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
+   "why": "",
+   "date": 1798761600000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T020235Z_541231257_RC2DJPAJS7S1_RTRMADP_3_USA-TRUMP-1798769581.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+     "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
+    }
+   ]
+  },
+  {
+   "id": "1151d6a704",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta",
+   "summary": "El presidente estadounidense Donald Trump confirmó en una entrevista con ‘NBC News’ que recibió datos de inteligencia de Israel sobre un supuesto plan para atacar su finca de Mar-a-Lago desde La Habana. Mientras tanto, el líder norcoreano Kim Jong-Un ha…",
+   "why": "",
+   "date": 1798761519000,
+   "image": "https://s.france24.com/media/display/99dde99e-0575-11f2-a15e-b345180e84f4/w:1024/p:16x9/AP26365702694110.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
+     "title": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta"
+    }
+   ]
+  },
+  {
+   "id": "24809cbc96",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "why": "",
+   "date": 1798760955000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    }
+   ]
+  },
+  {
+   "id": "87a8158abe",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+   "why": "",
+   "date": 1798760845000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261231__E3Q29MM__v1__HighRes__ChinaPolitics-1798756025.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+     "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
+    }
+   ]
+  },
+  {
+   "id": "986330f993",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+   "why": "",
+   "date": 1798760746000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/getty_694543237b-1766146851.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+     "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
+    }
+   ]
+  },
+  {
+   "id": "1a1086421e",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+   "summary": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
+   "why": "",
+   "date": 1798760700000,
+   "image": "https://static.dw.com/image/71521189_6.jpg",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/es/ee-uu-subir%C3%A1-a-35-aranceles-adicionales-a-autom%C3%B3viles-de-canad%C3%A1/a-80328728?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá"
+    }
+   ]
+  },
+  {
+   "id": "9096459ed0",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Las pérdidas de la política, la cultura y el arte en 2026",
+   "summary": "El mundo de la moda, la música, el cine, la política y los medios de comunicación despidió en 2026 a figuras que dejaron huella en sus respectivos ámbitos y marcaron a distintas generaciones. Valentino Garavani, Willy Colón, Ted Turner y Chuck Norris son…",
+   "why": "",
+   "date": 1798760626000,
+   "image": "https://s.france24.com/media/display/2b76beb0-0573-11f2-9430-59ec80bf33d0/w:1024/p:16x9/WEB-PORTADA-ESPECIALES-15DIC-CELEBRIDADES-FALLECIERON.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-las-p%C3%A9rdidas-de-la-pol%C3%ADtica-la-cultura-y-el-arte-en-2026",
+     "title": "Las pérdidas de la política, la cultura y el arte en 2026"
+    }
+   ]
+  },
+  {
+   "id": "617b803c17",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
+   "summary": "Ecuador comienza el 2027 en medio de una emergencia nacional por las intensas lluvias asociadas al fenómeno de El Niño, que han dejado 112 fallecidos y cerca de 396.000 afectados, según el último balance oficial citado en el reporte. Manabí se convirtió en la…",
+   "why": "",
+   "date": 1798760562000,
+   "image": "https://s.france24.com/media/display/f1d76fa6-0572-11f2-957d-dda51d11c6f2/w:1024/p:16x9/ES-20261231-180533-180740-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-informe-desde-guayaquil-ecuador-declara-emergencia-en-manab%C3%AD-por-inundaciones",
+     "title": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones"
+    }
+   ]
+  },
+  {
+   "id": "3a9b79873e",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU.",
+   "summary": "La comunidad cubana en Miami mantiene la mirada puesta en el futuro de Cuba, entre la esperanza de un cambio político y las diferencias sobre cómo alcanzarlo. Mientras algunos exiliados defienden una intervención militar, otros apuestan por el diálogo y el…",
+   "why": "",
+   "date": 1798760507000,
+   "image": "https://s.france24.com/media/display/38653134-0572-11f2-ac46-59ec80bf33d0/w:1024/p:16x9/ES-20261231-180247-180504-CS.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
+     "title": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "30e0c907fe",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+   "summary": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+   "why": "",
+   "date": 1798759947000,
+   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/7ca0/live/362dab80-0572-11f2-b462-6bbda1ac84cb.jpg",
+   "sources": [
+    {
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o",
+     "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\""
+    }
+   ]
+  },
+  {
+   "id": "9e69d61f50",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his…",
+   "why": "",
+   "date": 1798759803000,
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+     "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham"
+    }
+   ]
+  },
+  {
+   "id": "f4c8e1b271",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "why": "",
+   "date": 1798759328000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "title": "Trump hikes Canada auto tariffs to 35%"
+    }
+   ]
+  },
+  {
+   "id": "8020f86b46",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday,…",
+   "why": "",
+   "date": 1798759227000,
+   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f3e681f68d15406b21ad3747bd4b6317",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+    }
+   ]
+  },
+  {
+   "id": "7f1dfd13a6",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Los 10 deportistas que rompieron los límites en 2026",
+   "summary": "Dominar una temporada sin rival o remontar desde la dificultad para alcanzar la gloria. Los mejores atletas del año no conocen fronteras. Del fútbol al ciclismo, con una mención a los deportes de invierno, France 24 en Español presenta su selección de las…",
+   "why": "",
+   "date": 1798757863000,
+   "image": "https://s.france24.com/media/display/9388bff8-f4d4-11f1-90a9-f7e012e49acf/w:1024/p:16x9/WEB-PORTADA-08DIC-4-DEPORTISTAS.png",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-los-10-deportistas-que-rompieron-los-l%C3%ADmites-en-2026",
+     "title": "Los 10 deportistas que rompieron los límites en 2026"
+    }
+   ]
+  },
+  {
+   "id": "647a591401",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to…",
+   "why": "",
+   "date": 1798757290000,
+   "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=17e4c1537b1105b832859f7fbf4ef304",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+     "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN"
+    }
+   ]
+  },
+  {
+   "id": "8253e7c0a9",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian…",
+   "why": "",
+   "date": 1798757118000,
+   "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=700&quality=85&auto=format&fit=max&s=e75215c5fe2a49e0d8c990ffa3f2376f",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends"
+    }
+   ]
+  },
+  {
+   "id": "73fda7703a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Por qué todo se ve igual?: la estética de la IA invade el espacio público",
+   "summary": "La publicidad generada con IA está en todas partes. Sus patrones visuales están transformando el paisaje urbano y cambiando la estética de nuestras ciudades. Pero esta estética, con sus colores brillantes, tipografía similar y destellos cinematográficos, no…",
+   "why": "",
+   "date": 1798757046000,
+   "image": "https://s.france24.com/media/display/81ce9dec-fd39-11f1-8c51-c96e65c7c051/w:1024/p:16x9/WEB-PORTADA-ESPECIALES-16DIC-ARTISTAS-IA.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-por-qu%C3%A9-todo-se-ve-igual-la-est%C3%A9tica-de-la-ia-invade-el-espacio-p%C3%BAblico",
+     "title": "¿Por qué todo se ve igual?: la estética de la IA invade el espacio público"
+    }
+   ]
+  },
+  {
+   "id": "b1ff2501ed",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+   "why": "",
+   "date": 1798756068000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations"
+    }
+   ]
+  },
+  {
    "id": "035cfc77ea",
    "topic": "mundo",
    "ai": false,
@@ -44,78 +800,6 @@
      "name": "France 24",
      "url": "https://www.france24.com/es/video/20261231-informe-desde-ciudad-del-vaticano-le%C3%B3n-xiv-hace-un-llamado-a-la-paz-de-cara-al-2027",
      "title": "Informe desde Ciudad del Vaticano: León XIV hace un llamado a la paz de cara al 2027"
-    }
-   ]
-  },
-  {
-   "id": "0481d45d23",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-   "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell was 11 when she was found guilty in…",
-   "why": "",
-   "date": 1798755266000,
-   "image": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=700&quality=85&auto=format&fit=max&s=47cd10b4107cc156ca0cf102f8e3f898",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-     "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies"
-    }
-   ]
-  },
-  {
-   "id": "f4c8e1b271",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump hikes Canada auto tariffs to 35%",
-   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "why": "",
-   "date": 1798754762000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "title": "Trump hikes Canada auto tariffs to 35%"
-    }
-   ]
-  },
-  {
-   "id": "53d3df6cb5",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Alemania espera la llegada del Año Nuevo 2027",
-   "summary": "Berlín acoge de nuevo un gran evento en la Puerta de Brandeburgo que será retransmitido por televisión.",
-   "why": "",
-   "date": 1798754700000,
-   "image": "https://static.dw.com/image/80328419_6.jpg",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/alemania-espera-la-llegada-del-a%C3%B1o-nuevo-2027/a-80328337?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Alemania espera la llegada del Año Nuevo 2027"
-    }
-   ]
-  },
-  {
-   "id": "1232e95a7b",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-   "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-   "why": "",
-   "date": 1798754494000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
-     "title": "Fireworks, drones and bell tolling at new year celebrations across the world"
     }
    ]
   },
@@ -138,240 +822,6 @@
    ]
   },
   {
-   "id": "51e7d94542",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "why": "",
-   "date": 1798753587000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-     "title": "Trump says US working to get stranded Americans out of Cuba"
-    }
-   ]
-  },
-  {
-   "id": "a4bd45c131",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
-   "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
-   "why": "",
-   "date": 1798752451000,
-   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro",
-     "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042"
-    }
-   ]
-  },
-  {
-   "id": "87350b3382",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "why": "",
-   "date": 1798751893000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
-    }
-   ]
-  },
-  {
-   "id": "09a05b91fa",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "why": "",
-   "date": 1798751876000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan"
-    }
-   ]
-  },
-  {
-   "id": "c6437b9e2d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "why": "",
-   "date": 1798751548000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
-    }
-   ]
-  },
-  {
-   "id": "59a9f3ade6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?",
-   "summary": "La política de máxima presión de Donald Trump contra Cuba ha elevado las tensiones entre Washington y La Habana. En medio de sanciones económicas, acciones militares y versiones contradictorias sobre posibles negociaciones, Hugo Llorens, exdiplomático…",
-   "why": "",
-   "date": 1798751414000,
-   "image": "https://s.france24.com/media/display/0d5b66fc-055e-11f2-ab02-c96e65c7c051/w:1024/p:16x9/ES-20261231-151019-151514-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
-     "title": "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump?"
-    }
-   ]
-  },
-  {
-   "id": "52b8417eab",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "why": "",
-   "date": 1798751342000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-     "title": "'The toughest year for Cubans' - BBC reports from Havana"
-    }
-   ]
-  },
-  {
-   "id": "3fd3776b05",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión",
-   "summary": "António Guterres concluye sus diez años al frente de la ONU tras dos mandatos marcados por guerras, crisis internacionales y cuestionamientos al multilateralismo. Aunque su gestión deja avances en materia humanitaria y de igualdad de género, también enfrenta…",
-   "why": "",
-   "date": 1798751328000,
-   "image": "https://s.france24.com/media/display/0ffc9694-055c-11f2-b539-59ec80bf33d0/w:1024/p:16x9/ES-20261231-150611-150826-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
-     "title": "António Guterres se despide de la ONU: logros, críticas y conflictos que marcaron su gestión"
-    }
-   ]
-  },
-  {
-   "id": "9d68c017c0",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
-   "summary": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar la tregua con nuevos ataques. En Járkov, la población recibe…",
-   "why": "",
-   "date": 1798751189000,
-   "image": "https://s.france24.com/media/display/9f54af9a-055a-11f2-b683-c96e65c7c051/w:1024/p:16x9/ES-20261231-150144-150325-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
-     "title": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo"
-    }
-   ]
-  },
-  {
-   "id": "1906333cda",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Lula excludes former environment minister from new cabinet",
-   "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-   "why": "",
-   "date": 1798750560000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-     "title": "Lula excludes former environment minister from new cabinet"
-    }
-   ]
-  },
-  {
-   "id": "b84b780514",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-   "summary": "El mandatario asegura ahora que, según los servicios secretos israelíes, los artefactos podrían intentar atacar su residencia privada en Florida, Mar-a-Lago",
-   "why": "",
-   "date": 1798750241000,
-   "image": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e&width=828",
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-     "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos"
-    }
-   ]
-  },
-  {
-   "id": "10912b6190",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "why": "",
-   "date": 1798749976000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
-    }
-   ]
-  },
-  {
-   "id": "202d62c6ed",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
-   "summary": "Emmanuel Macron pronunció el jueves por la noche su último discurso de Año Nuevo antes de que finalice su mandato, en el que hizo un repaso de los principales desafíos que enfrentó durante 10 años en el Palacio del Elíseo y anticipó los que aún le esperan…",
-   "why": "",
-   "date": 1798749844000,
-   "image": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1024/p:16x9/Macron-new-1.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
-     "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron"
-    }
-   ]
-  },
-  {
    "id": "f084cbbf0e",
    "topic": "pc",
    "ai": false,
@@ -386,132 +836,6 @@
      "name": "PC Gamer",
      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
-    }
-   ]
-  },
-  {
-   "id": "b87586cefc",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-   "why": "",
-   "date": 1798749256000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/afp_6a9c632cd826-1788633900.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-     "title": "Colombian president warns of ‘intensified offensive’ after new drone attack"
-    }
-   ]
-  },
-  {
-   "id": "f58aa5c8e5",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Gurez avalanche in Kashmir region reported days after it struck",
-   "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-   "why": "",
-   "date": 1798748933000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798748554.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-     "title": "Gurez avalanche in Kashmir region reported days after it struck"
-    }
-   ]
-  },
-  {
-   "id": "8dd571177b",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island…",
-   "why": "",
-   "date": 1798748820000,
-   "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=700&quality=85&auto=format&fit=max&s=bc1f1dd6f6b6f913503dcdc6b572618e",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-     "title": "Trump says US working to get stranded Americans out of Cuba"
-    }
-   ]
-  },
-  {
-   "id": "997f8f5eea",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia",
-   "summary": "El jefe del Estado pronuncia su último discurso de fin de año con referencias a la “unidad”, al apoyo a Ucrania y a sus mandatos: “La historia juzgará”",
-   "why": "",
-   "date": 1798748475000,
-   "image": "https://imagenes.elpais.com/resizer/v2/3H6EDTSTORHQ5GXJD7FINCKX5M.JPG?auth=8a90bbe35932db5e9fd513333ad43372f7acf8ab1b4dee4ac44020d24d937266&width=828",
-   "sources": [
-    {
-     "name": "El País",
-     "url": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html",
-     "title": "Macron invoca la “resistencia” ante el auge ultra en las próximas elecciones de Francia"
-    }
-   ]
-  },
-  {
-   "id": "3d7a537499",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "why": "",
-   "date": 1798748131000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
-    }
-   ]
-  },
-  {
-   "id": "57d80cd7b7",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cities across the world are welcoming 2027",
-   "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-   "why": "",
-   "date": 1798748071000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798747912.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-     "title": "Cities across the world are welcoming 2027"
-    }
-   ]
-  },
-  {
-   "id": "3bb5155a86",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "why": "",
-   "date": 1798747676000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
     }
    ]
   },
@@ -534,24 +858,6 @@
    ]
   },
   {
-   "id": "0182f53980",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Potentially catastrophic New Year’s storm threatens southern California",
-   "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with new year celebrations postponed…",
-   "why": "",
-   "date": 1798746976000,
-   "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-     "title": "Potentially catastrophic New Year’s storm threatens southern California"
-    }
-   ]
-  },
-  {
    "id": "e9d80ca789",
    "topic": "pc",
    "ai": false,
@@ -570,29 +876,11 @@
    ]
   },
   {
-   "id": "32b7b6336c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-   "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-   "why": "",
-   "date": 1798746818000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798746787.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-     "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027"
-    }
-   ]
-  },
-  {
    "id": "d3a9620f6e",
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
    "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at…",
    "why": "",
    "date": 1798746724000,
@@ -601,43 +889,7 @@
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-     "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027"
-    }
-   ]
-  },
-  {
-   "id": "03d054c849",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-   "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-   "why": "",
-   "date": 1798746162000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36824e302d-1798734414.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-     "title": "Cuba opposition leader released after 57-hour detention, NGO says"
-    }
-   ]
-  },
-  {
-   "id": "e211b21a77",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "why": "",
-   "date": 1798745347000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+     "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography"
     }
    ]
   },
@@ -656,78 +908,6 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
      "title": "AI is coming up with math that even experts find strange"
-    }
-   ]
-  },
-  {
-   "id": "91393f87ac",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-   "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-   "why": "",
-   "date": 1798745101000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-     "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
-    }
-   ]
-  },
-  {
-   "id": "49be52e8c4",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Could the war in Sudan spread beyond its borders?",
-   "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-   "why": "",
-   "date": 1798745090000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798745081.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-     "title": "Could the war in Sudan spread beyond its borders?"
-    }
-   ]
-  },
-  {
-   "id": "5985c73ae7",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "why": "",
-   "date": 1798744891000,
-   "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
-   "sources": [
-    {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
-    }
-   ]
-  },
-  {
-   "id": "34c030b3d1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-   "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-   "why": "",
-   "date": 1798744702000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36970008119-1798739712.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-     "title": "In rare move, Trump administration continues TPS legal status for Ukraine"
     }
    ]
   },
@@ -754,7 +934,7 @@
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
    "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
    "why": "",
    "date": 1798744032000,
@@ -763,97 +943,7 @@
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
-     "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio"
-    }
-   ]
-  },
-  {
-   "id": "80a2e92fbd",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "FCC approves second US data centre project in space",
-   "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-   "why": "",
-   "date": 1798743920000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-     "title": "FCC approves second US data centre project in space"
-    }
-   ]
-  },
-  {
-   "id": "7a930ec922",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-   "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Huge crowds defied grim weather to gather around…",
-   "why": "",
-   "date": 1798743891000,
-   "image": "https://i.guim.co.uk/img/media/905c3020abab44c9725a7de1542b59fa62b33805/62_0_3667_2935/master/3667.jpg?width=700&quality=85&auto=format&fit=max&s=dde10dd66a7e47752b641f7d93704823",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-     "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework"
-    }
-   ]
-  },
-  {
-   "id": "3135d8fe8a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-   "why": "",
-   "date": 1798743567000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sources": [
-    {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-     "title": "California's Rose Parade postponed for first time ever over relentless storm"
-    }
-   ]
-  },
-  {
-   "id": "8858146415",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Emmanuel Macron pronunciará su último discurso de Año Nuevo",
-   "summary": "El presidente francés, Emmanuel Macron, pronunciará este jueves por la noche su último discurso de Año Nuevo antes de que concluya su segundo y último mandato. Según una fuente cercana al mandatario, se espera que aborde los \"grandes desafíos\" de los próximos…",
-   "why": "",
-   "date": 1798743551000,
-   "image": "https://s.france24.com/media/display/abb3933e-053f-11f2-bb0c-dda51d11c6f2/w:1024/p:16x9/ES-20261231-120607-120744-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20261231-emmanuel-macron-pronunciar%C3%A1-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo",
-     "title": "Emmanuel Macron pronunciará su último discurso de Año Nuevo"
-    }
-   ]
-  },
-  {
-   "id": "a24b688720",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques",
-   "summary": "El ministro de Relaciones Exteriores iraní, Abbas Araqchi, advirtió que sus fuerzas armadas están \"preparadas y listas para hacer frente a cualquier nueva agresión\" de Estados Unidos. Esa fue su respuesta a los reportes de medios estadounidenses sobre una…",
-   "why": "",
-   "date": 1798742531000,
-   "image": "https://s.france24.com/media/display/c8a545a2-0542-11f2-887f-59ec80bf33d0/w:1024/p:16x9/FOTO-PORTADA-IRAN-ARAQCHI-MINAB-AMENAZA.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
-     "title": "Irán dice estar \"más preparado que nunca\" ante la posibilidad de que EE. UU. reanude sus ataques"
+     "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy"
     }
    ]
   },
@@ -912,47 +1002,11 @@
    ]
   },
   {
-   "id": "3d5772e56a",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
-   "summary": "Guerras, tensiones geopolíticas y crisis financiera y de prestigio en la organización: el secretario general deja su cargo en momentos difíciles para las Naciones Unidas con su sucesión definitiva aún sin decidir.",
-   "why": "",
-   "date": 1798741620000,
-   "image": "https://static.dw.com/image/80309448_6.jpg",
-   "sources": [
-    {
-     "name": "DW",
-     "url": "https://www.dw.com/es/%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8Bguterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\""
-    }
-   ]
-  },
-  {
-   "id": "62572db98b",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on…",
-   "why": "",
-   "date": 1798741478000,
-   "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=700&quality=85&auto=format&fit=max&s=17bde7d021d2592d2d09db97dfe7dc51",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-     "title": "Cuba releases dissident arrested shortly after US attack on Havana base"
-    }
-   ]
-  },
-  {
    "id": "4050bef793",
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
    "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
    "why": "",
    "date": 1798740658000,
@@ -961,7 +1015,7 @@
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
-     "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect"
+     "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted"
     }
    ]
   },
@@ -970,7 +1024,7 @@
    "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
    "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users'…",
    "why": "",
    "date": 1798738343000,
@@ -979,7 +1033,7 @@
     {
      "name": "Tom's Hardware",
      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-     "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27"
+     "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware"
     }
    ]
   },
@@ -1542,6 +1596,42 @@
    ]
   },
   {
+   "id": "ce5036468a",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge",
+   "summary": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs.",
+   "why": "",
+   "date": 1798716600000,
+   "image": "https://cdn.mos.cms.futurecdn.net/BUQPWpBnxQgbSP3DMhmYg5-970-80.png",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+     "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge"
+    }
+   ]
+  },
+  {
+   "id": "43b11a2f41",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Cabe en el bolsillo y ejecuta IA local: este mini PC tiene 80 GB de RAM y una NPU de 190 TOPS",
+   "summary": "Conforme la IA se ha convertido en uno de los grandes motores de la industria tecnológica, muchos son los dispositivos / equipos que llegan al mercado que permiten ejecutar una IA de forma local, sin depender de servidores externos ni plataformas en la nube.…",
+   "why": "",
+   "date": 1798715005000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/tiny-pocket-pc.jpg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/equipos/tiiny-ai-pocket-lab-mini-pc-local/",
+     "title": "Cabe en el bolsillo y ejecuta IA local: este mini PC tiene 80 GB de RAM y una NPU de 190 TOPS"
+    }
+   ]
+  },
+  {
    "id": "7eab6ab623",
    "topic": "ia",
    "ai": false,
@@ -1556,96 +1646,6 @@
      "name": "Xataka",
      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
      "title": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\""
-    }
-   ]
-  },
-  {
-   "id": "d790ec403d",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "why": "",
-   "date": 1798644420000,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-     "title": "How to get the AI pop-ups in your Google Docs to go away"
-    }
-   ]
-  },
-  {
-   "id": "5d4c3ad257",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
-   "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día del cierre, y la dio a conocer el…",
-   "why": "",
-   "date": 1798643628000,
-   "image": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-     "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona"
-    }
-   ]
-  },
-  {
-   "id": "cbb9f8e25f",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
-   "why": "",
-   "date": 1798640927000,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "title": "Google’s Gemini AI code breach is being investigated by the FBI"
-    }
-   ]
-  },
-  {
-   "id": "cefe7bf109",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-   "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming…",
-   "why": "",
-   "date": 1798639200000,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-     "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink"
-    }
-   ]
-  },
-  {
-   "id": "14b2d58091",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
-   "why": "",
-   "date": 1798635600000,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging"
     }
    ]
   },
