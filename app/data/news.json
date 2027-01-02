@@ -1,5 +1,5 @@
 {
- "updated": 1798855126726,
+ "updated": 1798880805454,
  "aiStatus": "off",
  "failed": [],
  "briefing": {
@@ -30,74 +30,92 @@
  },
  "stories": [
   {
-   "id": "6767a74f95",
-   "topic": "mundo",
+   "id": "f91bad8e56",
+   "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "¿Los nuevos ataques contra Irán podrían ampliar el conflicto e involucrar a otros países?",
-   "summary": "La nueva ofensiva de Estados Unidos e Israel contra Irán podría marcar el inicio de una escalada militar por etapas en Medio Oriente. Una posible respuesta iraní contra bases estadounidenses en Irak y Jordania amenaza con ampliar el conflicto y afectar los…",
+   "title": "Un portátil gaming de Mechrevo podría estrenar el Ryzen 7 9800HX3D, el X3D que AMD aún no ha anunciado",
+   "summary": "Mechrevo calienta motores antes del CES. La marca china ha publicado un cartel, fechado el 31 de diciembre, en el que anuncia para este mes un portátil para jugar con «la última tecnología X3D» de AMD. No dice qué procesador lleva, y ahí está lo interesante:…",
    "why": "",
-   "date": 1798854476000,
-   "image": "https://s.france24.com/media/display/acaecad8-064d-11f2-80cd-595a5dbdf734/w:1024/p:16x9/ES-20270101-194251-194459-CS.jpg",
+   "date": 1798880489000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2027/01/ryzen-7-9800x3d-sobremesa-zocalo.webp",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270102-los-nuevos-ataques-contra-ir%C3%A1n-podr%C3%ADan-ampliar-el-conflicto-e-involucrar-a-otros-pa%C3%ADses",
-     "title": "¿Los nuevos ataques contra Irán podrían ampliar el conflicto e involucrar a otros países?"
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2027/01/02/mechrevo-portatil-ryzen-7-9800hx3d/",
+     "title": "Un portátil gaming de Mechrevo podría estrenar el Ryzen 7 9800HX3D, el X3D que AMD aún no ha anunciado"
     }
    ]
   },
   {
-   "id": "710fbaf8fb",
+   "id": "22860d0d32",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
    "why": "",
-   "date": 1798854464000,
-   "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
+   "date": 1798880180000,
+   "image": "https://image.cnbcfm.com/api/v1/image/107078067-1655725789748-gettyimages-1241064424-TPRUDENCIO_220601_AVION_DELT_LLOB-28.jpeg?v=1744113888&w=1920&h=1080",
    "sources": [
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-     "title": "Trump says the U.S. has launched airstrikes against Iran"
+     "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
     }
    ]
   },
   {
-   "id": "46e5d44458",
-   "topic": "mundo",
+   "id": "8a7bb67656",
+   "topic": "pc",
    "ai": false,
    "importance": 2,
-   "title": "Ignacio Montes de Oca: \"Irán está desesperado, no tiene más alternativas que escalar el conflicto\"",
-   "summary": "La nueva ofensiva de EE. UU. e Israel contra Irán reaviva las tensiones en Medio Oriente. Aunque los ataques habrían alcanzado instalaciones militares, no hay confirmación de daños en las instalaciones nucleares subterráneas iraníes. La escalada coincide con…",
+   "title": "PAYDAY 3, gratis en Epic Games Store: atracos cooperativos para cuatro hasta el 7 de enero",
+   "summary": "PAYDAY 3 gratis: ese es el botín con el que Epic Games Store cerró 2026, y esta vez no hace falta máscara para llevárselo. El juego de atracos de Starbreeze cuesta normalmente 28,49 euros y no tendrás que correr como con los regalos de Navidad, que duraban un…",
    "why": "",
-   "date": 1798854388000,
-   "image": "https://s.france24.com/media/display/8a1ed7ee-064b-11f2-950e-59ec80bf33d0/w:1024/p:16x9/ES-20270101-192144-192845-CS.jpg",
+   "date": 1798880061000,
+   "image": "https://www.profesionalreview.com/wp-content/uploads/2027/01/payday-3-banda-drones-tren.webp",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270102-ignacio-montes-de-oca-ir%C3%A1n-est%C3%A1-desesperado-no-tiene-m%C3%A1s-alternativas-que-escalar-el-conflicto",
-     "title": "Ignacio Montes de Oca: \"Irán está desesperado, no tiene más alternativas que escalar el conflicto\""
+     "name": "Profesional Review",
+     "url": "https://www.profesionalreview.com/2027/01/02/payday-3-gratis-epic/",
+     "title": "PAYDAY 3, gratis en Epic Games Store: atracos cooperativos para cuatro hasta el 7 de enero"
     }
    ]
   },
   {
-   "id": "02beebd867",
+   "id": "347f213894",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente",
-   "summary": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar a largo plazo las capacidades nucleares y militares iraníes y…",
+   "title": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+   "summary": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio.",
    "why": "",
-   "date": 1798854295000,
-   "image": "https://s.france24.com/media/display/5917caf6-064c-11f2-a163-595a5dbdf734/w:1024/p:16x9/ES-20270101-193034-193601-CS.jpg",
+   "date": 1798879953000,
+   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/51b8/live/372f6ac0-0688-11f2-a8b9-5b0bac4d155f.jpg",
    "sources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente",
-     "title": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente"
+     "name": "BBC Mundo",
+     "url": "https://www.bbc.com/mundo/articles/cqkggx83wzljo",
+     "title": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba"
+    }
+   ]
+  },
+  {
+   "id": "90cde2f3cf",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "why": "",
+   "date": 1798879558000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
+     "title": "Smokejumping and other unusual career paths to new US Congress"
     }
    ]
   },
@@ -106,322 +124,322 @@
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has…",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+   "summary": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US…",
    "why": "",
-   "date": 1798854008000,
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
+   "date": 1798879554000,
+   "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=700&quality=85&auto=format&fit=max&s=c5ed23fa1edf1b18a8d3e44639dd3a03",
    "sources": [
     {
      "name": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-     "title": "Middle East crisis live: Trump says US conducted major strikes on Iran"
+     "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live"
     }
    ]
   },
   {
-   "id": "28e9294cff",
+   "id": "c4143cef37",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
    "why": "",
-   "date": 1798853416000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853302.jpg?resize=770%2C513&quality=80",
+   "date": 1798879368000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader"
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+     "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes"
     }
    ]
   },
   {
-   "id": "b26c846dca",
+   "id": "76000b0591",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
    "why": "",
-   "date": 1798853348000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853283.jpg?resize=770%2C513&quality=80",
+   "date": 1798879022000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/clean-wide-1798878997.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-     "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+     "title": "Iranians take to streets in show of defiance following US-Israel strikes"
     }
    ]
   },
   {
-   "id": "90316dc38c",
+   "id": "4fd4895569",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Muere Louie Pérez, cofundador de Los Lobos, que popularizó \"La Bamba\"",
-   "summary": "El músico, fallecido a los 73 años, era uno de los principales compositores de la banda, en la que cantaba, tocaba la batería y la guitarra.",
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
    "why": "",
-   "date": 1798852980000,
-   "image": "https://static.dw.com/image/80334271_6.jpg",
+   "date": 1798878760000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798878718.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war"
+    }
+   ]
+  },
+  {
+   "id": "9af2dec19f",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La guerra regresa a Ucrania tras la frágil tregua de Año Nuevo",
+   "summary": "Rusia y Ucrania reanudan los ataques tras una tregua de Año Nuevo marcada por miles de denuncias de incumplimiento. Ambos bandos se preparan para otra pausa por la Navidad ortodoxa.",
+   "why": "",
+   "date": 1798878600000,
+   "image": "https://static.dw.com/image/80333544_6.jpg",
    "sources": [
     {
      "name": "DW",
-     "url": "https://www.dw.com/es/muere-louie-p%C3%A9rez-cofundador-de-los-lobos-que-populariz%C3%B3-la-bamba/a-80334272?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Muere Louie Pérez, cofundador de Los Lobos, que popularizó \"La Bamba\""
+     "url": "https://www.dw.com/es/la-guerra-regresa-a-ucrania-tras-la-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo/a-80334706?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "La guerra regresa a Ucrania tras la frágil tregua de Año Nuevo"
     }
    ]
   },
   {
-   "id": "d5149438be",
-   "topic": "mundo",
+   "id": "2e47c36469",
+   "topic": "ia",
    "ai": false,
    "importance": 2,
-   "title": "California hit by flash floods on New Year’s Day",
-   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+   "summary": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de los que más se jacta de proteger la seguridad: Anthropic. Sift…",
    "why": "",
-   "date": 1798852029000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798851984.jpg?resize=770%2C513&quality=80",
+   "date": 1798878360000,
+   "image": "https://i.blogs.es/23d123/candado-claude-sobre-teclado-portatil-1-/1024_2000.jpeg",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-     "title": "California hit by flash floods on New Year’s Day"
+     "name": "Xataka",
+     "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+     "title": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude"
     }
    ]
   },
   {
-   "id": "056aea1532",
+   "id": "a2c324bd1b",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Uganda’s Mount Elgon families fight to keep their land",
-   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "why": "",
-   "date": 1798851324000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/PHOTO-1-1797665960.jpeg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-     "title": "Uganda’s Mount Elgon families fight to keep their land"
-    }
-   ]
-  },
-  {
-   "id": "5bb84ed341",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on…",
-   "why": "",
-   "date": 1798850905000,
-   "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=a328ac6653dac803e6b6e5b8f0940e8d",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
-    }
-   ]
-  },
-  {
-   "id": "8a809603f6",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
-   "summary": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete aumentar el escrutinio sobre sus decisiones. A través de Truth…",
-   "why": "",
-   "date": 1798850681000,
-   "image": "https://s.france24.com/media/display/1b30d17c-0644-11f2-87fe-dda51d11c6f2/w:1024/p:16x9/ES-20270101-191127-191422-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
-     "title": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?"
-    }
-   ]
-  },
-  {
-   "id": "25afc741f1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "EE. UU. e Israel atacan Irán: ¿hasta dónde llegará la ofensiva?",
-   "summary": "Estados Unidos e Israel lanzaron nuevos ataques contra varios puntos de Irán, incluidos Teherán y Mashhad, en una operación que, según los reportes, habría tenido como objetivo al líder supremo Mojtaba Jamenei. De acuerdo con el diario israelí Haaretz, la…",
-   "why": "",
-   "date": 1798850493000,
-   "image": "https://s.france24.com/media/display/84d6c1b0-0642-11f2-85eb-595a5dbdf734/w:1024/p:16x9/ES-20270101-190322-190457-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-atacan-ir%C3%A1n-hasta-d%C3%B3nde-llegar%C3%A1-la-ofensiva",
-     "title": "EE. UU. e Israel atacan Irán: ¿hasta dónde llegará la ofensiva?"
-    }
-   ]
-  },
-  {
-   "id": "d7f364073d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as…",
-   "why": "",
-   "date": 1798849816000,
-   "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=700&quality=85&auto=format&fit=max&s=4a024c2495eafc6bcd9de036ae16fbfa",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-     "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’"
-    }
-   ]
-  },
-  {
-   "id": "258c9fcee1",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Explosions reported in Tel Aviv and Jerusalem",
-   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-   "why": "",
-   "date": 1798849483000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798849472.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-     "title": "Explosions reported in Tel Aviv and Jerusalem"
-    }
-   ]
-  },
-  {
-   "id": "945256e179",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used…",
-   "why": "",
-   "date": 1798849074000,
-   "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5659d4cbc2908b0474c8eaf30dd504b2",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-     "title": "JetBlue plane slides partially off Florida runway after nose gear failure"
-    }
-   ]
-  },
-  {
-   "id": "b66063ef19",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-   "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
-   "why": "",
-   "date": 1798848000000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001467187565-1798842374.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-     "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran"
-    }
-   ]
-  },
-  {
-   "id": "b95da83744",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Más allá de la crisis: las buenas noticias que dejó el 2026",
-   "summary": "En un año marcado por conflictos armados, tensiones comerciales, crisis sanitarias y fenómenos climáticos extremos, también hubo motivos para el optimismo. Desde elecciones con mayor participación ciudadana y avances en la defensa de la democracia hasta hitos…",
-   "why": "",
-   "date": 1798847707000,
-   "image": "https://s.france24.com/media/display/6c0a9600-063a-11f2-9333-59ec80bf33d0/w:1024/p:16x9/WEB-PORTADA-DIC-BUENAS-NOTICIAS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20270101-no-todo-fueron-crisis-las-buenas-noticias-que-marcaron-el-2026",
-     "title": "Más allá de la crisis: las buenas noticias que dejó el 2026"
-    }
-   ]
-  },
-  {
-   "id": "17a65475ef",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "why": "",
-   "date": 1798846966000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "date": 1798878197000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
    "sources": [
     {
      "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+     "title": "What we know about US and Israel's latest strikes on Iran"
     }
    ]
   },
   {
-   "id": "48ac70c1c1",
+   "id": "710fbaf8fb",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Trump says US and Israel have resumed strikes on Iran",
-   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "why": "",
-   "date": 1798846960000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?resize=770%2C513&quality=80",
+   "date": 1798877815000,
+   "image": "https://image.cnbcfm.com/api/v1/image/108343444-1785534847210-260729-N-QP244-1122.jpeg?v=1785535017&w=1920&h=1080",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-     "title": "Trump says US and Israel have resumed strikes on Iran"
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
     }
    ]
   },
   {
-   "id": "f2224ab3d1",
+   "id": "3593836693",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+   "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
    "why": "",
-   "date": 1798846645000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=770%2C513&quality=80",
+   "date": 1798877586000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798877544.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends"
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+     "title": "US-Israeli strikes hit cities across Iran as casualties mount"
     }
    ]
   },
   {
-   "id": "da899d9f3a",
+   "id": "19c6654b1d",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+   "title": "January transfer window 2027: Targets, clubs, dates and more",
+   "summary": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
    "why": "",
-   "date": 1798846377000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=770%2C513&quality=80",
+   "date": 1798877413000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2306704448-1798795188.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary"
+     "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+     "title": "January transfer window 2027: Targets, clubs, dates and more"
+    }
+   ]
+  },
+  {
+   "id": "f07413eac5",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+   "summary": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+   "why": "",
+   "date": 1798877345000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33efa0-1798565792.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+     "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?"
+    }
+   ]
+  },
+  {
+   "id": "853e7c09db",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+   "summary": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+   "why": "",
+   "date": 1798877000000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2312453503-1798874154_900074-1798874784.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+     "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach"
+    }
+   ]
+  },
+  {
+   "id": "eabfe62800",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+   "why": "",
+   "date": 1798876871000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38693c-1798859068.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?"
+    }
+   ]
+  },
+  {
+   "id": "da6b881729",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax…",
+   "why": "",
+   "date": 1798876845000,
+   "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=700&quality=85&auto=format&fit=max&s=cae42a24afaa4e331723cc943759223a",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+     "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says"
+    }
+   ]
+  },
+  {
+   "id": "ce01671332",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+   "why": "",
+   "date": 1798876655000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798876637.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+     "title": "Children among the dead as US-Israeli strikes hit Iranian homes"
+    }
+   ]
+  },
+  {
+   "id": "8da9344886",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Recuerdas cuando al comprar una revista te regalaban un CD lleno de demos para PC?",
+   "summary": "Hace un par de décadas, internet no era algo habitual en todos los hogares, y menos aún si hablamos de juegos, ya que todos se vendían en formato físico y no tenían multijugador, por lo que las revistas te regabalan CDs con demos de juegos para que los…",
+   "why": "",
+   "date": 1798876531000,
+   "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/cd-revista.jpeg",
+   "sources": [
+    {
+     "name": "HardZone",
+     "url": "https://hardzone.es/noticias/juegos/revista-regalo-cd-demos/",
+     "title": "¿Recuerdas cuando al comprar una revista te regalaban un CD lleno de demos para PC?"
+    }
+   ]
+  },
+  {
+   "id": "f96cba1b85",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+   "why": "",
+   "date": 1798875624000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af5af1ca5-1794486044.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+     "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian"
+    }
+   ]
+  },
+  {
+   "id": "37d5735d75",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+   "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+   "why": "",
+   "date": 1798874027000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__2311921594__v1__HighRes__SanAntonioSpursVWashingtonWizards-1798872530.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+     "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history"
     }
    ]
   },
@@ -430,268 +448,448 @@
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+   "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
    "summary": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
    "why": "",
-   "date": 1798846274000,
-   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg",
+   "date": 1798873637000,
+   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/af68/live/02b2cb90-067c-11f2-8230-fbd81835ad29.jpg",
    "sources": [
     {
      "name": "BBC Mundo",
      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo",
-     "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades"
+     "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado"
     }
    ]
   },
   {
-   "id": "0e73b41771",
+   "id": "4a78d1d770",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
-   "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
    "why": "",
-   "date": 1798845296000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=770%2C513&quality=80",
+   "date": 1798873226000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/AFP__20260308__A2FW8NQ__v2__HighRes__TopshotFilesIranUsIsraelWarSupremeLeader-1773036516.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-     "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles"
+     "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+     "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?"
     }
    ]
   },
   {
-   "id": "5154e89668",
+   "id": "ccc7d987da",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión",
-   "summary": "Colombia comenzó el 2027 marcada por dos episodios de violencia. Un bombardeo ordenado por el presidente Abelardo de la Espriella contra las Autodefensas Conquistadoras de la Sierra Nevada, en La Guajira, dejó más de 20 muertos. Horas después, un atentado con…",
+   "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "summary": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
    "why": "",
-   "date": 1798844936000,
-   "image": "https://s.france24.com/media/display/b2cc7a8a-0636-11f2-93d0-595a5dbdf734/w:1024/p:16x9/ES-20270101-170136-170333-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270101-colombia-inicia-2027-entre-bombardeos-y-atentados-la-seguridad-bajo-presi%C3%B3n",
-     "title": "Colombia inicia 2027 entre bombardeos y atentados: la seguridad, bajo presión"
-    }
-   ]
-  },
-  {
-   "id": "fb910c3403",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "En directo: Irán inicia lanzamiento de misiles contra Israel, que activa su cúpula de hierro",
-   "summary": "La capital Teherán registró detonaciones de naturaleza desconocida, de acuerdo con informes de la televisión estatal. En Mashad, la segunda ciudad más poblada del país, un edificio fue bombardeado en un aparente intento de asesinato contra el líder supremo de…",
-   "why": "",
-   "date": 1798844807000,
-   "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
-     "title": "En directo: Irán inicia lanzamiento de misiles contra Israel, que activa su cúpula de hierro"
-    }
-   ]
-  },
-  {
-   "id": "1901c2b0aa",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "UK migrant crossings fall to lowest level in six years in 2026",
-   "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-   "why": "",
-   "date": 1798843962000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b381d3c42bd5-1798839612.jpg?resize=770%2C513&quality=80",
+   "date": 1798873206000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2025-05-12T020750Z_1072737563_RC21GEA6176J_RTRMADP_3_CHINA-CUBA-1798873147.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-     "title": "UK migrant crossings fall to lowest level in six years in 2026"
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+     "title": "Condemn loudly, act never: Why the US gets away with striking Cuba"
     }
    ]
   },
   {
-   "id": "79730323f9",
+   "id": "cbe005a54c",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal…",
+   "title": "Trump wants all of Latin America to do as he says",
+   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
    "why": "",
-   "date": 1798843732000,
-   "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=5746e4cf6ee089894a1a7879c759b6fc",
+   "date": 1798872913000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35f5e819d1-1798698472.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+     "title": "Trump wants all of Latin America to do as he says"
+    }
+   ]
+  },
+  {
+   "id": "aea5ee5f86",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "why": "",
+   "date": 1798872792000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+     "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+    }
+   ]
+  },
+  {
+   "id": "9da7163d5b",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "summary": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham…",
+   "why": "",
+   "date": 1798872527000,
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
    "sources": [
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran"
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call"
     }
    ]
   },
   {
-   "id": "2474bf9085",
+   "id": "b5e4c18ea7",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
-   "summary": "El mandatario Donald Trump amenazó con \"aniquilar\" la economía de Irán, que ya anunció una respuesta \"contundente y decisiva\" a los ataques.",
+   "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "summary": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an…",
    "why": "",
-   "date": 1798842900000,
-   "image": "https://static.dw.com/image/80333370_6.jpg",
+   "date": 1798872140000,
+   "image": "https://i.guim.co.uk/img/media/18833b8f4ba46234f54c504d15aa9f75a52b1017/1271_0_6721_5377/master/6721.jpg?width=700&quality=85&auto=format&fit=max&s=46eee377918fc4c422791817c20a7b89",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+     "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable"
+    }
+   ]
+  },
+  {
+   "id": "82b0c3eec9",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+   "summary": "En cuanto a la calidad de los lanzamientos, el último año ha sido uno de los más destacados de la historia del videojuego español. No solo ha salido Denshattack!, mi GOTY personal y uno de los cinco mejores indies del año según los Game Awards, sino que…",
+   "why": "",
+   "date": 1798871451000,
+   "image": "https://i.blogs.es/99c3de/crisol/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+     "title": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué"
+    }
+   ]
+  },
+  {
+   "id": "8552b18a70",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "La guerra vuelve a estallar en Irán tras nuevos ataques de EE. UU. e Israel",
+   "summary": "Estados Unidos e Israel lanzaron una nueva ola de bombardeos contra la República Islámica, que a su vez respondió con ataques aéreos contra cinco países de la región. El negociador nuclear iraní, Saeed Jalili, y el subsecretario iraní del Consejo Supremo de…",
+   "why": "",
+   "date": 1798870325000,
+   "image": "https://s.france24.com/media/display/389df36a-0672-11f2-8287-595a5dbdf734/w:1024/p:16x9/AP27002147591840.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/medio-oriente/20270102-la-guerra-vuelve-a-estallar-en-ir%C3%A1n-tras-nuevos-ataques-de-ee-uu-e-israel",
+     "title": "La guerra vuelve a estallar en Irán tras nuevos ataques de EE. UU. e Israel"
+    }
+   ]
+  },
+  {
+   "id": "c9c2198a88",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+   "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New…",
+   "why": "",
+   "date": 1798869751000,
+   "image": "https://i.guim.co.uk/img/media/80df94aefffb5950103aaebd71bda858421235f6/331_0_3494_2795/master/3494.jpg?width=700&quality=85&auto=format&fit=max&s=bc5e31be23e0506e1a46be345766608a",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+     "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal"
+    }
+   ]
+  },
+  {
+   "id": "8c59a08e28",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "why": "",
+   "date": 1798869682000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+   "sources": [
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+     "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+    }
+   ]
+  },
+  {
+   "id": "c33b9f8484",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+   "why": "",
+   "date": 1798869679000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3880ddb7ec-1798865117.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+     "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran"
+    }
+   ]
+  },
+  {
+   "id": "c33e595267",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+   "why": "",
+   "date": 1798869573000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2025-06-17T232344Z_1162475666_MT1USATODAY26477494_RTRMADP_3_SOCCER-FIFA-CLUB-WORLD-CUP-2025-GROUP-STAGE-MAMELODI-SUNDOWNS-FC-AT-ULSAN-HD-1798868316_2d80e9-1798868484.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+     "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury"
+    }
+   ]
+  },
+  {
+   "id": "c41eb783e8",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Why did Trump attack Iran now?",
+   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+   "why": "",
+   "date": 1798868856000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798868848.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "title": "Why did Trump attack Iran now?"
+    }
+   ]
+  },
+  {
+   "id": "05cdfc4381",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+   "why": "",
+   "date": 1798868263000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2308056570-1798866688_2f35db-1798866930.jpg?resize=770%2C513&quality=80",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+     "title": "Lamine Yamal available for Barcelona derby after month out with injury"
+    }
+   ]
+  },
+  {
+   "id": "68dbe39650",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder el control del Congreso",
+   "summary": "El presidente estadounidense desafía a los nuevos legisladores, de mayoría demócrata, al lanzar ataques contra Cuba y Teherán",
+   "why": "",
+   "date": 1798866585000,
+   "image": "https://imagenes.elpais.com/resizer/v2/FLS76BN2H5LWDOPQLMEEXOJOFU.jpg?auth=5926b1a86cc19a253566e4ff4c9fa4bdf01295601023b71c5c1530f3f0f59674&width=828",
+   "sources": [
+    {
+     "name": "El País",
+     "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+     "title": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder el control del Congreso"
+    }
+   ]
+  },
+  {
+   "id": "43aa6e383f",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo",
+   "summary": "Llegabas a casa con el juego que acababas de alquilar o te había prestado un amigo, te ponías a jugar y, cuando tocaba crear partida, descubrías que ya no te quedaba espacio para guardar. Sacar el disco y volver a encender la consola no era algo que…",
+   "why": "",
+   "date": 1798866406000,
+   "image": "https://i.blogs.es/44fddb/cuando-la-memory-card-de-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar.-y-de-paso-visitar-un-pequeno-museo-que-se-ha-perdido-en-el-tiempo/1024_2000.jpeg",
+   "sources": [
+    {
+     "name": "3DJuegos",
+     "url": "https://www.3djuegos.com/playstation/noticias/cuando-memory-card-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar-paso-visitar-pequeno-museo-que-se-ha-perdido-tiempo",
+     "title": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo"
+    }
+   ]
+  },
+  {
+   "id": "97e0aea22a",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "Irán promete \"respuesta devastadora\" a los ataques de EE. UU. e Israel",
+   "summary": "Minuto a minuto, toda la información sobre el bombardeo a gran escala de Estados Unidos e Israel contra Irán.",
+   "why": "",
+   "date": 1798866300000,
+   "image": "https://static.dw.com/image/80334423_6.jpg",
    "sources": [
     {
      "name": "DW",
-     "url": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-ir%C3%A1n/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
-     "title": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán"
+     "url": "https://www.dw.com/es/ir%C3%A1n-promete-respuesta-devastadora-a-los-ataques-de-ee-uu-e-israel/live-80334339?maca=spa-rss-sp-all-1122-xml-mrss",
+     "title": "Irán promete \"respuesta devastadora\" a los ataques de EE. UU. e Israel"
     }
    ]
   },
   {
-   "id": "debe8cc48d",
+   "id": "d9612677ed",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Did Iran supply Cuba with drones? What we know about US claims",
-   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "title": "Un monstruo de casi 10 toneladas: ¿cuáles son las capacidades de la bomba MOAB usada por EE. UU. en Irán?",
+   "summary": "El mayor artefacto explosivo en el arsenal convencional estadounidense se usó por primera vez en casi una década, en contra de un complejo de la Guardia Revolucionaria de Irán. La \"madre de todas las bombas\", como se conoce a esta arma, fue lanzada desde un…",
    "why": "",
-   "date": 1798842770000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3803e8-1798833128.jpg?resize=770%2C513&quality=80",
+   "date": 1798865261000,
+   "image": "https://s.france24.com/media/display/82d36d44-0667-11f2-9983-59ec80bf33d0/w:1024/p:16x9/2027-01-02T032029Z-950219806-RC2YJPAU66EG-RTRMADP-3-IRAN-CRISIS.jpg",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-     "title": "Did Iran supply Cuba with drones? What we know about US claims"
+     "name": "France 24",
+     "url": "https://www.france24.com/es/medio-oriente/20270102-un-monstruo-de-casi-10-toneladas-cu%C3%A1les-son-las-capacidades-de-la-bomba-moab-usada-por-ee-uu-en-ir%C3%A1n",
+     "title": "Un monstruo de casi 10 toneladas: ¿cuáles son las capacidades de la bomba MOAB usada por EE. UU. en Irán?"
     }
    ]
   },
   {
-   "id": "f712e67b9f",
+   "id": "65941fa2bb",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "title": "¿Busca Trump la caída del régimen iraní o desviar la atención de sus problemas internos?",
+   "summary": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre las verdaderas intenciones de Donald Trump. En medio de las tensiones políticas en Washington y la posibilidad de un mayor control demócrata en el Congreso, el mandatario podría estar…",
    "why": "",
-   "date": 1798842053000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "date": 1798865084000,
+   "image": "https://s.france24.com/media/display/fb956896-0666-11f2-9e5f-59ec80bf33d0/w:1024/p:16x9/ES-20270101-230435-231042-CS.jpg",
    "sources": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20270102-busca-trump-la-ca%C3%ADda-del-r%C3%A9gimen-iran%C3%AD-o-desviar-la-atenci%C3%B3n-de-sus-problemas-internos",
+     "title": "¿Busca Trump la caída del régimen iraní o desviar la atención de sus problemas internos?"
     }
    ]
   },
   {
-   "id": "31e2010e55",
+   "id": "c39129f173",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
-   "summary": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
+   "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and…",
    "why": "",
-   "date": 1798841967000,
-   "image": "https://ichef.bbci.co.uk/ace/ws/800/cpsprodpb/5158/live/8c8bdd80-0630-11f2-8aea-8981566a1aef.jpg",
-   "sources": [
-    {
-     "name": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo",
-     "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos"
-    }
-   ]
-  },
-  {
-   "id": "95fee147e0",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
-   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email, free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in…",
-   "why": "",
-   "date": 1798840740000,
-   "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=700&quality=85&auto=format&fit=max&s=d8bbfdc8db06afabc96a1b7923f697ab",
+   "date": 1798864973000,
+   "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=700&quality=85&auto=format&fit=max&s=207c600066cb02fb3ccbe5a4872134ce",
    "sources": [
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
-     "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA"
+     "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+     "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia"
     }
    ]
   },
   {
-   "id": "48f6f14642",
+   "id": "802fda94a8",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-   "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the…",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
    "why": "",
-   "date": 1798840457000,
-   "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=700&quality=85&auto=format&fit=max&s=92028fbd41833d14f2c0c887c85553dc",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-     "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor"
-    }
-   ]
-  },
-  {
-   "id": "812e4b1703",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Several injured after truck explodes in New York",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-   "why": "",
-   "date": 1798840192000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798840176.jpg?resize=770%2C513&quality=80",
+   "date": 1798864553000,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b3861dcb92c0-1798857180.jpg?resize=770%2C513&quality=80",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "title": "Several injured after truck explodes in New York"
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+     "title": "US and Israel attack Iran again: What we know so far"
     }
    ]
   },
   {
-   "id": "616f10f199",
+   "id": "c65ace0dcf",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "title": "¿Cómo podrían afectar los cambios en el Congreso de EE. UU. la estrategia de Trump en Irán?",
+   "summary": "La ofensiva de Estados Unidos contra Irán abre interrogantes sobre los objetivos de Donald Trump y las consecuencias de su estrategia militar. Mientras algunos reportes apuntan a un intento de atacar a la cúpula del régimen iraní, el mandatario también…",
    "why": "",
-   "date": 1798840127000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+   "date": 1798864547000,
+   "image": "https://s.france24.com/media/display/931586ee-0665-11f2-b765-b345180e84f4/w:1024/p:16x9/ES-20270101-220428-220855-CS.jpg",
    "sources": [
     {
-     "name": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
+     "name": "France 24",
+     "url": "https://www.france24.com/es/video/20270102-qu%C3%A9-busca-trump-con-los-ataques-a-ir%C3%A1n-y-c%C3%B3mo-podr%C3%ADa-afectar-su-estrategia-el-congreso-de-ee-uu",
+     "title": "¿Cómo podrían afectar los cambios en el Congreso de EE. UU. la estrategia de Trump en Irán?"
     }
    ]
   },
   {
-   "id": "30998ff896",
+   "id": "e4e0c642f4",
    "topic": "mundo",
    "ai": false,
    "importance": 2,
-   "title": "New year storm hits California",
-   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+   "title": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán",
+   "summary": "Las alertas han saltado en la isla que Pekín considera parte de su territorio después de que el presidente de Estados Unidos llamara a Taiwán “China”",
    "why": "",
-   "date": 1798839966000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798839955.jpg?resize=770%2C513&quality=80",
+   "date": 1798864201000,
+   "image": "https://imagenes.elpais.com/resizer/v2/S6FOR46BAVLCLOB5D23UDLCMLE.jpg?auth=4126dbf636128cebaa8dca5c53546c1960c957f985027b2d7593cbe3388fe42d&width=828",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "title": "New year storm hits California"
+     "name": "El País",
+     "url": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html",
+     "title": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán"
+    }
+   ]
+  },
+  {
+   "id": "78e629a524",
+   "topic": "mundo",
+   "ai": false,
+   "importance": 2,
+   "title": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?",
+   "summary": "Mientras los órganos de inteligencia estadounidenses aseguran que China sostiene el sistema de fabricación de drones de Cuba, los servicios de inteligencia israelíes afirman que Irán es el proveedor de los vehículos no tripulados a la isla, a los que…",
+   "why": "",
+   "date": 1798863762000,
+   "image": "https://s.france24.com/media/display/7ae442d6-0304-11f2-b5d3-b345180e84f4/w:1024/p:16x9/2026-12-28T155437Z-2091283468-RC23HPAP1QWU-RTRMADP-3-USA-TRUMP.jpg",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270102-qui%C3%A9n-respalda-el-programa-de-drones-de-cuba-por-el-que-ee-uu-atac%C3%B3-a-la-isla",
+     "title": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?"
     }
    ]
   },
@@ -714,42 +912,6 @@
    ]
   },
   {
-   "id": "66c8fc3232",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Termina la tregua entre Rusia y Ucrania, con acusaciones cruzadas de violaciones y seis víctimas civiles",
-   "summary": "Aunque no se registraron ataques a gran escala durante las 48 horas de cese al fuego de fin de año, Ucrania y Rusia se acusaron mutuamente de miles de infracciones a la tregua, sobre todo por uso de drones y disparos de artillería. Kiev señaló a Moscú de más…",
-   "why": "",
-   "date": 1798839399000,
-   "image": "https://s.france24.com/media/display/13c9b21a-05b7-11f2-9124-595a5dbdf734/w:1024/p:16x9/AFP-20261231-E3R66ZQ-v1-HighRes-UkraineRussiaConflictWarCeasefire.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/europa/20270101-termina-la-tregua-entre-rusia-y-ucrania-con-acusaciones-cruzadas-de-violaciones-y-seis-v%C3%ADctimas-civiles",
-     "title": "Termina la tregua entre Rusia y Ucrania, con acusaciones cruzadas de violaciones y seis víctimas civiles"
-    }
-   ]
-  },
-  {
-   "id": "d8783deaea",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death…",
-   "why": "",
-   "date": 1798839165000,
-   "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=700&quality=85&auto=format&fit=max&s=c939628d24fddef9d40413aca8d17070",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-     "title": "California supreme court blocks Newsom’s mass commutations for death row inmates"
-    }
-   ]
-  },
-  {
    "id": "fd6bc2b4fc",
    "topic": "pc",
    "ai": false,
@@ -768,42 +930,6 @@
    ]
   },
   {
-   "id": "f8233e434c",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "French police investigate new year explosion that injured dozens",
-   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-   "why": "",
-   "date": 1798838874000,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798838867.jpg?resize=770%2C513&quality=80",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-     "title": "French police investigate new year explosion that injured dozens"
-    }
-   ]
-  },
-  {
-   "id": "88b3a8ee77",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-   "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village…",
-   "why": "",
-   "date": 1798838429000,
-   "image": "https://i.guim.co.uk/img/media/ab4a72447805ba128eaaaeb2d7c78d5fe4aae467/257_0_7678_6144/master/7678.jpg?width=700&quality=85&auto=format&fit=max&s=c1fd58ef84de70c29004a2a7671d109c",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-     "title": "Manhattan explosion linked to makeshift stove on truck injures eight"
-    }
-   ]
-  },
-  {
    "id": "23cdf09f84",
    "topic": "pc",
    "ai": false,
@@ -818,24 +944,6 @@
      "name": "Profesional Review",
      "url": "https://www.profesionalreview.com/2027/01/01/rdna-5-192-cu-driver-amd/",
      "title": "El driver de AMD deja hueco para una RDNA 5 el triple de grande que la RX 9070 XT, pero tiene truco"
-    }
-   ]
-  },
-  {
-   "id": "34cd4fe34d",
-   "topic": "mundo",
-   "ai": false,
-   "importance": 2,
-   "title": "Reino Unido prohíbe la venta de tabaco a los nacidos desde 2009: jóvenes, divididos ante la medida",
-   "summary": "El Reino Unido pone en marcha una legislación pionera que prohíbe la venta de tabaco a las personas nacidas a partir del 1 de enero de 2009. La medida busca crear una generación libre de tabaco y reducir las enfermedades relacionadas con su consumo. Sin…",
-   "why": "",
-   "date": 1798837824000,
-   "image": "https://s.france24.com/media/display/1644020a-0622-11f2-b350-595a5dbdf734/w:1024/p:16x9/ES-20270101-140944-141119-CS.jpg",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/es/video/20270101-reino-unido-proh%C3%ADbe-la-venta-de-tabaco-a-los-nacidos-desde-2009-j%C3%B3venes-divididos-ante-la-medida",
-     "title": "Reino Unido prohíbe la venta de tabaco a los nacidos desde 2009: jóvenes, divididos ante la medida"
     }
    ]
   },
@@ -1344,24 +1452,6 @@
    ]
   },
   {
-   "id": "9a2d50aebc",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-   "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
-   "why": "",
-   "date": 1798812000000,
-   "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-970-80.jpg",
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-     "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large"
-    }
-   ]
-  },
-  {
    "id": "e4a0c945fa",
    "topic": "pc",
    "ai": false,
@@ -1376,6 +1466,24 @@
      "name": "PC Gamer",
      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs"
+    }
+   ]
+  },
+  {
+   "id": "9a2d50aebc",
+   "topic": "pc",
+   "ai": false,
+   "importance": 2,
+   "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+   "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+   "why": "",
+   "date": 1798812000000,
+   "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-970-80.jpg",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+     "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large"
     }
    ]
   },
@@ -1452,24 +1560,6 @@
    ]
   },
   {
-   "id": "7516f9978a",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Phoronix mide los drivers abiertos de NVIDIA en Linux: rinden alrededor del 60 % que los oficiales",
-   "summary": "Phoronix ha medido cuánto rinden los drivers abiertos para gráficas NVIDIA en Linux frente a los oficiales de la marca. Simple y llanamente, rondan el 60 %. Si se hacen las medias de todas las pruebas, una RTX 4080 conserva el 61 % de su rendimiento y una RTX…",
-   "why": "",
-   "date": 1798808402000,
-   "image": "https://www.profesionalreview.com/wp-content/uploads/2026/12/dirt-rally-20-3840-x-1600-ultra.jpg",
-   "sources": [
-    {
-     "name": "Profesional Review",
-     "url": "https://www.profesionalreview.com/2027/01/01/phoronix-mide-los-drivers-abiertos-de-nvidia-en-linux-rinden-alrededor-del-60-que-los-oficiales/",
-     "title": "Phoronix mide los drivers abiertos de NVIDIA en Linux: rinden alrededor del 60 % que los oficiales"
-    }
-   ]
-  },
-  {
    "id": "2a2d76c7ce",
    "topic": "pc",
    "ai": false,
@@ -1524,24 +1614,6 @@
    ]
   },
   {
-   "id": "5086f69fb0",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
-   "summary": "AI agents can withstand the tedious negotiation process of finding and buying a car.",
-   "why": "",
-   "date": 1798806000000,
-   "image": "https://cdn.mos.cms.futurecdn.net/qxoodgTpLNR86ME49iAPWV-970-80.png",
-   "sources": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
-     "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue"
-    }
-   ]
-  },
-  {
    "id": "b9e991443f",
    "topic": "ia",
    "ai": false,
@@ -1560,92 +1632,20 @@
    ]
   },
   {
-   "id": "0fe488c21c",
-   "topic": "pc",
-   "ai": false,
-   "importance": 2,
-   "title": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
-   "summary": "En casa convivimos con dispositivos que generan calor como consecuencia de su funcionamiento y con otros cuya razón de ser es precisamente producirlo. Un ordenador pertenece al primer grupo, mientras que un calentador eléctrico de agua pertenece al segundo.…",
-   "why": "",
-   "date": 1798804851000,
-   "image": "https://i.blogs.es/d0d4df/superheat/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
-     "title": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar"
-    }
-   ]
-  },
-  {
    "id": "cc3214263f",
    "topic": "ia",
    "ai": false,
    "importance": 2,
-   "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+   "title": "China cambia las reglas de la IA: prepara una ley con 81 artículos para controlar la tecnología que quiere dominar",
    "summary": "La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro. Dicho esto, grandes personajes de la tecnología como Bill Gates ya han adelantado que su integración en nuestra…",
    "why": "",
-   "date": 1798801248000,
+   "date": 1798801200000,
    "image": "https://i.blogs.es/9dfad4/iaaa/1024_2000.jpeg",
    "sources": [
     {
      "name": "Xataka",
      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
-     "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica"
-    }
-   ]
-  },
-  {
-   "id": "a1e8725328",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "AI is coming up with math that even experts find strange",
-   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-   "why": "",
-   "date": 1798745278000,
-   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-     "title": "AI is coming up with math that even experts find strange"
-    }
-   ]
-  },
-  {
-   "id": "787488f77b",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "why": "",
-   "date": 1798741800000,
-   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-     "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
-    }
-   ]
-  },
-  {
-   "id": "d6da006a72",
-   "topic": "ia",
-   "ai": false,
-   "importance": 2,
-   "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
-   "summary": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las comunidades del norte como Galicia o…",
-   "why": "",
-   "date": 1798732849000,
-   "image": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg",
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
-     "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos"
+     "title": "China cambia las reglas de la IA: prepara una ley con 81 artículos para controlar la tecnología que quiere dominar"
     }
    ]
   },
@@ -1911,29 +1911,6 @@
     }
    ],
    "image": "https://hardzone.es/app/uploads-hardzone.es/2026/12/steam-machine-asrock.jpg"
-  },
-  {
-   "id": "cf585b87d1",
-   "topic": "pc",
-   "ai": true,
-   "importance": 4,
-   "title": "EE.UU. saca a CXMT, gigante chino de la RAM, de una lista negra",
-   "summary": "El Pentágono retiró al mayor fabricante chino de DRAM de su lista de «empresas militares chinas», en cumplimiento de un fallo judicial de agosto. Otras restricciones siguen vigentes.",
-   "why": "No se espera que baje el precio de la RAM a corto plazo, porque la demanda de la IA mantiene el mercado muy tensionado.",
-   "date": 1798531620000,
-   "sources": [
-    {
-     "name": "Xataka",
-     "url": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
-     "title": "EEUU levanta uno de los vetos al mayor fabricante chino de RAM. La mala noticia está en cuándo se prevé un alivio en los precios"
-    },
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-     "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
-    }
-   ],
-   "image": "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-970-80.jpg"
   }
  ]
 }
